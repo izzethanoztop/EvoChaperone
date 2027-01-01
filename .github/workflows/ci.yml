@@ -6,15 +6,30 @@ on:
   pull_request:
     branches: [main, master]
 
+permissions:
+  contents: read
+
 jobs:
   test:
     runs-on: ubuntu-latest
+    timeout-minutes: 20
+    # Keep the two-worker regression test independent of native thread pools.
+    env:
+      OMP_THREAD_LIMIT: "1"
+      OMP_NUM_THREADS: "1"
+      OPENBLAS_NUM_THREADS: "1"
+      MKL_NUM_THREADS: "1"
+      PYTHONUNBUFFERED: "1"
+      STREAMLIT_BROWSER_GATHER_USAGE_STATS: "false"
     strategy:
+      fail-fast: false
       matrix:
         python-version: ["3.10", "3.11", "3.12"]
 
     steps:
       - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
 
       - name: Set up Python ${{ matrix.python-version }}
         uses: actions/setup-python@v5
@@ -30,7 +45,14 @@ jobs:
         run: ruff check src app tests examples
 
       - name: Run default test suite (no external EVOCHAP_ROOT)
-        run: pytest tests -q
+        run: |
+          # Start clean worker processes after numerical libraries have initialized.
+          python -c '
+          import multiprocessing as mp
+          import pytest
+          mp.set_start_method("spawn")
+          raise SystemExit(pytest.main(["tests", "-v", "--durations=10", "-o", "faulthandler_timeout=90"]))
+          '
 
       - name: Run CLI smoke tests
         run: |
