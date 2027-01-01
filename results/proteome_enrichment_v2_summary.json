@@ -1,0 +1,332 @@
+{
+  "n_variants_ckdtree": 17473,
+  "n_genes_ckdtree": 1428,
+  "n_cpd": 1293,
+  "n_non_cpd": 16180,
+  "n_inf": 0,
+  "n_ca_fallback": 0,
+  "v1_dropped_inf_recovered": 4240,
+  "v1_ca_fallback_fixed": 2821,
+  "am_coverage_pct": 99.96,
+  "rsa_coverage_pct": 100.0,
+  "median_dist_cpd_A": 6.8428,
+  "median_dist_non_cpd_A": 4.208,
+  "mannwhitney_dist_p": 5.713532189644794e-14,
+  "cutoffs": {
+    "6A": {
+      "fisher_and_mh": {
+        "n_total": 17473,
+        "within_case": 599,
+        "outside_case": 694,
+        "within_control": 9160,
+        "outside_control": 7020,
+        "crude_or": 0.6614682304972125,
+        "crude_or_ci95": [
+          0.5904105918912005,
+          0.7410778633824754
+        ],
+        "fisher_p": 1.0785605707823274e-12,
+        "n_genes_mh": 382,
+        "mh_or": 0.6568526639339276,
+        "mh_or_ci95": [
+          0.5731738282206406,
+          0.7527479463891545
+        ],
+        "mh_p": 1.0537348771322286e-09
+      },
+      "cond_logit_linear_rsa": {
+        "converged": true,
+        "n": 15527,
+        "n_genes": 702,
+        "n_cpd": 1146,
+        "coef_is_cpd": -0.12175698782643243,
+        "se_is_cpd": 0.07416084747419265,
+        "or_is_cpd": 0.8853634964698854,
+        "or_ci95": [
+          0.7655894014143051,
+          1.023875878419043
+        ],
+        "p_is_cpd": 0.10063227409038626,
+        "covariates": [
+          "is_cpd",
+          "rsa",
+          "nearest_pocket_size"
+        ]
+      },
+      "cond_logit_spline_am_plddt": {
+        "converged": true,
+        "n": 15520,
+        "n_genes": 701,
+        "n_cpd": 1146,
+        "coef_is_cpd": 0.06827772982899268,
+        "se_is_cpd": 0.07736048419746967,
+        "or_is_cpd": 1.0706626221373825,
+        "or_ci95": [
+          0.920033014019878,
+          1.245953604896757
+        ],
+        "p_is_cpd": 0.3774568547749463,
+        "covariates": [
+          "is_cpd",
+          "rsa_sp1",
+          "rsa_sp2",
+          "rsa_sp3",
+          "rsa_sp4",
+          "rsa_sp5",
+          "nearest_pocket_size",
+          "plddt",
+          "am_pathogenicity"
+        ]
+      },
+      "clustered_glm_with_length": {
+        "n": 17466,
+        "n_genes": 1427,
+        "or_is_cpd": 0.9320984840438591,
+        "or_ci95": [
+          0.7853854478371087,
+          1.1062180822798406
+        ],
+        "p_is_cpd": 0.4209857969695494,
+        "coef_am": 0.47852363401962805,
+        "p_am": 0.0013703989369515679,
+        "coef_log_len_z": -0.0374351324870361,
+        "p_log_len": 0.6076941010333887
+      },
+      "cond_logit_any_pocket": {
+        "converged": true,
+        "n": 15627,
+        "n_genes": 702,
+        "n_cpd": 1165,
+        "coef_is_cpd": 0.07240638061773072,
+        "se_is_cpd": 0.07746837765148547,
+        "or_is_cpd": 1.0750921519154928,
+        "or_ci95": [
+          0.9236440204324852,
+          1.2513729418927921
+        ],
+        "p_is_cpd": 0.3499649661815375,
+        "covariates": [
+          "is_cpd",
+          "rsa_sp1",
+          "rsa_sp2",
+          "rsa_sp3",
+          "rsa_sp4",
+          "rsa_sp5",
+          "nearest_pocket_size",
+          "plddt",
+          "am_pathogenicity"
+        ]
+      }
+    },
+    "8A": {
+      "fisher_and_mh": {
+        "n_total": 17473,
+        "within_case": 726,
+        "outside_case": 567,
+        "within_control": 10743,
+        "outside_control": 5437,
+        "crude_or": 0.6480183724901215,
+        "crude_or_ci95": [
+          0.5778597171574481,
+          0.7266950760132828
+        ],
+        "fisher_p": 2.368355132866871e-13,
+        "n_genes_mh": 382,
+        "mh_or": 0.6032568578159039,
+        "mh_or_ci95": [
+          0.5244177189140902,
+          0.6939483991034533
+        ],
+        "mh_p": 4.086730953645201e-13
+      },
+      "cond_logit_linear_rsa": {
+        "converged": true,
+        "n": 15422,
+        "n_genes": 657,
+        "n_cpd": 1135,
+        "coef_is_cpd": -0.14633153902846807,
+        "se_is_cpd": 0.07893204338093836,
+        "or_is_cpd": 0.8638712486673358,
+        "or_ci95": [
+          0.7400517322559834,
+          1.008407252826923
+        ],
+        "p_is_cpd": 0.06375451248507438,
+        "covariates": [
+          "is_cpd",
+          "rsa",
+          "nearest_pocket_size"
+        ]
+      },
+      "cond_logit_spline_am_plddt": {
+        "converged": true,
+        "n": 15415,
+        "n_genes": 656,
+        "n_cpd": 1135,
+        "coef_is_cpd": 0.03561726701827869,
+        "se_is_cpd": 0.0825617977959682,
+        "or_is_cpd": 1.0362591600251168,
+        "or_ci95": [
+          0.8814380529609728,
+          1.2182739820781328
+        ],
+        "p_is_cpd": 0.6661766037879234,
+        "covariates": [
+          "is_cpd",
+          "rsa_sp1",
+          "rsa_sp2",
+          "rsa_sp3",
+          "rsa_sp4",
+          "rsa_sp5",
+          "nearest_pocket_size",
+          "plddt",
+          "am_pathogenicity"
+        ]
+      },
+      "clustered_glm_with_length": {
+        "n": 17466,
+        "n_genes": 1427,
+        "or_is_cpd": 0.9127535008647448,
+        "or_ci95": [
+          0.7726085795906084,
+          1.0783195726124384
+        ],
+        "p_is_cpd": 0.283105061616443,
+        "coef_am": 0.31310494708479064,
+        "p_am": 0.07114162362633551,
+        "coef_log_len_z": -0.07169515249855353,
+        "p_log_len": 0.3843066503785122
+      },
+      "cond_logit_any_pocket": {
+        "converged": true,
+        "n": 15491,
+        "n_genes": 648,
+        "n_cpd": 1152,
+        "coef_is_cpd": 0.07341241203572178,
+        "se_is_cpd": 0.08338451254353367,
+        "or_is_cpd": 1.076174272630006,
+        "or_ci95": [
+          0.9139148286366265,
+          1.2672417918838743
+        ],
+        "p_is_cpd": 0.37863819358872475,
+        "covariates": [
+          "is_cpd",
+          "rsa_sp1",
+          "rsa_sp2",
+          "rsa_sp3",
+          "rsa_sp4",
+          "rsa_sp5",
+          "nearest_pocket_size",
+          "plddt",
+          "am_pathogenicity"
+        ]
+      }
+    },
+    "10A": {
+      "fisher_and_mh": {
+        "n_total": 17473,
+        "within_case": 802,
+        "outside_case": 491,
+        "within_control": 11644,
+        "outside_control": 4536,
+        "crude_or": 0.6363026402416286,
+        "crude_or_ci95": [
+          0.5658007968340384,
+          0.7155893951440083
+        ],
+        "fisher_p": 1.357086215375979e-13,
+        "n_genes_mh": 382,
+        "mh_or": 0.5611954631223351,
+        "mh_or_ci95": [
+          0.48411184499975835,
+          0.6505528651736449
+        ],
+        "mh_p": 2.1094237467877974e-15
+      },
+      "cond_logit_linear_rsa": {
+        "converged": true,
+        "n": 14607,
+        "n_genes": 583,
+        "n_cpd": 1077,
+        "coef_is_cpd": -0.18577673591155447,
+        "se_is_cpd": 0.0851753193494155,
+        "or_is_cpd": 0.8304589859540799,
+        "or_ci95": [
+          0.7027760826088421,
+          0.9813397815015532
+        ],
+        "p_is_cpd": 0.029175285610029224,
+        "covariates": [
+          "is_cpd",
+          "rsa",
+          "nearest_pocket_size"
+        ]
+      },
+      "cond_logit_spline_am_plddt": {
+        "converged": true,
+        "n": 14607,
+        "n_genes": 583,
+        "n_cpd": 1077,
+        "coef_is_cpd": -0.0206882713284739,
+        "se_is_cpd": 0.08947013358954839,
+        "or_is_cpd": 0.9795242627790484,
+        "or_ci95": [
+          0.8219742961062185,
+          1.167272244300024
+        ],
+        "p_is_cpd": 0.8171353230772184,
+        "covariates": [
+          "is_cpd",
+          "rsa_sp1",
+          "rsa_sp2",
+          "rsa_sp3",
+          "rsa_sp4",
+          "rsa_sp5",
+          "nearest_pocket_size",
+          "plddt",
+          "am_pathogenicity"
+        ]
+      },
+      "clustered_glm_with_length": {
+        "n": 17466,
+        "n_genes": 1427,
+        "or_is_cpd": 0.8606893190985327,
+        "or_ci95": [
+          0.7206945212755972,
+          1.0278780844609967
+        ],
+        "p_is_cpd": 0.09764623383024015,
+        "coef_am": 0.0778761923011719,
+        "p_am": 0.6848587858045141,
+        "coef_log_len_z": -0.12004925553523324,
+        "p_log_len": 0.17288650982955434
+      },
+      "cond_logit_any_pocket": {
+        "converged": true,
+        "n": 14583,
+        "n_genes": 571,
+        "n_cpd": 1092,
+        "coef_is_cpd": 0.047155627538426025,
+        "se_is_cpd": 0.09124845819280379,
+        "or_is_cpd": 1.0482851384212786,
+        "or_ci95": [
+          0.8766147186024822,
+          1.2535743561171453
+        ],
+        "p_is_cpd": 0.605307835446151,
+        "covariates": [
+          "is_cpd",
+          "rsa_sp1",
+          "rsa_sp2",
+          "rsa_sp3",
+          "rsa_sp4",
+          "rsa_sp5",
+          "nearest_pocket_size",
+          "plddt",
+          "am_pathogenicity"
+        ]
+      }
+    }
+  }
+}

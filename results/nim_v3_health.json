@@ -1,0 +1,200 @@
+{
+  "schema_version": "3.2.0",
+  "key_pool": {
+    "key_pool_available": true,
+    "n_active_keys": 10,
+    "nimcode_cli_present": true,
+    "hosted_env_enabled": false
+  },
+  "catalog_size": 12,
+  "tools_tested": [
+    "msa",
+    "molmim",
+    "genmol",
+    "evo2",
+    "evo2forward",
+    "proteinmpnn",
+    "rfdiffusion",
+    "rfd4",
+    "diffdock",
+    "boltz2",
+    "openfold2",
+    "openfold3"
+  ],
+  "n_ok": 9,
+  "n_error": 3,
+  "cached_prior_boltz2_responses": 30,
+  "parallel_batch_benchmark": {
+    "tool": "evo2",
+    "n_requests_each": 5,
+    "workers_1_wall_s": 9.42,
+    "workers_1_ok": 5,
+    "workers_5_wall_s": 6.04,
+    "workers_5_ok": 5,
+    "speedup_5w_vs_1w": 1.56
+  },
+  "fallback_policy": {
+    "boltz2": "If live hosted Boltz-2 NIM returns HTTP 504 gateway timeout, use verified cached Boltz-2 co-folds (N=30), local Boltz-2/Chai-1, OpenMM/GBn2 MM-GBSA physics, and DiffDock/Vina fallbacks.",
+    "diffdock": "Live 10-key DiffDock NIM healthy; fallback is AutoDock Vina 1.2.5 + OpenMM flexible-pocket relaxation.",
+    "openfold3": "If OpenFold3 NIM returns HTTP 500, use cached Boltz-2 oligomer assemblies or experimental biological assemblies + local ESMFold.",
+    "openfold2": "If OpenFold2 NIM returns HTTP 500 CUDA error, use local ESMFold / AFDB models."
+  },
+  "results": {
+    "msa": {
+      "tool": "msa",
+      "status": "ok",
+      "http_status": 200,
+      "elapsed_s": 0.01,
+      "cache_hit": true,
+      "attempts": 0,
+      "response_keys": [
+        "alignments",
+        "metrics",
+        "templates"
+      ],
+      "response_sha256": "54ef265e026ac4c9"
+    },
+    "molmim": {
+      "tool": "molmim",
+      "status": "ok",
+      "http_status": 200,
+      "elapsed_s": 0.01,
+      "cache_hit": true,
+      "attempts": 0,
+      "response_keys": [
+        "molecules",
+        "score_type"
+      ],
+      "response_sha256": "6cfde7eff9eb99da"
+    },
+    "genmol": {
+      "tool": "genmol",
+      "status": "ok",
+      "http_status": 200,
+      "elapsed_s": 0.01,
+      "cache_hit": true,
+      "attempts": 0,
+      "response_keys": [
+        "molecules",
+        "status"
+      ],
+      "response_sha256": "b7bf576e4b7e9653"
+    },
+    "evo2": {
+      "tool": "evo2",
+      "status": "ok",
+      "http_status": 200,
+      "elapsed_s": 0.01,
+      "cache_hit": true,
+      "attempts": 0,
+      "response_keys": [
+        "elapsed_ms",
+        "elapsed_ms_per_token",
+        "logits",
+        "sampled_probs",
+        "sequence"
+      ],
+      "response_sha256": "9029b381974216e6"
+    },
+    "evo2forward": {
+      "tool": "evo2forward",
+      "status": "ok",
+      "http_status": 200,
+      "elapsed_s": 0.02,
+      "cache_hit": true,
+      "attempts": 0,
+      "response_keys": [
+        "data",
+        "elapsed_ms"
+      ],
+      "response_sha256": "1b5bf0dc65d08940"
+    },
+    "proteinmpnn": {
+      "tool": "proteinmpnn",
+      "status": "ok",
+      "http_status": 200,
+      "elapsed_s": 0.01,
+      "cache_hit": true,
+      "attempts": 0,
+      "response_keys": [
+        "mfasta",
+        "probs",
+        "scores"
+      ],
+      "response_sha256": "b7a32fde43cc832a"
+    },
+    "rfdiffusion": {
+      "tool": "rfdiffusion",
+      "status": "ok",
+      "http_status": 200,
+      "elapsed_s": 0.01,
+      "cache_hit": true,
+      "attempts": 0,
+      "response_keys": [
+        "elapsed_ms",
+        "output_pdb"
+      ],
+      "response_sha256": "373462af8d42a1bc"
+    },
+    "rfd4": {
+      "tool": "rfd4",
+      "status": "ok",
+      "http_status": 200,
+      "elapsed_s": 0.02,
+      "cache_hit": true,
+      "attempts": 0,
+      "response_keys": [
+        "aggregated_metrics",
+        "designs",
+        "duration_ms",
+        "model",
+        "request_id",
+        "runtime",
+        "schedule",
+        "search",
+        "task",
+        "warnings"
+      ],
+      "response_sha256": "c2f32f7f5ed06812"
+    },
+    "diffdock": {
+      "tool": "diffdock",
+      "status": "ok",
+      "http_status": 200,
+      "elapsed_s": 0.01,
+      "cache_hit": true,
+      "attempts": 0,
+      "response_keys": [
+        "details",
+        "ligand",
+        "ligand_positions",
+        "position_confidence",
+        "protein",
+        "status",
+        "trajectory"
+      ],
+      "response_sha256": "53e786d4ae1d46ea"
+    },
+    "boltz2": {
+      "tool": "boltz2",
+      "status": "error",
+      "http_status": 504,
+      "elapsed_s": 62.66,
+      "error_summary": "boltz2 failed after 1 attempt(s): boltz2 \u2192 https://health.api.nvidia.com/v1/biology/mit/boltz2/predict\nHata: HTTP 504 :"
+    },
+    "openfold2": {
+      "tool": "openfold2",
+      "status": "error",
+      "http_status": 500,
+      "elapsed_s": 1.43,
+      "error_summary": "openfold2 failed after 1 attempt(s): openfold2 \u2192 https://health.api.nvidia.com/v1/biology/openfold/openfold2/predict-structure-from-msa-and-template\nHata: HTTP 500 application/json: {\"error\":\"Internal Server Error, at /biology/openfold/openfold2/predict-structure-from-msa-and-template: CUDA error: u"
+    },
+    "openfold3": {
+      "tool": "openfold3",
+      "status": "error",
+      "http_status": 500,
+      "elapsed_s": 0.68,
+      "error_summary": "openfold3 failed after 1 attempt(s): openfold3 \u2192 https://health.api.nvidia.com/v1/biology/openfold/openfold3/predict\nHata: HTTP 500 application/json: {\"error\":{\"message\":\"Internal server error.\",\"type\":\"InternalServerError\",\"code\":500}}"
+    }
+  }
+}

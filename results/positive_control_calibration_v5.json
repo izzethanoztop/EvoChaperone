@@ -1,0 +1,162 @@
+{
+  "vina": [
+    {
+      "target": "TTR",
+      "ligand": "tafamidis",
+      "role": "positive",
+      "vina_kcal": -5.703
+    },
+    {
+      "target": "TTR",
+      "ligand": "diflunisal",
+      "role": "positive",
+      "vina_kcal": -5.28
+    },
+    {
+      "target": "TTR",
+      "ligand": "metformin",
+      "role": "decoy",
+      "vina_kcal": -3.649
+    },
+    {
+      "target": "TTR",
+      "ligand": "aspirin",
+      "role": "decoy",
+      "vina_kcal": -4.422
+    },
+    {
+      "target": "TP53_Y220C",
+      "ligand": "rezatapopt",
+      "role": "positive",
+      "vina_kcal": -6.967
+    },
+    {
+      "target": "TP53_Y220C",
+      "ligand": "phikan083",
+      "role": "positive",
+      "vina_kcal": -6.012
+    },
+    {
+      "target": "TP53_Y220C",
+      "ligand": "metformin",
+      "role": "decoy",
+      "vina_kcal": -4.676
+    },
+    {
+      "target": "TP53_Y220C",
+      "ligand": "aspirin",
+      "role": "decoy",
+      "vina_kcal": -5.023
+    },
+    {
+      "target": "GLA",
+      "ligand": "migalastat",
+      "role": "positive",
+      "vina_kcal": -5.169
+    },
+    {
+      "target": "GLA",
+      "ligand": "metformin",
+      "role": "decoy",
+      "vina_kcal": -4.933
+    },
+    {
+      "target": "GLA",
+      "ligand": "aspirin",
+      "role": "decoy",
+      "vina_kcal": -5.017
+    },
+    {
+      "target": "PAH",
+      "ligand": "sapropterin",
+      "role": "positive",
+      "vina_kcal": -6.856
+    },
+    {
+      "target": "PAH",
+      "ligand": "metformin",
+      "role": "decoy",
+      "vina_kcal": -5.304
+    },
+    {
+      "target": "PAH",
+      "ligand": "aspirin",
+      "role": "decoy",
+      "vina_kcal": -6.045
+    }
+  ],
+  "boltz2_ttr_tafamidis": {
+    "label": "TTR_tafamidis",
+    "plddt": 95.56,
+    "iptm": 0.795,
+    "affinity_pred_value": 0.7891,
+    "affinity_prob": 0.5352,
+    "affinity_pic50": 7.1077,
+    "raw_affinities": {
+      "Z": {
+        "affinity_pred_value": [
+          0.7890625
+        ],
+        "affinity_probability_binary": [
+          0.53515625
+        ],
+        "model_1_affinity_pred_value": [
+          0.7890625
+        ],
+        "model_1_affinity_probability_binary": [
+          0.53515625
+        ],
+        "model_2_affinity_pred_value": [
+          0.7890625
+        ],
+        "model_2_affinity_probability_binary": [
+          0.53515625
+        ],
+        "affinity_pic50": [
+          7.10771875
+        ],
+        "affinity_embedding": null,
+        "model_1_affinity_embedding": null,
+        "model_2_affinity_embedding": null
+      }
+    },
+    "cif": "work/dock_v5\\boltz_TTR_tafamidis.cif"
+  },
+  "boltz2_ttr_aspirin": {
+    "label": "TTR_aspirin_decoy",
+    "plddt": 93.91,
+    "iptm": 0.8848,
+    "affinity_pred_value": 2.4062,
+    "affinity_prob": 0.3828,
+    "affinity_pic50": 4.9019,
+    "raw_affinities": {
+      "Z": {
+        "affinity_pred_value": [
+          2.40625
+        ],
+        "affinity_probability_binary": [
+          0.3828125
+        ],
+        "model_1_affinity_pred_value": [
+          2.40625
+        ],
+        "model_1_affinity_probability_binary": [
+          0.3828125
+        ],
+        "model_2_affinity_pred_value": [
+          2.40625
+        ],
+        "model_2_affinity_probability_binary": [
+          0.3828125
+        ],
+        "affinity_pic50": [
+          4.901875
+        ],
+        "affinity_embedding": null,
+        "model_1_affinity_embedding": null,
+        "model_2_affinity_embedding": null
+      }
+    },
+    "cif": "work/dock_v5\\boltz_TTR_aspirin_decoy.cif"
+  }
+}

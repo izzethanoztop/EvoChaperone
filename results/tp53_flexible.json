@@ -1,0 +1,81 @@
+{
+  "wt_clean_1TUP": {
+    "total_cavities": 8,
+    "total_volume": 271.52,
+    "cavities_touching_220": {
+      "KAG": 64.15,
+      "KAH": 16.85
+    },
+    "volume_touching_220": 81.0,
+    "nearest_to_220": {
+      "label": "KAG",
+      "distance_to_220": 0.0,
+      "volume": 64.15,
+      "area": 84.68,
+      "avg_depth": 1.38,
+      "avg_hydropathy": -0.24,
+      "n_lining": 13
+    }
+  },
+  "rigid_cys": {
+    "total_cavities": 5,
+    "total_volume": 123.12,
+    "cavities_touching_220": {
+      "KAE": 76.46
+    },
+    "volume_touching_220": 76.46,
+    "nearest_to_220": {
+      "label": "KAE",
+      "distance_to_220": 0.0,
+      "volume": 76.46,
+      "area": 111.72,
+      "avg_depth": 2.73,
+      "avg_hydropathy": -0.37,
+      "n_lining": 21
+    }
+  },
+  "openmm_relaxed": {
+    "total_cavities": 6,
+    "total_volume": 130.68,
+    "cavities_touching_220": {
+      "KAE": 49.03,
+      "KAF": 14.9
+    },
+    "volume_touching_220": 63.93,
+    "nearest_to_220": {
+      "label": "KAE",
+      "distance_to_220": 0.0,
+      "volume": 49.03,
+      "area": 79.18,
+      "avg_depth": 2.33,
+      "avg_hydropathy": -0.68,
+      "n_lining": 12
+    }
+  },
+  "exp_37ZA": {
+    "total_cavities": 8,
+    "total_volume": 310.39,
+    "cavities_touching_220": {
+      "KAA": 91.15,
+      "KAB": 39.31
+    },
+    "volume_touching_220": 130.46,
+    "nearest_to_220": {
+      "label": "KAA",
+      "distance_to_220": 0.0,
+      "volume": 91.15,
+      "area": 108.22,
+      "avg_depth": 1.13,
+      "avg_hydropathy": -0.39,
+      "n_lining": 15
+    }
+  },
+  "delta_rigid": -4.540000000000006,
+  "delta_openmm": -17.07,
+  "delta_exp": 49.46000000000001,
+  "protocol": "pyKVFinder 0.9.7, step 0.6 A, probes 1.4/4.0 A, volume cutoff 5 A^3; cleaned WT is the reference",
+  "boltz2_qc": {
+    "status": "failed",
+    "reason": "predicted core models contain global cavities >5000 A^3; not usable for a local 220 cavity claim"
+  }
+}

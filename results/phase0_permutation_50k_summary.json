@@ -1,0 +1,13 @@
+{
+  "top_gene": "GLA",
+  "top_pair": "F64-W60",
+  "top_p": 1.999960000799984e-05,
+  "top_q": 0.03465930681386373,
+  "n_tested": 1733,
+  "n_raw_lt_0.05": 491,
+  "n_q_lt_0.05": 1,
+  "min_q_without_top_gene": 0.13239735205295894,
+  "n_q_lt_0.05_without_top_gene": 0,
+  "n_perm": 50000,
+  "min_q": 0.03465930681386373
+}

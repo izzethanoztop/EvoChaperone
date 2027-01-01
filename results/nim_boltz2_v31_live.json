@@ -1,0 +1,27 @@
+[
+  {
+    "label": "TTR_Bioiso_4Cl3CF3Ph",
+    "ok": false,
+    "error": "CLI timeout after 770s"
+  },
+  {
+    "label": "TTR_Acoramidis",
+    "ok": false,
+    "error": "CLI timeout after 770s"
+  },
+  {
+    "label": "TTR_NIM_MolMIM_CF3Pyr_159",
+    "ok": false,
+    "error": "CLI timeout after 770s"
+  },
+  {
+    "label": "TTR_Probenecid_decoy",
+    "ok": false,
+    "error": "CLI timeout after 770s"
+  },
+  {
+    "label": "TP53_Flank_MiniBind_soluble_d8",
+    "ok": false,
+    "error": "CLI timeout after 770s"
+  }
+]

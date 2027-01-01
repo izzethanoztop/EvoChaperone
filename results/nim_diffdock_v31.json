@@ -1,0 +1,130 @@
+[
+  {
+    "name": "TP53_Blonanserin_decoy",
+    "top_confidence": 0.0716,
+    "top1_pocket_com_dist_A": 4.01,
+    "best_of_5_pocket_com_dist_A": 4.0,
+    "all_confs_top3": [
+      0.0716,
+      -0.0034,
+      -0.2016
+    ]
+  },
+  {
+    "name": "TP53_Eslicarbazepine_decoy",
+    "top_confidence": 0.6216,
+    "top1_pocket_com_dist_A": 1.67,
+    "best_of_5_pocket_com_dist_A": 1.67,
+    "all_confs_top3": [
+      0.6216,
+      -0.7465,
+      -0.8972
+    ]
+  },
+  {
+    "name": "TP53_Gen_TP53_2_MolMIM",
+    "top_confidence": -0.1724,
+    "top1_pocket_com_dist_A": 4.96,
+    "best_of_5_pocket_com_dist_A": 3.97,
+    "all_confs_top3": [
+      -0.1724,
+      -0.4023,
+      -0.704
+    ]
+  },
+  {
+    "name": "TP53_Rezatapopt",
+    "top_confidence": -0.1673,
+    "top1_pocket_com_dist_A": 3.91,
+    "best_of_5_pocket_com_dist_A": 3.91,
+    "all_confs_top3": [
+      -0.1673,
+      -0.1932,
+      -0.5257
+    ]
+  },
+  {
+    "name": "TTR4_Acoramidis",
+    "top_confidence": -0.586,
+    "top1_pocket_com_dist_A": 2.38,
+    "best_of_5_pocket_com_dist_A": 2.17,
+    "all_confs_top3": [
+      -0.586,
+      -0.5874,
+      -0.9719
+    ],
+    "top1_ac_or_bd_min_dist_A": 2.38,
+    "best5_ac_or_bd_min_dist_A": 1.12,
+    "top1_channel": "A/C"
+  },
+  {
+    "name": "TTR4_Bioiso_4Cl3CF3Ph",
+    "top_confidence": -0.8657,
+    "top1_pocket_com_dist_A": 3.06,
+    "best_of_5_pocket_com_dist_A": 2.75,
+    "all_confs_top3": [
+      -0.8657,
+      -0.9264,
+      -1.1323
+    ],
+    "top1_ac_or_bd_min_dist_A": 3.06,
+    "best5_ac_or_bd_min_dist_A": 2.75,
+    "top1_channel": "A/C"
+  },
+  {
+    "name": "TTR4_Metformin_decoy",
+    "top_confidence": -0.32,
+    "top1_pocket_com_dist_A": 12.33,
+    "best_of_5_pocket_com_dist_A": 1.9,
+    "all_confs_top3": [
+      -0.32,
+      -0.3655,
+      -0.5124
+    ],
+    "top1_ac_or_bd_min_dist_A": 2.95,
+    "best5_ac_or_bd_min_dist_A": 1.9,
+    "top1_channel": "B/D"
+  },
+  {
+    "name": "TTR4_NIM_MolMIM_CF3Pyr_159",
+    "top_confidence": -0.8245,
+    "top1_pocket_com_dist_A": 17.13,
+    "best_of_5_pocket_com_dist_A": 7.44,
+    "all_confs_top3": [
+      -0.8245,
+      -0.874,
+      -0.9682
+    ],
+    "top1_ac_or_bd_min_dist_A": 1.91,
+    "best5_ac_or_bd_min_dist_A": 1.91,
+    "top1_channel": "B/D"
+  },
+  {
+    "name": "TTR4_Probenecid_decoy",
+    "top_confidence": -1.0216,
+    "top1_pocket_com_dist_A": 1.85,
+    "best_of_5_pocket_com_dist_A": 1.35,
+    "all_confs_top3": [
+      -1.0216,
+      -1.0765,
+      -1.2578
+    ],
+    "top1_ac_or_bd_min_dist_A": 1.85,
+    "best5_ac_or_bd_min_dist_A": 1.35,
+    "top1_channel": "A/C"
+  },
+  {
+    "name": "TTR4_Tafamidis",
+    "top_confidence": -0.4547,
+    "top1_pocket_com_dist_A": 2.69,
+    "best_of_5_pocket_com_dist_A": 2.57,
+    "all_confs_top3": [
+      -0.4547,
+      -0.4559,
+      -0.8016
+    ],
+    "top1_ac_or_bd_min_dist_A": 2.69,
+    "best5_ac_or_bd_min_dist_A": 2.28,
+    "top1_channel": "A/C"
+  }
+]

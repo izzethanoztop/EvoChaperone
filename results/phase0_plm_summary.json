@@ -1,0 +1,209 @@
+{
+  "n_pairs": 452,
+  "n_case": 250,
+  "n_control": 202,
+  "median_case": 0.011718638241291046,
+  "mean_case": 0.130435326660634,
+  "frac_positive_case": 0.568,
+  "median_control": 0.0031737880781292915,
+  "mean_control": 0.057789153123498055,
+  "frac_positive_control": 0.5346534653465347,
+  "mannwhitney_p": 0.17607983173672082,
+  "cliffs_delta": 0.074,
+  "spearman_ddlogp_vs_sphylo": {
+    "rho": 0.1363236172439291,
+    "p": 0.03118276666218041
+  },
+  "spearman_ddlogp_vs_ddG_cpd": {
+    "rho": -0.08830935845621403,
+    "p": 0.16391724831753898
+  },
+  "spearman_ddlogp_vs_delta_single": {
+    "rho": -0.18435286748114474,
+    "p": 0.0034403402055816806
+  },
+  "strict_cogain": {
+    "n": 72,
+    "median_ddlogp": 0.03210438974201679,
+    "frac_positive": 0.6388888888888888,
+    "p_vs_control": 0.025623935049284462
+  },
+  "pooled_matched": {
+    "n_case": 229,
+    "n_control": 201,
+    "median_case": 0.01171875,
+    "median_control": 0.003417888656258583,
+    "mannwhitney_p": 0.14627174128391748,
+    "cliffs_delta": 0.08118794672923592,
+    "genes": [
+      "ACADM",
+      "ATP7B",
+      "BTD",
+      "CFTR",
+      "F8",
+      "G6PD",
+      "GAA",
+      "GBA1",
+      "GLA",
+      "LDLR",
+      "NPC1",
+      "OTC",
+      "PAH",
+      "PMM2",
+      "TP53",
+      "TTR"
+    ],
+    "genes_excluded": [
+      "ASS1",
+      "CBS",
+      "IDUA"
+    ]
+  },
+  "per_gene_tests": [
+    {
+      "gene": "ACADM",
+      "n_case": 4,
+      "n_control": 3,
+      "median_case": 0.024658085079863667,
+      "median_control": -0.03515625,
+      "p": 0.4,
+      "q_bh": 0.5333333333333333
+    },
+    {
+      "gene": "ATP7B",
+      "n_case": 15,
+      "n_control": 11,
+      "median_case": 0.00390625,
+      "median_control": -0.01938629150390625,
+      "p": 0.2988573351564575,
+      "q_bh": 0.48857505434899834
+    },
+    {
+      "gene": "BTD",
+      "n_case": 15,
+      "n_control": 15,
+      "median_case": -0.005615234375,
+      "median_control": 0.005859375,
+      "p": 0.6783024655972324,
+      "q_bh": 0.7561518160455935
+    },
+    {
+      "gene": "CFTR",
+      "n_case": 15,
+      "n_control": 14,
+      "median_case": -0.0029296875,
+      "median_control": -0.019531220197677612,
+      "p": 0.445008718746736,
+      "q_bh": 0.5477030384575212
+    },
+    {
+      "gene": "F8",
+      "n_case": 15,
+      "n_control": 15,
+      "median_case": 0.058837901800870895,
+      "median_control": 0.00781261920928955,
+      "p": 0.03439744889250225,
+      "q_bh": 0.275179591140018
+    },
+    {
+      "gene": "G6PD",
+      "n_case": 15,
+      "n_control": 12,
+      "median_case": 0.09082043170928955,
+      "median_control": -0.0019530802965164185,
+      "p": 0.3666811190730933,
+      "q_bh": 0.5333333333333333
+    },
+    {
+      "gene": "GAA",
+      "n_case": 15,
+      "n_control": 14,
+      "median_case": -0.012695074081420898,
+      "median_control": 0.004882819950580597,
+      "p": 0.18314652532853137,
+      "q_bh": 0.48857505434899834
+    },
+    {
+      "gene": "GBA1",
+      "n_case": 15,
+      "n_control": 15,
+      "median_case": 0.0234375,
+      "median_control": -0.0029296278953552246,
+      "p": 0.7088923275427439,
+      "q_bh": 0.7561518160455935
+    },
+    {
+      "gene": "GLA",
+      "n_case": 15,
+      "n_control": 14,
+      "median_case": 0.07153254566946998,
+      "median_control": 0.0017087841406464577,
+      "p": 0.09290328709689505,
+      "q_bh": 0.48857505434899834
+    },
+    {
+      "gene": "LDLR",
+      "n_case": 15,
+      "n_control": 11,
+      "median_case": 0.031249795109033585,
+      "median_control": -0.02734375,
+      "p": 0.25353780619794264,
+      "q_bh": 0.48857505434899834
+    },
+    {
+      "gene": "NPC1",
+      "n_case": 15,
+      "n_control": 12,
+      "median_case": 0.00732421875,
+      "median_control": 0.03906240314245224,
+      "p": 0.30535940896812397,
+      "q_bh": 0.48857505434899834
+    },
+    {
+      "gene": "OTC",
+      "n_case": 15,
+      "n_control": 13,
+      "median_case": 0.042968690395355225,
+      "median_control": 0.0120849609375,
+      "p": 0.8178378992551184,
+      "q_bh": 0.8178378992551184
+    },
+    {
+      "gene": "PAH",
+      "n_case": 15,
+      "n_control": 15,
+      "median_case": 0.00390625,
+      "median_control": -0.0197751522064209,
+      "p": 0.21337370709311831,
+      "q_bh": 0.48857505434899834
+    },
+    {
+      "gene": "PMM2",
+      "n_case": 15,
+      "n_control": 10,
+      "median_case": 0.0012211806315463036,
+      "median_control": 0.0849609524011612,
+      "p": 0.30479950663380107,
+      "q_bh": 0.48857505434899834
+    },
+    {
+      "gene": "TP53",
+      "n_case": 15,
+      "n_control": 12,
+      "median_case": -0.01605193316936493,
+      "median_control": 0.07586679607629776,
+      "p": 0.01795437645539987,
+      "q_bh": 0.275179591140018
+    },
+    {
+      "gene": "TTR",
+      "n_case": 15,
+      "n_control": 15,
+      "median_case": 0.025390861555933952,
+      "median_control": -0.041015625,
+      "p": 0.22902896662469463,
+      "q_bh": 0.48857505434899834
+    }
+  ],
+  "n_genes_q_bh_lt_0.05": 0
+}

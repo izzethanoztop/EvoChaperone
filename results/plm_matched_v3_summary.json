@@ -1,0 +1,18 @@
+{
+  "n_matched_pairs": 86,
+  "n_genes": 16,
+  "median_ddlogp_case": 0.0098,
+  "median_ddlogp_control": 0.0107,
+  "mannwhitney_p": 0.7501091481176323,
+  "cliffs_delta": 0.0283,
+  "rho_single_vs_ddlogp_before": -0.1754,
+  "rho_single_vs_ddlogp_after": -0.1948,
+  "mean_single_case": -2.1241,
+  "mean_single_control": -2.1093,
+  "median_abs_dist_diff": 0.28831561717024723,
+  "median_abs_single_diff": 0.0,
+  "median_abs_rsa_diff": 0.0,
+  "ols_group_coef": 0.0752,
+  "ols_group_p": 0.20500584985537182,
+  "ols_n": 172
+}

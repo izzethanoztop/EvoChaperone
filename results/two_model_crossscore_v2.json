@@ -1,0 +1,80 @@
+{
+  "ligand_efficiency_benchmark": {
+    "GBA1": {
+      "n_total": 139,
+      "n_actives": 3,
+      "auroc_raw": 0.3309,
+      "auroc_le": 0.5343,
+      "bedroc20_le": 0.0002,
+      "ef1_le": 0.0,
+      "ef5_le": 0.0
+    },
+    "GLA": {
+      "n_total": 13,
+      "n_actives": 1,
+      "auroc_raw": 0.0,
+      "auroc_le": 0.0,
+      "bedroc20_le": 0.0,
+      "ef1_le": 0.0,
+      "ef5_le": 0.0
+    },
+    "TP53_Y220C": {
+      "n_total": 203,
+      "n_actives": 4,
+      "auroc_raw": 0.3882,
+      "auroc_le": 0.4774,
+      "bedroc20_le": 0.0068,
+      "ef1_le": 0.0,
+      "ef5_le": 0.0
+    },
+    "TTR": {
+      "n_total": 255,
+      "n_actives": 5,
+      "auroc_raw": 0.864,
+      "auroc_le": 0.8128,
+      "bedroc20_le": 0.2412,
+      "ef1_le": 0.0,
+      "ef5_le": 7.846
+    },
+    "POOLED": {
+      "n_total": 610,
+      "n_actives": 13,
+      "auroc_raw": 0.5162,
+      "auroc_le": 0.6283,
+      "bedroc20_le": 0.0344,
+      "ef1_le": 0.0,
+      "ef5_le": 0.0
+    }
+  },
+  "tp53_y220c_open_vs_apo_benchmark": {
+    "n_total": 203,
+    "n_actives": 4,
+    "n_decoys": 199,
+    "auroc": 0.5854,
+    "bedroc_alpha20": 0.05,
+    "ef_1pct": 0.0,
+    "ef_5pct": 0.0,
+    "ef_10pct": 2.417,
+    "median_active_kcal_mol": -7.05,
+    "median_decoy_kcal_mol": -6.572,
+    "auroc_raw": 0.5854,
+    "auroc_le": 0.5251,
+    "bedroc20_le": 0.043,
+    "ef1_le": 0.0,
+    "ef5_le": 0.0
+  },
+  "orthogonal_openmm_gbn2_crossscore": {
+    "n_cross_scored": 23,
+    "pose_retained_le2A_n": 23,
+    "pose_retained_le2A_pct": 100.0,
+    "median_relax_rmsd_A": 0.547,
+    "vina_vs_gbn2_pearson_r": -0.1299,
+    "vina_vs_gbn2_spearman_rho": -0.1294
+  },
+  "nvidia_nim_diagnostic": {
+    "attempted": true,
+    "available": false,
+    "detail": "boltz2 NIM unavailable (boltz2 failed after 1 attempt(s): Hata: Bar\u0131nd\u0131r\u0131lan NVIDIA servisine veri g\u00f6ndermek i\u00e7in --allow-hosted gerekli.\nGerek\u00e7e: AGENTS.md Kural 6 \u2014 yay\u0131nlanmam\u0131\u015f tas)"
+  },
+  "elapsed_s": 43.2
+}

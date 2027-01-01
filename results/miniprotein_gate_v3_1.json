@@ -1,0 +1,45 @@
+{
+  "target": "TP53_DBD_DNA_Contact_Refractory (1TUP_A96-289)",
+  "gate_criteria": {
+    "plddt_min": 85.0,
+    "scrmsd_max_A": 2.0,
+    "iptm_min": 0.65,
+    "min_dist_to_hotspots_A": 4.5
+  },
+  "evaluated_designs": [
+    {
+      "design_id": "TP53_Flank_MiniBind_1_legacy",
+      "protocol": "RFdiffusion+ProteinMPNN(default)+ESMFold",
+      "mean_ala_pct": 29.9,
+      "esmfold_plddt": 84.95,
+      "sc_rmsd_A": 1.61,
+      "min_dist_to_hotspots_CA_A": 7.94,
+      "boltz2_iptm": null,
+      "passed_gate": false,
+      "failure_reasons": [
+        "esmfold_plddt < 85.0",
+        "min_dist_to_hotspots > 4.5 A",
+        "poly-E/R/A low-complexity bias",
+        "no_verified_iptm"
+      ]
+    },
+    {
+      "design_id": "TP53_Flank_MiniBind_soluble_d8",
+      "protocol": "RFdiffusion+ProteinMPNN(soluble_t015)+ESMFold",
+      "mean_ala_pct": 50.6,
+      "esmfold_plddt": 85.84,
+      "sc_rmsd_A": 2.13,
+      "min_dist_to_hotspots_CA_A": 7.94,
+      "boltz2_iptm": null,
+      "passed_gate": false,
+      "failure_reasons": [
+        "sc_rmsd > 2.0 A",
+        "min_dist_to_hotspots > 4.5 A",
+        "poly-Ala > 50%",
+        "hosted_boltz2_timeout"
+      ]
+    }
+  ],
+  "decision": "EXCLUDED_FROM_MAIN_CLAIMS",
+  "note": "Removed from Main Figures and main manuscript claims per strict WP3.3 biophysical validation gate."
+}

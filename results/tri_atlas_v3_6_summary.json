@@ -1,0 +1,90 @@
+{
+  "version": "3.6.1",
+  "am_clip_eps": 0.01,
+  "n_variants": 20722,
+  "n_genes": 1710,
+  "n_atlas_mpnn_observed": 771,
+  "tier_counts": {
+    "TRI_Low_Challenging": 9688,
+    "TRI_Moderate_Candidate": 6816,
+    "TRI_Minimal_Refractory": 2337,
+    "TRI_High_Actionable": 1881
+  },
+  "tri_v36_tier_counts": {
+    "TRI_Low_Challenging": 9688,
+    "TRI_Moderate_Candidate": 6816,
+    "TRI_Minimal_Refractory": 2337,
+    "TRI_High_Actionable": 1881
+  },
+  "tri_v36_mean": 0.4605,
+  "tri_v36_median": 0.4641,
+  "tri_v36_q90": 0.6897,
+  "mechanistic_controls_n": 13,
+  "mechanistic_controls_vetoed_n": 12,
+  "mechanistic_controls_mean_tri": 0.0795,
+  "clinical_positive_and_negative_controls": [
+    {
+      "label": "GLA_N215S",
+      "gene": "GLA",
+      "pos": 215,
+      "tri_raw_prob_v36": 0.8114,
+      "tri_score_v36": 0.8513,
+      "proteome_percentile": 99.82,
+      "tier": "TRI_High_Actionable"
+    },
+    {
+      "label": "TTR_V122I",
+      "gene": "TTR",
+      "pos": 142,
+      "tri_raw_prob_v36": 0.796,
+      "tri_score_v36": 0.8428,
+      "proteome_percentile": 99.67,
+      "tier": "TRI_High_Actionable"
+    },
+    {
+      "label": "TP53_Y220C",
+      "gene": "TP53",
+      "pos": 220,
+      "tri_raw_prob_v36": 0.4031,
+      "tri_score_v36": 0.7656,
+      "proteome_percentile": 97.55,
+      "tier": "TRI_High_Actionable"
+    },
+    {
+      "label": "TTR_V30M",
+      "gene": "TTR",
+      "pos": 50,
+      "tri_raw_prob_v36": 0.6686,
+      "tri_score_v36": 0.7727,
+      "proteome_percentile": 97.82,
+      "tier": "TRI_High_Actionable"
+    },
+    {
+      "label": "GBA1_N370S",
+      "gene": "GBA1",
+      "pos": 409,
+      "tri_raw_prob_v36": 0.7751,
+      "tri_score_v36": 0.7413,
+      "proteome_percentile": 94.28,
+      "tier": "TRI_High_Actionable"
+    },
+    {
+      "label": "TP53_R248W",
+      "gene": "TP53",
+      "pos": 248,
+      "tri_raw_prob_v36": 0.1561,
+      "tri_score_v36": 0.0281,
+      "proteome_percentile": 2.5,
+      "tier": "TRI_Minimal_Refractory"
+    },
+    {
+      "label": "GBA1_E340K",
+      "gene": "GBA1",
+      "pos": 379,
+      "tri_raw_prob_v36": 0.2752,
+      "tri_score_v36": 0.0495,
+      "proteome_percentile": 6.7,
+      "tier": "TRI_Minimal_Refractory"
+    }
+  ]
+}

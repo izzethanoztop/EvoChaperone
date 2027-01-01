@@ -1,0 +1,16 @@
+{
+  "n_pairs": 446,
+  "n_genes": 19,
+  "n_case": 244,
+  "n_control": 202,
+  "median_case": -0.3841,
+  "median_control": -0.2692,
+  "mean_case": -0.4346,
+  "mean_control": -0.3235,
+  "mannwhitney_p": 0.04967456179399282,
+  "cliffs_delta": -0.1079,
+  "wilcoxon_case_vs_zero_p": 2.530491705733863e-22,
+  "wilcoxon_control_vs_zero_p": 2.04938473948457e-15,
+  "frac_rescue_case": 0.4221,
+  "frac_rescue_control": 0.3416
+}

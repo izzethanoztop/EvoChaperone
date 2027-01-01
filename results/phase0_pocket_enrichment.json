@@ -1,0 +1,77 @@
+{
+  "cpd_vs_non_cpd_pathogenic": {
+    "n_a": 501,
+    "n_b": 3802,
+    "median_a": 5.400064430731242,
+    "median_b": 3.5178975669860906,
+    "median_diff": 1.8821668637451516,
+    "median_diff_ci": [
+      0.4554830625786164,
+      3.068248302507796
+    ],
+    "cliffs_delta": 0.126200518479086,
+    "mannwhitney_p": 3.99179306757139e-06,
+    "frac_within_8A_a": 0.626746506986028,
+    "frac_within_8A_b": 0.7430299842188322,
+    "fisher_within8_p": 1.0259707904572084e-07
+  },
+  "cpd_vs_benign": {
+    "n_a": 501,
+    "n_b": 224,
+    "median_a": 5.400064430731242,
+    "median_b": 12.66017776634422,
+    "median_diff": -7.260113335612977,
+    "median_diff_ci": [
+      -10.571259130698927,
+      -5.2449208844654
+    ],
+    "cliffs_delta": -0.3531508411747933,
+    "mannwhitney_p": 2.6359196326592984e-14,
+    "frac_within_8A_a": 0.626746506986028,
+    "frac_within_8A_b": 0.34375,
+    "fisher_within8_p": 1.5897144502142455e-12
+  },
+  "within_gene": {
+    "n_genes": 19,
+    "median_of_median_diff": 1.6226315519029937,
+    "wilcoxon_p": 0.01980910968997144,
+    "genes_cpd_closer": 6
+  },
+  "rsa_adjusted_logit": {
+    "n": 4303,
+    "odds_ratio": 0.8121177178988155,
+    "or_ci95": [
+      0.6438950671547314,
+      1.024289859277164
+    ],
+    "p": 0.07886523172510887,
+    "converged": true,
+    "median_rsa_cpd": 0.1622204616409549,
+    "median_rsa_noncpd": 0.061333737243656164
+  },
+  "primary_metric": "heavy_atom",
+  "ca_sensitivity": {
+    "cpd_vs_non_cpd_pathogenic": {
+      "n_a": 501,
+      "n_b": 3802,
+      "median_a": 8.632342120598743,
+      "median_b": 6.169998449561392,
+      "median_diff": 2.4623436710373507,
+      "mannwhitney_p": 2.2120353279467966e-06,
+      "cliffs_delta": 0.12951739865875822
+    },
+    "cpd_vs_benign": {
+      "n_a": 501,
+      "n_b": 224,
+      "median_a": 8.632342120598743,
+      "median_b": 16.14227840011279,
+      "median_diff": -7.509936279514047,
+      "mannwhitney_p": 1.639385055341192e-14,
+      "cliffs_delta": -0.35598445965212433
+    }
+  },
+  "pocket_metric_counts": {
+    "heavy_atom": 4527,
+    "none": 382
+  }
+}

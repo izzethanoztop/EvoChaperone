@@ -1,0 +1,197 @@
+{
+  "CBS": {
+    "n_rescue": 109,
+    "n_decoy": 109,
+    "median_rescue": -7.855,
+    "median_decoy": -7.932,
+    "mw_p": 0.5935730149503249,
+    "top_selective": [
+      {
+        "ligand": "glimepiride",
+        "rescue": -11.09,
+        "decoy": -10.07,
+        "delta": -1.02
+      },
+      {
+        "ligand": "nilotinib",
+        "rescue": -11.8,
+        "decoy": -10.97,
+        "delta": -0.82
+      },
+      {
+        "ligand": "carbidopa",
+        "rescue": -7.8,
+        "decoy": -7.07,
+        "delta": -0.74
+      },
+      {
+        "ligand": "celecoxib",
+        "rescue": -9.49,
+        "decoy": -8.84,
+        "delta": -0.65
+      },
+      {
+        "ligand": "phenytoin",
+        "rescue": -9.9,
+        "decoy": -9.33,
+        "delta": -0.57
+      }
+    ]
+  },
+  "PAH": {
+    "n_rescue": 109,
+    "n_decoy": 109,
+    "median_rescue": -6.517,
+    "median_decoy": -7.942,
+    "mw_p": 6.270992472800475e-11,
+    "top_selective": [
+      {
+        "ligand": "5-fluorouracil",
+        "rescue": -4.85,
+        "decoy": -4.69,
+        "delta": -0.17
+      },
+      {
+        "ligand": "amlodipine",
+        "rescue": -6.67,
+        "decoy": -6.8,
+        "delta": 0.13
+      },
+      {
+        "ligand": "acyclovir",
+        "rescue": -5.9,
+        "decoy": -6.17,
+        "delta": 0.28
+      },
+      {
+        "ligand": "fluconazole",
+        "rescue": -6.7,
+        "decoy": -7.01,
+        "delta": 0.31
+      },
+      {
+        "ligand": "metronidazole",
+        "rescue": -4.59,
+        "decoy": -5.09,
+        "delta": 0.49
+      }
+    ]
+  },
+  "ASS1": {
+    "n_rescue": 109,
+    "n_decoy": 109,
+    "median_rescue": -6.773,
+    "median_decoy": -7.442,
+    "mw_p": 5.210574697254268e-05,
+    "top_selective": [
+      {
+        "ligand": "memantine",
+        "rescue": -7.2,
+        "decoy": -5.56,
+        "delta": -1.63
+      },
+      {
+        "ligand": "carbidopa",
+        "rescue": -7.49,
+        "decoy": -6.47,
+        "delta": -1.01
+      },
+      {
+        "ligand": "allopurinol",
+        "rescue": -6.56,
+        "decoy": -5.68,
+        "delta": -0.88
+      },
+      {
+        "ligand": "gabapentin",
+        "rescue": -6.19,
+        "decoy": -5.33,
+        "delta": -0.86
+      },
+      {
+        "ligand": "acetaminophen",
+        "rescue": -6.33,
+        "decoy": -5.51,
+        "delta": -0.82
+      }
+    ]
+  },
+  "OTC": {
+    "n_rescue": 109,
+    "n_decoy": 109,
+    "median_rescue": -7.315,
+    "median_decoy": -6.451,
+    "mw_p": 2.1297324655569704e-06,
+    "top_selective": [
+      {
+        "ligand": "doxycycline",
+        "rescue": -8.88,
+        "decoy": -1.43,
+        "delta": -7.45
+      },
+      {
+        "ligand": "budesonide",
+        "rescue": -9.64,
+        "decoy": -3.09,
+        "delta": -6.55
+      },
+      {
+        "ligand": "codeine",
+        "rescue": -8.78,
+        "decoy": -3.85,
+        "delta": -4.92
+      },
+      {
+        "ligand": "morphine",
+        "rescue": -8.49,
+        "decoy": -3.9,
+        "delta": -4.59
+      },
+      {
+        "ligand": "simvastatin",
+        "rescue": -8.07,
+        "decoy": -3.75,
+        "delta": -4.31
+      }
+    ]
+  },
+  "GPI": {
+    "n_rescue": 109,
+    "n_decoy": 109,
+    "median_rescue": -7.075,
+    "median_decoy": -7.1,
+    "mw_p": 0.45745049536708304,
+    "top_selective": [
+      {
+        "ligand": "pioglitazone",
+        "rescue": -8.63,
+        "decoy": -7.26,
+        "delta": -1.36
+      },
+      {
+        "ligand": "apixaban",
+        "rescue": -9.13,
+        "decoy": -7.78,
+        "delta": -1.35
+      },
+      {
+        "ligand": "tamoxifen",
+        "rescue": -7.68,
+        "decoy": -6.39,
+        "delta": -1.29
+      },
+      {
+        "ligand": "donepezil",
+        "rescue": -8.29,
+        "decoy": -7.35,
+        "delta": -0.94
+      },
+      {
+        "ligand": "raloxifene",
+        "rescue": -9.04,
+        "decoy": -8.1,
+        "delta": -0.93
+      }
+    ]
+  }
+}

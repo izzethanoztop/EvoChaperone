@@ -1,0 +1,127 @@
+{
+  "Y220C_Rezatapopt": {
+    "plddt": 94.43,
+    "iptm": 0.9459,
+    "affinities": {
+      "B": {
+        "affinity_pred_value": [
+          -0.4296875
+        ],
+        "affinity_probability_binary": [
+          0.796875
+        ],
+        "model_1_affinity_pred_value": [
+          -0.4296875
+        ],
+        "model_1_affinity_probability_binary": [
+          0.796875
+        ],
+        "model_2_affinity_pred_value": [
+          -0.4296875
+        ],
+        "model_2_affinity_probability_binary": [
+          0.796875
+        ],
+        "affinity_pic50": [
+          8.770093750000001
+        ],
+        "affinity_embedding": null,
+        "model_1_affinity_embedding": null,
+        "model_2_affinity_embedding": null
+      }
+    },
+    "dist_to_220_A": 3.306,
+    "cavity_volume_220": 274.32,
+    "delta_vs_wt_81": 193.32,
+    "total_cavity_volume": 423.14,
+    "pdb": "work/class3_v5\\boltz_Y220C_Rezatapopt_protein.pdb",
+    "cif": "work/class3_v5\\boltz_Y220C_Rezatapopt.cif"
+  },
+  "Y220C_PhiKan083": {
+    "plddt": 95.48,
+    "iptm": 0.983,
+    "affinities": {
+      "B": {
+        "affinity_pred_value": [
+          0.75390625
+        ],
+        "affinity_probability_binary": [
+          0.6484375
+        ],
+        "model_1_affinity_pred_value": [
+          0.75390625
+        ],
+        "model_1_affinity_probability_binary": [
+          0.6484375
+        ],
+        "model_2_affinity_pred_value": [
+          0.75390625
+        ],
+        "model_2_affinity_probability_binary": [
+          0.6484375
+        ],
+        "affinity_pic50": [
+          7.155671875
+        ],
+        "affinity_embedding": null,
+        "model_1_affinity_embedding": null,
+        "model_2_affinity_embedding": null
+      }
+    },
+    "dist_to_220_A": 3.519,
+    "cavity_volume_220": 181.22,
+    "delta_vs_wt_81": 100.22,
+    "total_cavity_volume": 318.81,
+    "pdb": "work/class3_v5\\boltz_Y220C_PhiKan083_protein.pdb",
+    "cif": "work/class3_v5\\boltz_Y220C_PhiKan083.cif"
+  },
+  "WT_Rezatapopt_ctrl": {
+    "plddt": 87.62,
+    "iptm": 0.8735,
+    "affinities": {
+      "B": {
+        "affinity_pred_value": [
+          0.6328125
+        ],
+        "affinity_probability_binary": [
+          0.1357421875
+        ],
+        "model_1_affinity_pred_value": [
+          0.6328125
+        ],
+        "model_1_affinity_probability_binary": [
+          0.1357421875
+        ],
+        "model_2_affinity_pred_value": [
+          0.6328125
+        ],
+        "model_2_affinity_probability_binary": [
+          0.1357421875
+        ],
+        "affinity_pic50": [
+          7.320843750000001
+        ],
+        "affinity_embedding": null,
+        "model_1_affinity_embedding": null,
+        "model_2_affinity_embedding": null
+      }
+    },
+    "dist_to_220_A": 22.783,
+    "cavity_volume_220": 45.58,
+    "delta_vs_wt_81": -35.42,
+    "total_cavity_volume": 633.75,
+    "pdb": "work/class3_v5\\boltz_WT_Rezatapopt_ctrl_protein.pdb",
+    "cif": "work/class3_v5\\boltz_WT_Rezatapopt_ctrl.cif"
+  },
+  "Y220C_apo_msa": {
+    "plddt": 93.32,
+    "iptm": 0.0,
+    "affinities": {},
+    "dist_to_220_A": null,
+    "cavity_volume_220": 177.33,
+    "delta_vs_wt_81": 96.33,
+    "total_cavity_volume": 274.75,
+    "pdb": "work/class3_v5\\boltz_Y220C_apo_msa_protein.pdb",
+    "cif": "work/class3_v5\\boltz_Y220C_apo_msa.cif"
+  }
+}

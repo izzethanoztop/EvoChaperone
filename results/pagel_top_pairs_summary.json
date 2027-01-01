@@ -1,0 +1,11 @@
+{
+  "n_tested": 100,
+  "n_failed": 0,
+  "n_p_lt_0.05": 34,
+  "n_q_lt_0.05": 21,
+  "n_case": 50,
+  "n_control": 50,
+  "min_p": 4.620943087945846e-06,
+  "median_lrt_case": 10.66146198276375,
+  "median_lrt_control": 4.725670825289274
+}

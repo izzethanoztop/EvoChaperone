@@ -1,0 +1,90 @@
+{
+  "n_variants": 20722,
+  "n_genes": 1710,
+  "thermompnn_coverage_pct": 92.78,
+  "alphamissense_coverage_pct": 99.21,
+  "gnomad_found_n": 7935,
+  "gnomad_high_af_gt1e3_n": 85,
+  "tri_tier_counts": {
+    "TRI_High_Actionable": 7351,
+    "TRI_Moderate_Candidate": 6797,
+    "TRI_Low_Challenging": 5071,
+    "TRI_Minimal_Refractory": 1503
+  },
+  "tri_mean": 0.5985,
+  "tri_median": 0.6281,
+  "tri_q90": 0.8245,
+  "clinical_positive_controls": [
+    {
+      "label": "TTR_V30M(p.Val50Met)",
+      "gene": "TTR",
+      "pos": 50,
+      "mut_aa": "M",
+      "tri_score": 0.4177,
+      "ddG_fold": 1.378,
+      "am_score": 0.3508,
+      "tri_tier": "TRI_Low_Challenging"
+    },
+    {
+      "label": "TTR_V122I(p.Val142Ile)",
+      "gene": "TTR",
+      "pos": 142,
+      "mut_aa": "I",
+      "tri_score": 0.4793,
+      "ddG_fold": 0.014,
+      "am_score": 0.112,
+      "tri_tier": "TRI_Low_Challenging"
+    },
+    {
+      "label": "TP53_Y220C",
+      "gene": "TP53",
+      "pos": 220,
+      "mut_aa": "C",
+      "tri_score": 0.4607,
+      "ddG_fold": 1.648,
+      "am_score": 0.8515,
+      "tri_tier": "TRI_Low_Challenging"
+    },
+    {
+      "label": "GBA1_N370S(p.Asn409Ser)",
+      "gene": "GBA1",
+      "pos": 409,
+      "mut_aa": "S",
+      "tri_score": 0.4195,
+      "ddG_fold": 0.122,
+      "am_score": 0.1477,
+      "tri_tier": "TRI_Low_Challenging"
+    },
+    {
+      "label": "GLA_N215S",
+      "gene": "GLA",
+      "pos": 215,
+      "mut_aa": "S",
+      "tri_score": 0.6577,
+      "ddG_fold": 0.86,
+      "am_score": 0.0955,
+      "tri_tier": "TRI_Moderate_Candidate"
+    },
+    {
+      "label": "PAH_R408W",
+      "gene": "PAH",
+      "pos": 408,
+      "mut_aa": "W",
+      "tri_score": 0.6113,
+      "ddG_fold": 1.101,
+      "am_score": 0.9182,
+      "tri_tier": "TRI_Moderate_Candidate"
+    },
+    {
+      "label": "CFTR_R117H",
+      "gene": "CFTR",
+      "pos": 117,
+      "mut_aa": "H",
+      "tri_score": 0.3818,
+      "ddG_fold": 0.944,
+      "am_score": 0.2985,
+      "tri_tier": "TRI_Low_Challenging"
+    }
+  ],
+  "elapsed_s": 0.4
+}

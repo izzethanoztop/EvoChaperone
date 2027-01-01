@@ -1,0 +1,12 @@
+operation,target,mode,workers,n_items,wall_s,throughput_per_s,notes
+"analyze_structure (--ranker geometric, fast mode)",TTR_1F41_dimer.pdb,cold_offline,1,1,1.29,0.78,"pockets=11, bsa_max=899.4 A^2"
+"analyze_structure (--ranker evopocket, cold ESM-2 fp16)",TTR_1F41_dimer.pdb,cold_esm2_gpu,1,1,11.824,0.08,"pockets=10, cached_files=1"
+"analyze_structure (--ranker evopocket, warm disk cache)",TTR_1F41_dimer.pdb,warm_disk_cache,1,1,3.531,0.28,"pockets=10, speedup=3.3x"
+"analyze_structure (--ranker evopocket, warm RAM cache)",TTR_1F41_dimer.pdb,warm_ram_cache,1,1,3.6,0.28,"pockets=10, speedup=3.3x"
+"compute_interface_bsa (Shrake-Rupley dimer, cold)",TTR_1F41_dimer.pdb,cold,1,1,0.1945,5.1,max_bsa=899.4 A^2
+"compute_interface_bsa (Shrake-Rupley dimer, cached)",TTR_1F41_dimer.pdb,warm_cache,1,1,0.00025,3973.0,speedup=773x
+scan_class3_mutation (pyKVFinder cavity deltaV),TP53_1TUP_wt.pdb,single_thread,1,1,2.743,0.36,delta_v=0.0 A^3
+"batch_analyze (8 structures, geometric)",8x examples,serial,1,8,9.273,0.86,1.16 s/structure
+"batch_analyze (8 structures, geometric)",8x examples,parallel_4w,4,8,5.119,1.56,"0.64 s/structure, speedup=1.81x"
+"medchem_qc (10,000 SMILES: PAINS+BRENK+NIH+ReactiveRing+SA)","10,000 SMILES",serial,1,10000,57.008,175.4,pass=4000/10000 (175 mol/s)
+"medchem_qc (10,000 SMILES: PAINS+BRENK+NIH+ReactiveRing+SA)","10,000 SMILES",parallel_4w,4,10000,22.552,443.4,"pass=4000/10000 (443 mol/s, speedup=2.53x)"

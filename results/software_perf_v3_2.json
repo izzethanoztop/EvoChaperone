@@ -1,0 +1,108 @@
+{
+  "version": "3.2.0",
+  "python": "3.11.16",
+  "os": "Windows 10",
+  "cpu_count": 16,
+  "benchmarks": [
+    {
+      "benchmark": "compute_interface_bsa_cold",
+      "target": "TTR_1F41_dimer.pdb",
+      "workers": 1,
+      "n_items": 1,
+      "elapsed_s": 1.7977,
+      "throughput_per_min": 33.4,
+      "peak_py_mb": 9.26,
+      "notes": "BSA=899.44 A^2 (cKDTree + in-memory Shrake-Rupley)"
+    },
+    {
+      "benchmark": "compute_interface_bsa_cached",
+      "target": "TTR_1F41_dimer.pdb",
+      "workers": 1,
+      "n_items": 1,
+      "elapsed_s": 0.001091,
+      "throughput_per_min": 54990.4,
+      "peak_py_mb": 0.01,
+      "notes": "Speedup=1648x (stat-keyed cache)"
+    },
+    {
+      "benchmark": "TTR_dimer_analyze",
+      "target": "TTR_1F41_dimer.pdb",
+      "workers": 1,
+      "n_items": 1,
+      "elapsed_s": 20.0286,
+      "throughput_per_min": 3.0,
+      "peak_py_mb": 28.85,
+      "notes": "ranker=evopocket, pockets=10, bio_ifaces=1"
+    },
+    {
+      "benchmark": "TP53_domain_analyze",
+      "target": "TP53_1TUP_wt.pdb",
+      "workers": 1,
+      "n_items": 1,
+      "elapsed_s": 15.9433,
+      "throughput_per_min": 3.8,
+      "peak_py_mb": 23.22,
+      "notes": "ranker=evopocket, pockets=8, bio_ifaces=0"
+    },
+    {
+      "benchmark": "scan_class3_truncation",
+      "target": "TP53_1TUP_wt.pdb:Y220C",
+      "workers": 1,
+      "n_items": 1,
+      "elapsed_s": 17.6071,
+      "throughput_per_min": 3.4,
+      "peak_py_mb": 17.57,
+      "notes": "method=sidechain_truncation, dV=124.63 A^3"
+    },
+    {
+      "benchmark": "batch_analyze_8targets_w1",
+      "target": "8_structures_batch",
+      "workers": 1,
+      "n_items": 8,
+      "elapsed_s": 199.671,
+      "throughput_per_min": 2.4,
+      "peak_py_mb": 94.13,
+      "notes": "Sequential baseline (no HTML)"
+    },
+    {
+      "benchmark": "batch_analyze_8targets_w4",
+      "target": "8_structures_batch",
+      "workers": 4,
+      "n_items": 8,
+      "elapsed_s": 34.231,
+      "throughput_per_min": 14.0,
+      "peak_py_mb": 0.77,
+      "notes": "ProcessPoolExecutor speedup=5.83x"
+    },
+    {
+      "benchmark": "medchem_qc_1000_w1",
+      "target": "1000_SMILES",
+      "workers": 1,
+      "n_items": 1000,
+      "elapsed_s": 12.568,
+      "throughput_per_min": 4774.0,
+      "peak_py_mb": null,
+      "notes": "pass_rate=50.0%"
+    },
+    {
+      "benchmark": "medchem_qc_1000_w4",
+      "target": "1000_SMILES",
+      "workers": 4,
+      "n_items": 1000,
+      "elapsed_s": 7.836,
+      "throughput_per_min": 7656.6,
+      "peak_py_mb": null,
+      "notes": "speedup=1.60x"
+    },
+    {
+      "benchmark": "medchem_qc_10000_w4",
+      "target": "10000_SMILES",
+      "workers": 4,
+      "n_items": 10000,
+      "elapsed_s": 42.008,
+      "throughput_per_min": 14283.1,
+      "peak_py_mb": null,
+      "notes": "pass_rate=50.0% (incl. CSV export)"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+comparison,n_observed_atlas_variants,n_total_atlas_variants,pct_atlas_with_real_mpnn,mean_abs_diff_prob,max_abs_diff_prob,p95_abs_diff_prob,spearman_r,tier_agreement_pct
+real_mpnn_vs_neutral_imputed(-2.0),771,20722,3.72,0.0,0.0,0.0,1.0,100.0
+real_mpnn_vs_no_mpnn_model,771,20722,3.72,0.0,0.0,0.0,1.0,100.0
+neutral_imputed(-2.0)_vs_no_mpnn_model,771,20722,3.72,0.0,0.0,0.0,1.0,100.0
