@@ -1,0 +1,4 @@
+name,pdb,mutation,chain,smiles
+TTR_1F41_dimer,examples/TTR_1F41_dimer.pdb,,,"O=C(O)c1ccc2ccc(C(=O)N3CCC(Cl)=C(Cl)C3)cc2c1"
+TP53_1TUP_WT,examples/TP53_1TUP_wt.pdb,Y220C,A,"CN1c2ccccc2CC[C@H]1CNc1cccc(C(F)(F)F)c1C#N"
+TP53_37ZA_Y220C,examples/TP53_37ZA_y220c.pdb,,,"CNC(=O)C1=CC(=C(C=C1)NCC#CC2=CC3=C(C=CC=C3N2CC(F)(F)F)NC4CCN(CC4F)C)OC"
