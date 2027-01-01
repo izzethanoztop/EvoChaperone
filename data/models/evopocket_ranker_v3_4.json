@@ -1,0 +1,215 @@
+{
+  "version": "3.4.0",
+  "esm2_head_cv": {
+    "model_path": "data/models/evopocket_esm2_head_v3_3.npz",
+    "backbone": "facebook/esm2_t33_650M_UR50D",
+    "train_split": "CryptoBench official train-0..3 (strictly homology-disjoint from test N=160)",
+    "n_train_proteins": 751,
+    "n_eval_uniprots_embedded": 218,
+    "cv_folds": [
+      {
+        "val_fold": "train-0",
+        "n_val_proteins": 181,
+        "per_protein_auroc_mean": 0.7988,
+        "per_protein_auprc_mean": 0.3868
+      },
+      {
+        "val_fold": "train-1",
+        "n_val_proteins": 192,
+        "per_protein_auroc_mean": 0.823,
+        "per_protein_auprc_mean": 0.4278
+      },
+      {
+        "val_fold": "train-2",
+        "n_val_proteins": 185,
+        "per_protein_auroc_mean": 0.796,
+        "per_protein_auprc_mean": 0.3877
+      },
+      {
+        "val_fold": "train-3",
+        "n_val_proteins": 193,
+        "per_protein_auroc_mean": 0.8173,
+        "per_protein_auprc_mean": 0.3955
+      }
+    ],
+    "cv_mean_per_protein_auroc": 0.8088,
+    "cv_mean_per_protein_auprc": 0.3995
+  },
+  "class2_interface_gate": {
+    "enabled": true,
+    "zero_asbench_training": true,
+    "bsa_threshold_A2": 400.0,
+    "interchain_frac_threshold": 0.15,
+    "oligomer_esm_gate": 0.25,
+    "oligomer_apo_boost": 1.25
+  },
+  "learned_pocket_model_offline": {
+    "features": [
+      "apo_rrf",
+      "apo_raw_score",
+      "apo_rel",
+      "af_rrf",
+      "kv_rrf",
+      "n_sources",
+      "esm_top5",
+      "esm_rel",
+      "wcn_concave",
+      "apo_x_esm"
+    ],
+    "n_features": 10,
+    "scaler_mean": [
+      0.082517,
+      0.320729,
+      0.239675,
+      0.048458,
+      0.08085,
+      1.383904,
+      0.552196,
+      0.0,
+      0.109772,
+      0.150429
+    ],
+    "scaler_scale": [
+      0.087257,
+      0.541632,
+      0.347061,
+      0.086533,
+      0.090732,
+      0.630459,
+      0.308891,
+      0.264743,
+      0.03793,
+      0.266633
+    ],
+    "coef": [
+      0.418185,
+      -0.031756,
+      0.155172,
+      0.079681,
+      0.173855,
+      -0.093453,
+      0.744722,
+      0.709384,
+      -0.578161,
+      -0.107437
+    ],
+    "intercept": -0.798963
+  },
+  "learned_pocket_model_nim": {
+    "features": [
+      "apo_rrf",
+      "apo_raw_score",
+      "apo_rel",
+      "af_rrf",
+      "kv_rrf",
+      "n_sources",
+      "esm_top5",
+      "esm_rel",
+      "wcn_concave",
+      "apo_x_esm",
+      "dd_rrf",
+      "dd_raw_conf",
+      "dd_rel",
+      "dd_x_apo"
+    ],
+    "n_features": 14,
+    "scaler_mean": [
+      0.072122,
+      0.280211,
+      0.20944,
+      0.042429,
+      0.070633,
+      1.376722,
+      0.538853,
+      0.0,
+      0.108858,
+      0.131089,
+      0.033787,
+      0.033546,
+      0.119797,
+      0.026617
+    ],
+    "scaler_scale": [
+      0.086065,
+      0.517345,
+      0.334032,
+      0.082535,
+      0.088959,
+      0.656869,
+      0.310612,
+      0.267283,
+      0.0388,
+      0.253333,
+      0.078033,
+      0.097998,
+      0.30111,
+      0.153313
+    ],
+    "coef": [
+      0.239339,
+      0.080844,
+      0.04042,
+      -0.085793,
+      0.154707,
+      0.047763,
+      0.710264,
+      0.739885,
+      -0.5502,
+      -0.117979,
+      0.26675,
+      -0.020045,
+      0.28174,
+      0.040447
+    ],
+    "intercept": -0.858132
+  },
+  "oof_pocket_coefs_cryptobench_offline": {
+    "apo_rrf": 0.3808,
+    "apo_raw_score": -0.0342,
+    "apo_rel": 0.1304,
+    "af_rrf": 0.069,
+    "kv_rrf": 0.1585,
+    "n_sources": -0.0714,
+    "esm_top5": 0.7207,
+    "esm_rel": 0.6794,
+    "wcn_concave": -0.5418,
+    "apo_x_esm": -0.0582
+  },
+  "oof_pocket_coefs_cryptobench_nim": {
+    "apo_rrf": 0.2127,
+    "apo_raw_score": 0.0702,
+    "apo_rel": 0.0267,
+    "af_rrf": -0.0881,
+    "kv_rrf": 0.1455,
+    "n_sources": 0.0593,
+    "esm_top5": 0.6966,
+    "esm_rel": 0.7052,
+    "wcn_concave": -0.5105,
+    "apo_x_esm": -0.0837,
+    "dd_rrf": 0.2564,
+    "dd_raw_conf": -0.0246,
+    "dd_rel": 0.2762,
+    "dd_x_apo": 0.0493
+  },
+  "residue_weights": {
+    "fusion_law": "oof_stacked_noisy_or_logistic_v33",
+    "mean_oof_noisy_or_weight": 0.0,
+    "p2rank_apo": 0.1607,
+    "p2rank_afdb": 0.1223,
+    "esm2_cryptic": 0.3081,
+    "kv_apo": 0.0736,
+    "diffdock_apo": 0.3353
+  },
+  "pocket_weights": {
+    "p2rank_norm": 1.45,
+    "esm2_pocket_prob": 1.15,
+    "interchain_bonus": 0.72,
+    "kv_norm": 0.45,
+    "wcn_norm": 0.25,
+    "diffdock_norm": 1.3,
+    "afdb_consensus": 0.3,
+    "oligomer_esm_gate": 0.25,
+    "oligomer_apo_boost": 1.25
+  },
+  "rrf_k": 3.0
+}

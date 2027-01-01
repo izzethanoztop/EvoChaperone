@@ -1,0 +1,95 @@
+{
+  "version": "3.4.0",
+  "training_cohort": "5-gene balanced nested-LOGO (GLA, PAH, CFTR, GAA, GBA1; N=2,827)",
+  "wcn_formula": "exp(-max(0.0, wcn - 0.5) / 0.5)",
+  "n_biophys_features": 11,
+  "bio_features": [
+    "s_dist_active",
+    "s_not_core_veto",
+    "s_thermo_soft",
+    "s_ddg_sweetspot",
+    "s_wcn_open",
+    "s_rsa_exp",
+    "s_non_buried_hbloss",
+    "s_non_pro",
+    "s_hyd_cons",
+    "s_pocket_prox",
+    "s_oligo_prox"
+  ],
+  "scaler_mean": {
+    "s_dist_active": 0.719933,
+    "s_not_core_veto": 0.951539,
+    "s_thermo_soft": 0.750747,
+    "s_ddg_sweetspot": 0.712733,
+    "s_wcn_open": 0.274511,
+    "s_rsa_exp": 0.36261,
+    "s_non_buried_hbloss": 0.868058,
+    "s_non_pro": 0.877255,
+    "s_hyd_cons": 0.548468,
+    "s_pocket_prox": 0.774249,
+    "s_oligo_prox": 0.197106
+  },
+  "scaler_scale": {
+    "s_dist_active": 0.249062,
+    "s_not_core_veto": 0.214739,
+    "s_thermo_soft": 0.239689,
+    "s_ddg_sweetspot": 0.253309,
+    "s_wcn_open": 0.206401,
+    "s_rsa_exp": 0.271342,
+    "s_non_buried_hbloss": 0.338428,
+    "s_non_pro": 0.328144,
+    "s_hyd_cons": 0.265541,
+    "s_pocket_prox": 0.248695,
+    "s_oligo_prox": 0.205218
+  },
+  "full_model": {
+    "b0": 0.598265,
+    "w_am": 0.406451,
+    "platt_a": 0.89036,
+    "platt_b": -0.002944,
+    "c_glob": {
+      "s_dist_active": 0.0,
+      "s_not_core_veto": 0.0,
+      "s_thermo_soft": 0.258113,
+      "s_ddg_sweetspot": 0.0,
+      "s_wcn_open": 0.0,
+      "s_rsa_exp": 0.0,
+      "s_non_buried_hbloss": 0.18393,
+      "s_non_pro": 0.022947,
+      "s_hyd_cons": 0.036537,
+      "s_pocket_prox": 0.291058,
+      "s_oligo_prox": 0.04549
+    },
+    "c_gate": {
+      "s_dist_active": 0.0,
+      "s_not_core_veto": 0.473487,
+      "s_thermo_soft": 0.208775,
+      "s_ddg_sweetspot": 0.0,
+      "s_wcn_open": 0.0,
+      "s_rsa_exp": 0.172212,
+      "s_non_buried_hbloss": 0.190646,
+      "s_non_pro": 0.0,
+      "s_hyd_cons": 0.0,
+      "s_pocket_prox": 0.0,
+      "s_oligo_prox": 0.0
+    }
+  },
+  "biophys_only_model": {
+    "b0": 0.212603,
+    "platt_a": 0.868721,
+    "platt_b": 0.020301,
+    "c_glob": {
+      "s_dist_active": 0.0,
+      "s_not_core_veto": 0.394405,
+      "s_thermo_soft": 0.531679,
+      "s_ddg_sweetspot": 0.120473,
+      "s_wcn_open": 0.0,
+      "s_rsa_exp": 0.257333,
+      "s_non_buried_hbloss": 0.170838,
+      "s_non_pro": 0.019871,
+      "s_hyd_cons": 0.083056,
+      "s_pocket_prox": 0.0,
+      "s_oligo_prox": 0.0
+    }
+  }
+}

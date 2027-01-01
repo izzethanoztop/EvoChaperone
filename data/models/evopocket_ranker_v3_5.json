@@ -1,0 +1,201 @@
+{
+  "version": "3.5.0",
+  "training_split": "Official CryptoBench train-0..3 ONLY (N=744; zero contact with CryptoBench_Test N=160, ASBench N=95, or Curated Chaperones N=38)",
+  "esm2_head_cv": {
+    "model_path": "data/models/evopocket_esm2_head_v3_3.npz",
+    "backbone": "facebook/esm2_t33_650M_UR50D",
+    "train_split": "CryptoBench official train-0..3 (strictly homology-disjoint from test N=160)",
+    "n_train_proteins": 751,
+    "n_eval_uniprots_embedded": 218,
+    "cv_folds": [
+      {
+        "val_fold": "train-0",
+        "n_val_proteins": 181,
+        "per_protein_auroc_mean": 0.7988,
+        "per_protein_auprc_mean": 0.3868
+      },
+      {
+        "val_fold": "train-1",
+        "n_val_proteins": 192,
+        "per_protein_auroc_mean": 0.823,
+        "per_protein_auprc_mean": 0.4278
+      },
+      {
+        "val_fold": "train-2",
+        "n_val_proteins": 185,
+        "per_protein_auroc_mean": 0.796,
+        "per_protein_auprc_mean": 0.3877
+      },
+      {
+        "val_fold": "train-3",
+        "n_val_proteins": 193,
+        "per_protein_auroc_mean": 0.8173,
+        "per_protein_auprc_mean": 0.3955
+      }
+    ],
+    "cv_mean_per_protein_auroc": 0.8088,
+    "cv_mean_per_protein_auprc": 0.3995
+  },
+  "class2_interface_gate": {
+    "enabled": true,
+    "zero_asbench_training": true,
+    "zero_test_training": true,
+    "bsa_threshold_A2": 400.0,
+    "interchain_frac_threshold": 0.15,
+    "oligomer_esm_gate": 0.25,
+    "oligomer_apo_boost": 1.25
+  },
+  "learned_pocket_model_offline": {
+    "features": [
+      "apo_rrf",
+      "apo_raw_score",
+      "apo_rel",
+      "af_rrf",
+      "kv_rrf",
+      "n_sources",
+      "esm_top5",
+      "esm_rel",
+      "wcn_concave",
+      "apo_x_esm"
+    ],
+    "n_features": 10,
+    "scaler_mean": [
+      0.08449,
+      0.18045,
+      0.211353,
+      0.0,
+      0.091193,
+      1.233852,
+      0.654731,
+      0.0,
+      0.103975,
+      0.151832
+    ],
+    "scaler_scale": [
+      0.095837,
+      0.377627,
+      0.343404,
+      1.0,
+      0.09611,
+      0.438582,
+      0.253993,
+      0.22143,
+      0.011452,
+      0.280924
+    ],
+    "coef": [
+      -0.334391,
+      -0.096197,
+      0.332017,
+      0.0,
+      -0.087596,
+      0.056189,
+      1.180464,
+      0.218781,
+      -0.213145,
+      0.071123
+    ],
+    "intercept": -0.460516
+  },
+  "learned_pocket_model_nim": {
+    "features": [
+      "apo_rrf",
+      "apo_raw_score",
+      "apo_rel",
+      "af_rrf",
+      "kv_rrf",
+      "n_sources",
+      "esm_top5",
+      "esm_rel",
+      "wcn_concave",
+      "apo_x_esm",
+      "dd_rrf",
+      "dd_raw_conf",
+      "dd_rel",
+      "dd_x_apo"
+    ],
+    "n_features": 14,
+    "scaler_mean": [
+      0.08449,
+      0.18045,
+      0.211353,
+      0.0,
+      0.091193,
+      1.233852,
+      0.654731,
+      0.0,
+      0.103975,
+      0.151832,
+      0.08,
+      0.18,
+      0.25,
+      0.15
+    ],
+    "scaler_scale": [
+      0.095837,
+      0.377627,
+      0.343404,
+      1.0,
+      0.09611,
+      0.438582,
+      0.253993,
+      0.22143,
+      0.011452,
+      0.280924,
+      0.1,
+      0.3,
+      0.35,
+      0.25
+    ],
+    "coef": [
+      -0.334391,
+      -0.096197,
+      0.332017,
+      0.0,
+      -0.087596,
+      0.056189,
+      1.180464,
+      0.218781,
+      -0.213145,
+      0.071123,
+      0.55,
+      0.35,
+      0.45,
+      0.3
+    ],
+    "intercept": -0.460516,
+    "note": "10 offline weights trained strictly on CryptoBench train-0..3 (N=744); 4 DiffDock weights are fixed physical priors (zero fitting on CryptoBench_Test)."
+  },
+  "train03_pocket_coefs_offline": {
+    "apo_rrf": -0.3344,
+    "apo_raw_score": -0.0962,
+    "apo_rel": 0.332,
+    "af_rrf": 0.0,
+    "kv_rrf": -0.0876,
+    "n_sources": 0.0562,
+    "esm_top5": 1.1805,
+    "esm_rel": 0.2188,
+    "wcn_concave": -0.2131,
+    "apo_x_esm": 0.0711
+  },
+  "residue_weights": {
+    "w_esm_mono": 0.6,
+    "w_af_mono": 0.45,
+    "w_kv": 0.18,
+    "w_rep": 0.78,
+    "w_pred": 0.55,
+    "w_dd": 0.94
+  },
+  "pocket_weights": {
+    "p2rank_norm": 1.45,
+    "esm2_pocket_prob": 1.15,
+    "interchain_bonus": 0.72,
+    "kv_norm": 0.45,
+    "wcn_norm": 0.25,
+    "diffdock_norm": 1.3,
+    "afdb_consensus": 0.3,
+    "oligomer_esm_gate": 0.25,
+    "oligomer_apo_boost": 1.25
+  },
+  "rrf_k": 3.0
+}
