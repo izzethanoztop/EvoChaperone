@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+title: "EvoChaperone: Evaluating Unbound Protein Structures and Evolutionary Priors for Drug-Binding Pocket Discovery"
+message: "Please cite this software and, if you use the archived data, the Zenodo dataset listed below."
+type: software
+version: 3.6.2
+date-released: "2026-12-18"
+license: MIT
+repository-code: "https://github.com/izzethanoztop/EvoChaperone"
+url: "https://github.com/izzethanoztop/EvoChaperone"
+keywords:
+  - pharmacological chaperones
+  - multi-state pocket discovery
+  - clinical variant triage
+  - virtual screening
+  - reactive-ring filtering
+  - molecular dynamics
+authors:
+  - family-names: "Öztop"
+    given-names: "İzzethan"
+    orcid: "https://orcid.org/0000-0002-3735-2910"
+    email: "izzethanoztop@gmail.com"
+    affiliation: "Department of Molecular Biology and Genetics, Graduate School of Natural and Applied Sciences, Karadeniz Technical University, 61080 Trabzon, Türkiye"
+references:
+  - type: data
+    title: "EvoChaperone v3.6.2 Archival Dataset: Trained Models, Proteome Variant Atlas, Input-Only Unbound Pocket Benchmarks, Virtual Screening, and Explicit-Solvent MD/PMF Data"
+    authors:
+      - family-names: "Öztop"
+        given-names: "İzzethan"
+        orcid: "https://orcid.org/0000-0002-3735-2910"
+    version: "3.6.2"
+    year: 2026
+    doi: "10.5281/zenodo.25340749"
+    url: "https://zenodo.org/records/25340749"
+    publisher:
+      name: Zenodo

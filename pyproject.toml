@@ -1,0 +1,83 @@
+[project]
+name = "evochaperone"
+version = "3.6.2"
+description = "EvoChaperone: Multi-State Structural Atlas and Open-Source Platform for Pharmacological Chaperone Rescue Pocket Discovery"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "İzzethan Öztop", email = "izzethanoztop@gmail.com"}]
+keywords = [
+  "pharmacological-chaperones",
+  "cryptic-pockets",
+  "protein-misfolding",
+  "structural-bioinformatics",
+  "drug-discovery",
+]
+dependencies = [
+  "numpy>=1.26",
+  "pandas>=2.0",
+  "scipy>=1.11",
+  "pyarrow>=14",
+  "biopython>=1.83",
+  "requests>=2.31",
+  "scikit-learn>=1.3",
+  "statsmodels>=0.14",
+  "pykvfinder>=0.9",
+  "tqdm>=4.66",
+]
+
+[project.urls]
+Homepage = "https://github.com/izzethanoztop/EvoChaperone"
+Repository = "https://github.com/izzethanoztop/EvoChaperone"
+Issues = "https://github.com/izzethanoztop/EvoChaperone/issues"
+Zenodo = "https://doi.org/10.5281/zenodo.25340749"
+
+[project.scripts]
+evochaperone = "evochaperone.cli:main"
+
+[project.optional-dependencies]
+app = [
+  "streamlit>=1.30",
+  "py3Dmol>=2.0",
+  "matplotlib>=3.8",
+  "seaborn>=0.13",
+]
+md = [
+  "openmm>=8.1",
+  "pdbfixer>=1.9",
+  "rdkit>=2023.9",
+]
+ml = [
+  "torch>=2.2",
+  "transformers>=4.40",
+]
+dev = [
+  "pytest>=8.0",
+  "ruff>=0.4",
+  "rdkit>=2023.9",
+]
+all = ["evochaperone[app,md,ml,dev]"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/evochaperone"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+markers = [
+  "local_data: tests requiring external EVOCHAP_ROOT full dataset",
+  "live_nim: live NVIDIA NIM API smoke tests requiring EVOCHAPERONE_NIM_LIVE=1",
+]
+addopts = "-m 'not local_data and not live_nim'"
+
+[tool.ruff]
+line-length = 110
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "W"]
+ignore = ["E501", "E702"]
