@@ -1,0 +1,11 @@
+{
+  "version": "3.6.0",
+  "model": "LBM-EPFL/PeSTo i_v4_1_2021-09-07_11-21 (channel 3: ligand, ZERO truncation)",
+  "n_targets": 255,
+  "n_previously_truncated_rerun_full": 48,
+  "n_truncated": 0,
+  "n_cb_ok": 160,
+  "n_asb_ok": 95,
+  "elapsed_s": 3002.5,
+  "per_chain_fallback_count": 2
+}

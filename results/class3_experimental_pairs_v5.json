@@ -1,0 +1,98 @@
+[
+  {
+    "pair": "TP53_Y220C_apo",
+    "wt_pdb": "1TUP",
+    "mut_pdb": "37ZA",
+    "pos": 220,
+    "wt_aa": "Y",
+    "mut_aa": "C",
+    "all_diffs": "Y220C",
+    "wt_cavity_vol": 81.0,
+    "mut_cavity_vol": 130.46,
+    "delta_cavity_vol": 49.46
+  },
+  {
+    "pair": "TP53_Y220C_PK083",
+    "wt_pdb": "2OCJ",
+    "mut_pdb": "2VUK",
+    "pos": 220,
+    "wt_aa": "Y",
+    "mut_aa": "C",
+    "all_diffs": "M133L;V203A;Y220C;N239Y;N268D",
+    "wt_cavity_vol": 27.65,
+    "mut_cavity_vol": 182.95,
+    "delta_cavity_vol": 155.3
+  },
+  {
+    "pair": "TP53_Y220C_MB710",
+    "wt_pdb": "2OCJ",
+    "mut_pdb": "5O1I",
+    "pos": 220,
+    "wt_aa": "Y",
+    "mut_aa": "C",
+    "all_diffs": "M133L;V203A;Y220C;N239Y;N268D",
+    "wt_cavity_vol": 27.65,
+    "mut_cavity_vol": 135.21,
+    "delta_cavity_vol": 107.56
+  },
+  {
+    "pair": "T4Lys_L99A",
+    "wt_pdb": "2LZM",
+    "mut_pdb": "1L90",
+    "pos": 99,
+    "wt_aa": "L",
+    "mut_aa": "A",
+    "all_diffs": "C54T;C97A;L99A",
+    "wt_cavity_vol": 17.28,
+    "mut_cavity_vol": 117.07,
+    "delta_cavity_vol": 99.79
+  },
+  {
+    "pair": "T4Lys_L99F_ctrl",
+    "wt_pdb": "2LZM",
+    "mut_pdb": "1L91",
+    "pos": 99,
+    "wt_aa": "L",
+    "mut_aa": "F",
+    "all_diffs": "C54T;C97A;L99F",
+    "wt_cavity_vol": 17.28,
+    "mut_cavity_vol": 21.82,
+    "delta_cavity_vol": 4.54
+  },
+  {
+    "pair": "T4Lys_L99I_ctrl",
+    "wt_pdb": "2LZM",
+    "mut_pdb": "1L92",
+    "pos": 99,
+    "wt_aa": "L",
+    "mut_aa": "I",
+    "all_diffs": "C54T;C97A;L99I",
+    "wt_cavity_vol": 17.28,
+    "mut_cavity_vol": 24.84,
+    "delta_cavity_vol": 7.56
+  },
+  {
+    "pair": "T4Lys_L99M_ctrl",
+    "wt_pdb": "2LZM",
+    "mut_pdb": "1L93",
+    "pos": 99,
+    "wt_aa": "L",
+    "mut_aa": "M",
+    "all_diffs": "C54T;C97A;L99M",
+    "wt_cavity_vol": 17.28,
+    "mut_cavity_vol": 40.18,
+    "delta_cavity_vol": 22.9
+  },
+  {
+    "pair": "T4Lys_F153V",
+    "wt_pdb": "2LZM",
+    "mut_pdb": "1L95",
+    "pos": 153,
+    "wt_aa": "F",
+    "mut_aa": "V",
+    "all_diffs": "C54T;C97A;F153V",
+    "wt_cavity_vol": 17.28,
+    "mut_cavity_vol": 0.0,
+    "delta_cavity_vol": -17.28
+  }
+]

@@ -1,0 +1,20 @@
+cohort_scope,n_total,n_positive,n_negative,n_ambiguous_or_na,n_direct_single_allele,n_direct_clinical_genotype,n_compound_het_genotype,n_regulatory_label,n_phenotype_inferred,n_proxy_unassayed,n_ambiguous_variable,n_mechanistic_control,n_unverified,note
+All_curated_7genes,2841,2044,796,1,1854,10,16,467,271,195,1,27,0,"All 2,841 sequence-verified records across 7 genes"
+Old_5gene_LOGO_cleaned_v35_v36,2815,2035,779,1,1854,10,16,467,271,195,1,1,0,"Previously N=2,815 after removing 12 pure UniProt GBA1 controls"
+Old_DirectExp_3G_N2127_reconciliation,2127,1546,580,1,1828,10,16,0,271,0,1,1,0,"Reconciles old N=2,127: 1,817 GLA direct + 11 GBA1 direct + 16 GBA1 comp-het + 1 GBA1 mech(C62W) + 31 GBA1 severity + 10 PAH genotype + 1 PAH variable + 240 PAH APV"
+Old_DirectExp_3G_AMgt090_N283_reconciliation,283,47,235,1,177,3,4,0,97,0,1,1,0,Reconciles old AM>0.90 N=283 subgroup (shows exact non-direct rows inside AM>0.90)
+Gene::GLA,1817,1373,444,0,1817,0,0,0,0,0,0,0,0,Per-gene breakdown for GLA
+Gene::CFTR,563,464,99,0,0,0,0,467,0,96,0,0,0,Per-gene breakdown for CFTR
+Gene::PAH,251,138,112,1,0,10,0,0,240,0,1,0,0,Per-gene breakdown for PAH
+Gene::GAA,125,25,100,0,26,0,0,0,0,99,0,0,0,Per-gene breakdown for GAA
+Gene::GBA1,71,35,36,0,11,0,16,0,31,0,0,13,0,Per-gene breakdown for GBA1
+Gene::TP53,8,3,5,0,0,0,0,0,0,0,0,8,0,Per-gene breakdown for TP53
+Gene::TTR,6,6,0,0,0,0,0,0,0,0,0,6,0,Per-gene breakdown for TTR
+Primary_Direct_SingleAllele_All,1854,1407,447,0,1854,0,0,0,0,0,0,0,0,"100% verified single-allele/homozygous drug assays (GLA=1,817; GAA=26 [1 neg]; GBA1=11 [2 neg])"
+Primary_Direct_GLA_Only_TwoClassPowered,1817,1373,444,0,1817,0,0,0,0,0,0,0,0,"Only gene in 5-gene panel with >=5 direct single-allele negatives (1,373 pos / 444 neg)"
+GLA_Sub::Galafold_API_BinaryOnly,1261,1114,147,0,1261,0,0,0,0,0,0,0,0,Binary GLP HEK293 call from Galafold API only (no raw fold/%WT stored in local table)
+GLA_Sub::Benjamin2017_BothNumericVerified,284,245,39,0,284,0,0,0,0,0,0,0,0,Both quantitative fold and absolute %WT increase stored and verified against >=1.2x AND >=3% WT threshold
+GLA_Sub::Benjamin2017_AbsOnly,72,14,58,0,72,0,0,0,0,0,0,0,0,Quantitative absolute %WT increase stored without separate fold column
+GLA_Sub::Benjamin2017_NoNumericStored,200,0,200,0,200,0,0,0,0,0,0,0,0,Matched to Benjamin 2017 + Galafold API without numeric columns stored in local CSV
+External_Direct_SingleAllele_CFTR_DMS_McDonald2024_Source100,100,70,30,0,100,0,0,0,0,0,0,0,0,All 100 missense variants from McDonald 2024 PLOS ONE S4 (McKee 2023 PNAS VX-661+VX-445 surface expression; thresholds >=1000 AU AND >=1.5x -> 70 pos / 30 neg)
+External_Direct_SingleAllele_CFTR_DMS_Analyzed96,96,66,30,0,96,0,0,0,0,0,0,0,0,"96/100 variants matched by inner join to legacy 563-variant CFTR feature table (4 positive variants D110Y, T360K, D1152H, L1156F excluded by inner join despite full AFDB v6/cryo-EM coverage; 19/96 labels differ from mixed FDA/ClinVar cohort)"

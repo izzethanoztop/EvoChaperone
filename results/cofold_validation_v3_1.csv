@@ -1,0 +1,17 @@
+cache_hash,target,ligand_name,canonical_smiles,boltz2_confidence,boltz2_iptm,boltz2_lig_iptm,boltz2_pic50,boltz2_affinity_prob,protein_ca_rmsd_A,centroid_dist_vs_dock_A,sym_heavy_rmsd_vs_dock_A,matched_chains,pocket_ca_85A_frac
+0bd014751a00,TP53_Y220C,Aspirin_decoy,CC(=O)Oc1ccccc1C(=O)O,0.91,0.768,0.768,5.584,0.264,0.001,0.0,0.0,A,1.0
+1f7cdea92a9e,TP53_Y220C,Fc1cc(Cc2ccccc2)ccc1Br,Fc1cc(Cc2ccccc2)ccc1Br,0.948,0.926,0.926,5.925,0.135,,,,,1.0
+3490ef98b184,TTR,Gen_TTR_2_MolMIM,O=C(O)c1ccc(C=C2C=C(Cl)C=C2Cl)cc1C(=O)O,0.914,0.776,0.776,7.454,0.477,,,,,0.5
+49a3fcd63b3d,TTR,Gen_TTR_1_MolMIM,O=C1C=CC(c2c(Cl)c(Cl)cc3cc(C(=O)O)ccc23)=C1,0.919,0.82,0.82,7.411,0.574,0.688,25.349,25.638,BA,0.375
+6c98cd86d1fd,TTR,Gen_TTR_3_MolMIM,O=C(O)c1ccc2ccc(C(=O)N3CCC(Cl)=C(Cl)C3)cc2c1,0.915,0.821,0.821,7.054,0.412,0.767,2.314,5.595,AB,0.25
+7de888960de4,TP53_Y220C,PhiKan083_pos,CCn1c2ccccc2c2cc(CNC)ccc21,0.961,0.983,0.983,7.156,0.648,0.469,1.107,1.181,A,1.0
+8f9c7debf4b9,TP53_Y220C,Gen_TP53_2_MolMIM,CN1c2ccccc2CC[C@H]1CNc1cccc(C(F)(F)F)c1C#N,0.936,0.953,0.953,7.918,0.547,0.894,11.312,11.617,A,1.0
+a38b12147d4e,TTR,Aspirin_decoy,CC(=O)Oc1ccccc1C(=O)O,0.928,0.881,0.881,4.902,0.383,0.767,1.185,2.521,CD,0.25
+a4bf7be79f55,TTR,Tafamidis,O=C(O)c1ccc2nc(-c3cc(Cl)cc(Cl)c3)oc2c1,0.922,0.845,0.845,7.193,0.555,1.069,3.508,4.395,AB,0.375
+a8030336c56c,TP53_Y220C,PhiKan083_pos,CCn1c2ccccc2c2cc(CNC)ccc21,0.961,0.983,0.983,7.156,0.648,0.483,1.147,1.224,A,1.0
+c1c127b881a6,TP53_Y220C,Rezatapopt,CNC(=O)c1ccc(NCC#Cc2cc3c(NC4CCN(C)CC4F)cccc3n2CC(F)(F)F)c(OC)c1,0.947,0.944,0.944,8.77,0.797,0.342,1.089,2.876,A,1.0
+cc87b79e3a71,TP53_Y220C,Gen_TP53_1_GenMol,COc1cccc(C(=O)Nc2ccc(Cl)cc2C)c1,0.953,0.958,0.958,7.284,0.35,,,,,1.0
+d92e781f1c88,TP53_Y220C,Rezatapopt,CNC(=O)c1ccc(NCC#Cc2cc3c(NC4CCN(C)CC4F)cccc3n2CC(F)(F)F)c(OC)c1,0.89,0.898,0.898,7.321,0.136,1.087,32.813,33.416,A,0.0
+e125ad7e29c1,TP53_Y220C,Rezatapopt,CNC(=O)c1ccc(NCC#Cc2cc3c(NC4CCN(C)CC4F)cccc3n2CC(F)(F)F)c(OC)c1,0.949,0.964,0.964,8.823,0.82,0.001,1.053,3.053,A,1.0
+ec073e0120e7,TTR,Tafamidis,O=C(O)c1ccc2nc(-c3cc(Cl)cc(Cl)c3)oc2c1,0.922,0.778,0.778,7.108,0.535,0.769,2.967,4.431,DC,0.375
+fb2f25bd8455,TP53_Y220C,Gen_TP53_3_MolMIM,NCCc1ccc2ccccc2c(=O)c1,0.934,0.947,0.947,6.33,0.418,,,,,1.0

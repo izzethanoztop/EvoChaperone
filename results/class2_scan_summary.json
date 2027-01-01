@@ -1,0 +1,2332 @@
+{
+  "n_candidates": 312,
+  "n_ok": 177,
+  "n_class_II_genes": 30,
+  "n_class_II_pockets": 128,
+  "results": [
+    {
+      "gene": "TP53",
+      "status": "exists"
+    },
+    {
+      "gene": "GLA",
+      "status": "exists"
+    },
+    {
+      "gene": "CFTR",
+      "status": "exists"
+    },
+    {
+      "gene": "PAH",
+      "status": "exists"
+    },
+    {
+      "gene": "G6PD",
+      "status": "exists"
+    },
+    {
+      "gene": "TTR",
+      "status": "exists"
+    },
+    {
+      "gene": "CBS",
+      "status": "exists"
+    },
+    {
+      "gene": "ACADM",
+      "status": "exists"
+    },
+    {
+      "gene": "MMUT",
+      "status": "exists"
+    },
+    {
+      "gene": "ALPL",
+      "status": "exists"
+    },
+    {
+      "gene": "OTC",
+      "status": "exists"
+    },
+    {
+      "gene": "PMM2",
+      "status": "exists"
+    },
+    {
+      "gene": "ASS1",
+      "status": "exists"
+    },
+    {
+      "gene": "COL1A2",
+      "status": "failed",
+      "error": "no chain mapped to UniProt"
+    },
+    {
+      "gene": "COL1A1",
+      "status": "failed",
+      "error": "no chain mapped to UniProt"
+    },
+    {
+      "gene": "COL3A1",
+      "status": "failed",
+      "error": "no chain mapped to UniProt"
+    },
+    {
+      "gene": "KCNQ1",
+      "status": "exists"
+    },
+    {
+      "gene": "MYH7",
+      "status": "failed",
+      "error": "no chain mapped to UniProt"
+    },
+    {
+      "gene": "COL4A3",
+      "status": "exists"
+    },
+    {
+      "gene": "KCNQ2",
+      "status": "no_pdb"
+    },
+    {
+      "gene": "HNF1A",
+      "status": "exists"
+    },
+    {
+      "gene": "MSH2",
+      "status": "exists"
+    },
+    {
+      "gene": "NOTCH3",
+      "status": "exists"
+    },
+    {
+      "gene": "GCDH",
+      "status": "exists"
+    },
+    {
+      "gene": "VHL",
+      "status": "exists"
+    },
+    {
+      "gene": "RYR1",
+      "status": "no_multimer"
+    },
+    {
+      "gene": "PTPN11",
+      "status": "exists"
+    },
+    {
+      "gene": "RS1",
+      "status": "no_pdb"
+    },
+    {
+      "gene": "COL2A1",
+      "status": "failed",
+      "error": "no chain mapped to UniProt"
+    },
+    {
+      "gene": "COL4A4",
+      "status": "failed",
+      "error": "no chain mapped to UniProt"
+    },
+    {
+      "gene": "LMNA",
+      "status": "exists"
+    },
+    {
+      "gene": "ABCD1",
+      "status": "no_pdb"
+    },
+    {
+      "gene": "FH",
+      "status": "exists"
+    },
+    {
+      "gene": "GALT",
+      "status": "exists"
+    },
+    {
+      "gene": "RHO",
+      "status": "no_multimer"
+    },
+    {
+      "gene": "MLH1",
+      "status": "failed",
+      "error": "no chain mapped to UniProt"
+    },
+    {
+      "gene": "BRCA2",
+      "status": "failed",
+      "error": "no chain mapped to UniProt"
+    },
+    {
+      "gene": "GJB2",
+      "status": "exists"
+    },
+    {
+      "gene": "CAPN3",
+      "status": "exists"
+    },
+    {
+      "gene": "GLB1",
+      "status": "exists"
+    },
+    {
+      "gene": "ITGA2B",
+      "status": "exists"
+    },
+    {
+      "gene": "ABCC8",
+      "status": "no_pdb"
+    },
+    {
+      "gene": "ACADVL",
+      "status": "exists"
+    },
+    {
+      "gene": "F9",
+      "status": "exists"
+    },
+    {
+      "gene": "PRPH2",
+      "status": "no_pdb"
+    },
+    {
+      "gene": "CASR",
+      "status": "exists"
+    },
+    {
+      "gene": "CLCN1",
+      "status": "no_pdb"
+    },
+    {
+      "gene": "BRAF",
+      "status": "exists"
+    },
+    {
+      "gene": "SPAST",
+      "status": "exists"
+    },
+    {
+      "gene": "TUBA1A",
+      "status": "failed",
+      "error": "no chain mapped to UniProt"
+    },
+    {
+      "gene": "GALNS",
+      "status": "exists"
+    },
+    {
+      "gene": "KCNH2",
+      "status": "no_multimer"
+    },
+    {
+      "gene": "SOD1",
+      "status": "exists"
+    },
+    {
+      "gene": "FGFR2",
+      "status": "exists"
+    },
+    {
+      "gene": "NAGLU",
+      "status": "no_multimer"
+    },
+    {
+      "gene": "ASL",
+      "status": "exists"
+    },
+    {
+      "gene": "GLDC",
+      "status": "exists"
+    },
+    {
+      "gene": "PSEN1",
+      "status": "no_pdb"
+    },
+    {
+      "gene": "PIK3CA",
+      "status": "exists"
+    },
+    {
+      "gene": "MSH6",
+      "status": "exists"
+    },
+    {
+      "gene": "GALC",
+      "status": "no_pdb"
+    },
+    {
+      "gene": "ARSA",
+      "status": "failed",
+      "error": "no chain mapped to UniProt"
+    },
+    {
+      "gene": "RAG1",
+      "status": "no_pdb"
+    },
+    {
+      "gene": "AR",
+      "status": "exists"
+    },
+    {
+      "gene": "AGXT",
+      "status": "exists"
+    },
+    {
+      "gene": "DYNC1H1",
+      "status": "exists"
+    },
+    {
+      "gene": "GUCY2D",
+      "status": "no_pdb"
+    },
+    {
+      "gene": "GNE",
+      "status": "exists"
+    },
+    {
+      "gene": "EDA",
+      "status": "exists"
+    },
+    {
+      "gene": "F11",
+      "status": "exists"
+    },
+    {
+      "gene": "PKD1",
+      "status": "no_pdb"
+    },
+    {
+      "gene": "HEXA",
+      "status": "exists"
+    },
+    {
+      "gene": "SERPINC1",
+      "status": "exists"
+    },
+    {
+      "gene": "ITGB3",
+      "status": "failed",
+      "error": "no chain mapped to UniProt"
+    },
+    {
+      "gene": "ASPA",
+      "status": "exists"
+    },
+    {
+      "gene": "KCNB1",
+      "status": "exists"
+    },
+    {
+      "gene": "TGFBR2",
+      "status": "exists"
+    },
+    {
+      "gene": "GRIN2B",
+      "status": "failed",
+      "error": "no chain mapped to UniProt"
+    },
+    {
+      "gene": "LPL",
+      "status": "exists"
+    },
+    {
+      "gene": "MYOC",
+      "status": "no_multimer"
+    },
+    {
+      "gene": "ACAT1",
+      "status": "exists"
+    },
+    {
+      "gene": "CDKN2A",
+      "status": "exists"
+    },
+    {
+      "gene": "CDH23",
+      "status": "no_multimer"
+    },
+    {
+      "gene": "EIF2B5",
+      "status": "no_multimer"
+    },
+    {
+      "gene": "PTS",
+      "status": "exists"
+    },
+    {
+      "gene": "BCKDHA",
+      "status": "exists"
+    },
+    {
+      "gene": "FGFR3",
+      "status": "exists"
+    },
+    {
+      "gene": "COL6A2",
+      "status": "no_pdb"
+    },
+    {
+      "gene": "HGD",
+      "status": "exists"
+    },
+    {
+      "gene": "KCNT1",
+      "status": "no_pdb"
+    },
+    {
+      "gene": "KRT5",
+      "status": "exists"
+    },
+    {
+      "gene": "FKRP",
+      "status": "exists"
+    },
+    {
+      "gene": "FGFR1",
+      "status": "exists"
+    },
+    {
+      "gene": "STAT3",
+      "status": "exists"
+    },
+    {
+      "gene": "MMACHC",
+      "status": "exists"
+    },
+    {
+      "gene": "PMS2",
+      "status": "exists"
+    },
+    {
+      "gene": "HOGA1",
+      "status": "exists"
+    },
+    {
+      "gene": "COL6A1",
+      "status": "no_pdb"
+    },
+    {
+      "gene": "DYNC2H1",
+      "status": "no_multimer"
+    },
+    {
+      "gene": "PYGM",
+      "status": "exists"
+    },
+    {
+      "gene": "PAX3",
+      "status": "exists"
+    },
+    {
+      "gene": "MVK",
+      "status": "no_multimer"
+    },
+    {
+      "gene": "KCNJ2",
+      "status": "failed",
+      "error": "no chain mapped to UniProt"
+    },
+    {
+      "gene": "GRIN1",
+      "status": "exists"
+    },
+    {
+      "gene": "ABCA3",
+      "status": "no_pdb"
+    },
+    {
+      "gene": "HRAS",
+      "status": "exists"
+    },
+    {
+      "gene": "KCNJ11",
+      "status": "no_pdb"
+    },
+    {
+      "gene": "MYH9",
+      "status": "exists"
+    },
+    {
+      "gene": "RAF1",
+      "status": "failed",
+      "error": "no chain mapped to UniProt"
+    },
+    {
+      "gene": "LRP5",
+      "status": "no_pdb"
+    },
+    {
+      "gene": "MAP2K1",
+      "status": "exists"
+    },
+    {
+      "gene": "F7",
+      "status": "exists"
+    },
+    {
+      "gene": "TUBB3",
+      "status": "exists"
+    },
+    {
+      "gene": "MTHFR",
+      "status": "exists"
+    },
+    {
+      "gene": "TMEM67",
+      "status": "no_pdb"
+    },
+    {
+      "gene": "STK11",
+      "status": "exists"
+    },
+    {
+      "gene": "TH",
+      "status": "exists"
+    },
+    {
+      "gene": "PDE6B",
+      "status": "no_pdb"
+    },
+    {
+      "gene": "EXT1",
+      "status": "no_pdb"
+    },
+    {
+      "gene": "SMAD3",
+      "status": "exists"
+    },
+    {
+      "gene": "AIRE",
+      "status": "no_pdb"
+    },
+    {
+      "gene": "TRPV4",
+      "status": "no_multimer"
+    },
+    {
+      "gene": "IGHMBP2",
+      "status": "exists"
+    },
+    {
+      "gene": "TUBB4A",
+      "status": "no_pdb"
+    },
+    {
+      "gene": "MTOR",
+      "status": "exists"
+    },
+    {
+      "gene": "NTRK1",
+      "status": "exists"
+    },
+    {
+      "gene": "DDX3X",
+      "status": "failed",
+      "error": "no chain mapped to UniProt"
+    },
+    {
+      "gene": "ACADS",
+      "status": "exists"
+    },
+    {
+      "gene": "TGFBR1",
+      "status": "exists"
+    },
+    {
+      "gene": "KRT14",
+      "status": "exists"
+    },
+    {
+      "gene": "MAN2B1",
+      "status": "no_pdb"
+    },
+    {
+      "gene": "ATL1",
+      "status": "exists"
+    },
+    {
+      "gene": "DDC",
+      "status": "exists"
+    },
+    {
+      "gene": "HBA2",
+      "status": "exists"
+    },
+    {
+      "gene": "NIPBL",
+      "status": "exists"
+    },
+    {
+      "gene": "NEU1",
+      "status": "no_pdb"
+    },
+    {
+      "gene": "MTM1",
+      "status": "no_pdb"
+    },
+    {
+      "gene": "TP63",
+      "status": "failed",
+      "error": "no chain mapped to UniProt"
+    },
+    {
+      "gene": "GJA8",
+      "status": "no_pdb"
+    },
+    {
+      "gene": "GNPTAB",
+      "status": "no_pdb"
+    },
+    {
+      "gene": "NR2F1",
+      "status": "no_pdb"
+    },
+    {
+      "gene": "RB1",
+      "status": "exists"
+    },
+    {
+      "gene": "ADSL",
+      "status": "exists"
+    },
+    {
+      "gene": "HNF1B",
+      "status": "failed",
+      "error": "no chain mapped to UniProt"
+    },
+    {
+      "gene": "GP1BA",
+      "status": "exists"
+    },
+    {
+      "gene": "ACAD9",
+      "status": "no_pdb"
+    },
+    {
+      "gene": "PTCH1",
+      "status": "exists"
+    },
+    {
+      "gene": "ECHS1",
+      "status": "exists"
+    },
+    {
+      "gene": "ARG1",
+      "status": "exists"
+    },
+    {
+      "gene": "CDH1",
+      "status": "exists"
+    },
+    {
+      "gene": "MMAB",
+      "status": "exists"
+    },
+    {
+      "gene": "TULP1",
+      "status": "exists"
+    },
+    {
+      "gene": "DGUOK",
+      "status": "exists"
+    },
+    {
+      "gene": "HSPB1",
+      "status": "exists"
+    },
+    {
+      "gene": "SLC4A1",
+      "status": "exists"
+    },
+    {
+      "gene": "AQP2",
+      "status": "exists"
+    },
+    {
+      "gene": "TWNK",
+      "status": "no_pdb"
+    },
+    {
+      "gene": "NDP",
+      "status": "exists"
+    },
+    {
+      "gene": "WNT10A",
+      "status": "no_pdb"
+    },
+    {
+      "gene": "SUMF1",
+      "status": "no_multimer"
+    },
+    {
+      "gene": "TUBB2B",
+      "status": "no_pdb"
+    },
+    {
+      "gene": "SMC1A",
+      "status": "failed",
+      "error": "no chain mapped to UniProt"
+    },
+    {
+      "gene": "NR2E3",
+      "status": "ok",
+      "pdb": "4LOG",
+      "resolution": 2.7,
+      "oligomeric_count": 2,
+      "chains_mapped": {
+        "B": 0.8146551724137931
+      },
+      "n_pockets": 6,
+      "n_claimable": 6,
+      "classes_claimable": {
+        "I": 3,
+        "II": 3
+      },
+      "top_score": 18.74
+    },
+    {
+      "gene": "GDAP1",
+      "status": "ok",
+      "pdb": "8A4K",
+      "resolution": 1.95,
+      "oligomeric_count": 2,
+      "chains_mapped": {
+        "A": 0.9960629921259843,
+        "B": 0.9957805907172996
+      },
+      "n_pockets": 4,
+      "n_claimable": 4,
+      "classes_claimable": {
+        "I": 4
+      },
+      "top_score": 2.94
+    },
+    {
+      "gene": "OAT",
+      "status": "failed",
+      "error": "P2Rank failed for OAT_12AV.pdb: p2rank_2.5.1\\config/../test_data\nDIR: tools/p2rank_2.5.1\\config/../test_output\nDIR2: tools/p2rank_2.5.1\\config/../test_output\npredicting pockets for proteins from dataset [OAT_12AV.pdb]\nprocessing [OAT_12AV.pdb] (1/1)\npredicting pockets finished in 0 hours 0 minutes 3.326 seconds\nresults saved to directory [data/processed\\p2rank_runs\\OAT_pdb]\nERROR on processing 1 file(s):\n    [OAT_12AV.pdb]\n\nFinished with ERROR in 0 hours 0 minutes 4.576 seconds.\n ~[biojava-structure-7.2.2-rdk.1.jar:7.2.2-rdk.1]\n\tat cz.siret.prank.utils.PdbUtils.loadFromPdbFile(PdbUtils.groovy:78) ~[p2rank.jar:?]\n\t... 23 more\n[INFO] Console - predicting pockets finished in 0 hours 0 minutes 3.326 seconds\n[INFO] Console - results saved to directory [data/processed\\p2rank_runs\\OAT_pdb]\n[INFO] Console - ERROR on processing 1 file(s):\n[INFO] Console -     [OAT_12AV.pdb]\n[INFO] Console - \n[INFO] Console - Finished with ERROR in 0 hours 0 minutes 4.576 seconds.\n"
+    },
+    {
+      "gene": "EEF1A2",
+      "status": "no_pdb"
+    },
+    {
+      "gene": "APC",
+      "status": "failed",
+      "error": "no chain mapped to UniProt"
+    },
+    {
+      "gene": "HSD17B4",
+      "status": "ok",
+      "pdb": "1ZBQ",
+      "resolution": 2.19,
+      "oligomeric_count": 2,
+      "chains_mapped": {
+        "A": 1.0,
+        "B": 1.0
+      },
+      "n_pockets": 6,
+      "n_claimable": 6,
+      "classes_claimable": {
+        "IV": 6
+      },
+      "top_score": 30.21
+    },
+    {
+      "gene": "MAP2K2",
+      "status": "failed",
+      "error": "no chain mapped to UniProt"
+    },
+    {
+      "gene": "NMNAT1",
+      "status": "ok",
+      "pdb": "1KQN",
+      "resolution": 2.2,
+      "oligomeric_count": 6,
+      "chains_mapped": {
+        "A": 1.0,
+        "B": 1.0,
+        "C": 1.0,
+        "D": 1.0,
+        "E": 1.0,
+        "F": 1.0
+      },
+      "n_pockets": 28,
+      "n_claimable": 28,
+      "classes_claimable": {
+        "IV": 27,
+        "I": 1
+      },
+      "top_score": 38.96
+    },
+    {
+      "gene": "GJA3",
+      "status": "no_pdb"
+    },
+    {
+      "gene": "PEX6",
+      "status": "no_pdb"
+    },
+    {
+      "gene": "VCP",
+      "status": "failed",
+      "error": "no chain mapped to UniProt"
+    },
+    {
+      "gene": "TPM1",
+      "status": "failed",
+      "error": "no chain mapped to UniProt"
+    },
+    {
+      "gene": "SLC3A1",
+      "status": "no_pdb"
+    },
+    {
+      "gene": "MAT1A",
+      "status": "ok",
+      "pdb": "8SWA",
+      "resolution": 1.999,
+      "oligomeric_count": 2,
+      "chains_mapped": {
+        "A": 1.0,
+        "B": 1.0
+      },
+      "n_pockets": 7,
+      "n_claimable": 7,
+      "classes_claimable": {
+        "IV": 7
+      },
+      "top_score": 55.41
+    },
+    {
+      "gene": "HEXB",
+      "status": "ok",
+      "pdb": "1NOW",
+      "resolution": 2.2,
+      "oligomeric_count": 2,
+      "chains_mapped": {
+        "A": 0.9979166666666667,
+        "B": 0.9979166666666667
+      },
+      "n_pockets": 12,
+      "n_claimable": 12,
+      "classes_claimable": {
+        "IV": 8,
+        "I": 4
+      },
+      "top_score": 15.39
+    },
+    {
+      "gene": "MC4R",
+      "status": "failed",
+      "error": "no chain mapped to UniProt"
+    },
+    {
+      "gene": "KIF5A",
+      "status": "no_pdb"
+    },
+    {
+      "gene": "STAT1",
+      "status": "ok",
+      "pdb": "3WWT",
+      "resolution": 2.0,
+      "oligomeric_count": 4,
+      "chains_mapped": {
+        "A": 1.0,
+        "C": 1.0
+      },
+      "n_pockets": 7,
+      "n_claimable": 2,
+      "classes_claimable": {
+        "II": 2
+      },
+      "top_score": 9.76
+    },
+    {
+      "gene": "CYBB",
+      "status": "no_multimer"
+    },
+    {
+      "gene": "PPP2R1A",
+      "status": "ok",
+      "pdb": "2IE4",
+      "resolution": 2.6,
+      "oligomeric_count": 2,
+      "chains_mapped": {
+        "A": 1.0
+      },
+      "n_pockets": 3,
+      "n_claimable": 2,
+      "classes_claimable": {
+        "II": 2
+      },
+      "top_score": 1.87
+    },
+    {
+      "gene": "TFAP2A",
+      "status": "ok",
+      "pdb": "8J0L",
+      "resolution": 1.98,
+      "oligomeric_count": 2,
+      "chains_mapped": {
+        "A": 1.0,
+        "B": 0.9947916666666666
+      },
+      "n_pockets": 2,
+      "n_claimable": 2,
+      "classes_claimable": {
+        "I": 2
+      },
+      "top_score": 2.92
+    },
+    {
+      "gene": "BAP1",
+      "status": "no_pdb"
+    },
+    {
+      "gene": "CLCNKB",
+      "status": "no_pdb"
+    },
+    {
+      "gene": "NFIX",
+      "status": "ok",
+      "pdb": "9WA7",
+      "resolution": 2.31,
+      "oligomeric_count": 3,
+      "chains_mapped": {
+        "A": 1.0
+      },
+      "n_pockets": 0,
+      "n_claimable": 0,
+      "classes_claimable": {},
+      "top_score": null
+    },
+    {
+      "gene": "CSNK2B",
+      "status": "ok",
+      "pdb": "1QF8",
+      "resolution": 1.74,
+      "oligomeric_count": 2,
+      "chains_mapped": {
+        "A": 0.8427672955974843,
+        "B": 0.864516129032258
+      },
+      "n_pockets": 4,
+      "n_claimable": 3,
+      "classes_claimable": {
+        "IV": 2,
+        "I": 1
+      },
+      "top_score": 3.72
+    },
+    {
+      "gene": "HADHB",
+      "status": "no_pdb"
+    },
+    {
+      "gene": "COL6A3",
+      "status": "no_multimer"
+    },
+    {
+      "gene": "GP1BB",
+      "status": "no_multimer"
+    },
+    {
+      "gene": "DNM1",
+      "status": "ok",
+      "pdb": "6S9A",
+      "resolution": 1.86,
+      "oligomeric_count": 2,
+      "chains_mapped": {
+        "A": 0.907051282051282,
+        "B": 0.928125
+      },
+      "n_pockets": 5,
+      "n_claimable": 5,
+      "classes_claimable": {
+        "IV": 5
+      },
+      "top_score": 4.07
+    },
+    {
+      "gene": "RDH5",
+      "status": "no_pdb"
+    },
+    {
+      "gene": "SCN3A",
+      "status": "no_pdb"
+    },
+    {
+      "gene": "PURA",
+      "status": "ok",
+      "pdb": "8CHW",
+      "resolution": 1.7,
+      "oligomeric_count": 2,
+      "chains_mapped": {
+        "A": 0.9552238805970149,
+        "B": 0.9558823529411765
+      },
+      "n_pockets": 2,
+      "n_claimable": 2,
+      "classes_claimable": {
+        "II": 2
+      },
+      "top_score": 4.85
+    },
+    {
+      "gene": "ETHE1",
+      "status": "ok",
+      "pdb": "4CHL",
+      "resolution": 2.61,
+      "oligomeric_count": 2,
+      "chains_mapped": {
+        "A": 0.9699570815450643,
+        "B": 0.961864406779661
+      },
+      "n_pockets": 6,
+      "n_claimable": 5,
+      "classes_claimable": {
+        "IV": 5
+      },
+      "top_score": 9.48
+    },
+    {
+      "gene": "HGSNAT",
+      "status": "no_pdb"
+    },
+    {
+      "gene": "SLC7A9",
+      "status": "no_pdb"
+    },
+    {
+      "gene": "PNPO",
+      "status": "ok",
+      "pdb": "6H00",
+      "resolution": 1.66,
+      "oligomeric_count": 2,
+      "chains_mapped": {
+        "A": 0.9950980392156863,
+        "B": 0.9950980392156863
+      },
+      "n_pockets": 5,
+      "n_claimable": 5,
+      "classes_claimable": {
+        "IV": 5
+      },
+      "top_score": 15.55
+    },
+    {
+      "gene": "UGT1A1",
+      "status": "no_pdb"
+    },
+    {
+      "gene": "GPR143",
+      "status": "no_pdb"
+    },
+    {
+      "gene": "CTLA4",
+      "status": "ok",
+      "pdb": "3OSK",
+      "resolution": 1.8,
+      "oligomeric_count": 2,
+      "chains_mapped": {
+        "A": 1.0,
+        "B": 1.0
+      },
+      "n_pockets": 0,
+      "n_claimable": 0,
+      "classes_claimable": {},
+      "top_score": null
+    },
+    {
+      "gene": "SOX9",
+      "status": "ok",
+      "pdb": "4EUW",
+      "resolution": 2.77,
+      "oligomeric_count": 3,
+      "chains_mapped": {
+        "A": 1.0
+      },
+      "n_pockets": 0,
+      "n_claimable": 0,
+      "classes_claimable": {},
+      "top_score": null
+    },
+    {
+      "gene": "TWIST1",
+      "status": "ok",
+      "pdb": "8OSB",
+      "resolution": 2.9,
+      "oligomeric_count": 5,
+      "chains_mapped": {
+        "E": 1.0
+      },
+      "n_pockets": 0,
+      "n_claimable": 0,
+      "classes_claimable": {},
+      "top_score": null
+    },
+    {
+      "gene": "ASNS",
+      "status": "no_multimer"
+    },
+    {
+      "gene": "KCNA1",
+      "status": "no_pdb"
+    },
+    {
+      "gene": "INS",
+      "status": "ok",
+      "pdb": "1G7A",
+      "resolution": 1.2,
+      "oligomeric_count": 12,
+      "chains_mapped": {
+        "A": 1.0,
+        "B": 1.0,
+        "C": 1.0,
+        "D": 1.0,
+        "E": 1.0,
+        "F": 1.0,
+        "G": 1.0,
+        "H": 1.0,
+        "I": 1.0,
+        "J": 1.0,
+        "K": 1.0,
+        "L": 1.0
+      },
+      "n_pockets": 8,
+      "n_claimable": 7,
+      "classes_claimable": {
+        "II": 7
+      },
+      "top_score": 32.28
+    },
+    {
+      "gene": "MORC2",
+      "status": "ok",
+      "pdb": "5OF9",
+      "resolution": 1.807,
+      "oligomeric_count": 2,
+      "chains_mapped": {
+        "A": 1.0,
+        "B": 1.0
+      },
+      "n_pockets": 18,
+      "n_claimable": 18,
+      "classes_claimable": {
+        "IV": 12,
+        "I": 6
+      },
+      "top_score": 26.06
+    },
+    {
+      "gene": "GP9",
+      "status": "no_multimer"
+    },
+    {
+      "gene": "PIEZO1",
+      "status": "no_pdb"
+    },
+    {
+      "gene": "FOXP3",
+      "status": "ok",
+      "pdb": "3QRF",
+      "resolution": 2.8,
+      "oligomeric_count": 5,
+      "chains_mapped": {
+        "B": 1.0,
+        "C": 1.0
+      },
+      "n_pockets": 2,
+      "n_claimable": 1,
+      "classes_claimable": {
+        "IV": 1
+      },
+      "top_score": 3.58
+    },
+    {
+      "gene": "MAF",
+      "status": "no_pdb"
+    },
+    {
+      "gene": "GRHPR",
+      "status": "ok",
+      "pdb": "2GCG",
+      "resolution": 2.2,
+      "oligomeric_count": 2,
+      "chains_mapped": {
+        "A": 1.0,
+        "B": 1.0
+      },
+      "n_pockets": 7,
+      "n_claimable": 7,
+      "classes_claimable": {
+        "IV": 7
+      },
+      "top_score": 21.02
+    },
+    {
+      "gene": "CBL",
+      "status": "ok",
+      "pdb": "2Y1N",
+      "resolution": 1.999,
+      "oligomeric_count": 2,
+      "chains_mapped": {
+        "A": 1.0
+      },
+      "n_pockets": 5,
+      "n_claimable": 5,
+      "classes_claimable": {
+        "IV": 5
+      },
+      "top_score": 4.93
+    },
+    {
+      "gene": "MPL",
+      "status": "no_pdb"
+    },
+    {
+      "gene": "PIK3CD",
+      "status": "ok",
+      "pdb": "6OCO",
+      "resolution": 2.58,
+      "oligomeric_count": 2,
+      "chains_mapped": {
+        "A": 1.0
+      },
+      "n_pockets": 17,
+      "n_claimable": 17,
+      "classes_claimable": {
+        "I": 16,
+        "II": 1
+      },
+      "top_score": 11.83
+    },
+    {
+      "gene": "CPT1A",
+      "status": "no_pdb"
+    },
+    {
+      "gene": "SLC25A13",
+      "status": "ok",
+      "pdb": "4P5W",
+      "resolution": 2.4,
+      "oligomeric_count": 2,
+      "chains_mapped": {
+        "A": 0.9166666666666666,
+        "B": 0.9150326797385621
+      },
+      "n_pockets": 9,
+      "n_claimable": 9,
+      "classes_claimable": {
+        "II": 4,
+        "IV": 4,
+        "I": 1
+      },
+      "top_score": 24.57
+    },
+    {
+      "gene": "DBT",
+      "status": "ok",
+      "pdb": "3RNM",
+      "resolution": 2.4,
+      "oligomeric_count": 3,
+      "chains_mapped": {
+        "C": 0.8235294117647058
+      },
+      "n_pockets": 1,
+      "n_claimable": 0,
+      "classes_claimable": {},
+      "top_score": 1.84
+    },
+    {
+      "gene": "TNFRSF1A",
+      "status": "ok",
+      "pdb": "1EXT",
+      "resolution": 1.85,
+      "oligomeric_count": 2,
+      "chains_mapped": {
+        "A": 1.0,
+        "B": 0.9936708860759493
+      },
+      "n_pockets": 8,
+      "n_claimable": 8,
+      "classes_claimable": {
+        "II": 7,
+        "I": 1
+      },
+      "top_score": 10.55
+    },
+    {
+      "gene": "PHKA2",
+      "status": "no_pdb"
+    },
+    {
+      "gene": "TECTA",
+      "status": "no_pdb"
+    },
+    {
+      "gene": "DEAF1",
+      "status": "failed",
+      "error": "no chain mapped to UniProt"
+    },
+    {
+      "gene": "AGA",
+      "status": "ok",
+      "pdb": "1APY",
+      "resolution": 2.0,
+      "oligomeric_count": 4,
+      "chains_mapped": {
+        "A": 0.9937888198757764,
+        "B": 1.0,
+        "C": 0.9937888198757764,
+        "D": 1.0
+      },
+      "n_pockets": 6,
+      "n_claimable": 6,
+      "classes_claimable": {
+        "IV": 6
+      },
+      "top_score": 12.79
+    },
+    {
+      "gene": "CYBA",
+      "status": "failed",
+      "error": "no chain mapped to UniProt"
+    },
+    {
+      "gene": "TEK",
+      "status": "no_multimer"
+    },
+    {
+      "gene": "KIT",
+      "status": "failed",
+      "error": "no chain mapped to UniProt"
+    },
+    {
+      "gene": "TARDBP",
+      "status": "failed",
+      "error": "no chain mapped to UniProt"
+    },
+    {
+      "gene": "TRIO",
+      "status": "ok",
+      "pdb": "2NZ8",
+      "resolution": 2.0,
+      "oligomeric_count": 2,
+      "chains_mapped": {
+        "B": 1.0
+      },
+      "n_pockets": 7,
+      "n_claimable": 5,
+      "classes_claimable": {
+        "II": 4,
+        "I": 1
+      },
+      "top_score": 7.64
+    },
+    {
+      "gene": "NEFL",
+      "status": "no_pdb"
+    },
+    {
+      "gene": "FLNB",
+      "status": "no_multimer"
+    },
+    {
+      "gene": "AFG3L2",
+      "status": "no_pdb"
+    },
+    {
+      "gene": "PDE6A",
+      "status": "no_pdb"
+    },
+    {
+      "gene": "PEX1",
+      "status": "no_pdb"
+    },
+    {
+      "gene": "SH3TC2",
+      "status": "no_pdb"
+    },
+    {
+      "gene": "FLNA",
+      "status": "ok",
+      "pdb": "3CNK",
+      "resolution": 1.65,
+      "oligomeric_count": 2,
+      "chains_mapped": {
+        "A": 0.9887640449438202,
+        "B": 0.9887640449438202
+      },
+      "n_pockets": 5,
+      "n_claimable": 4,
+      "classes_claimable": {
+        "II": 4
+      },
+      "top_score": 5.88
+    },
+    {
+      "gene": "TUBB",
+      "status": "failed",
+      "error": "no chain mapped to UniProt"
+    },
+    {
+      "gene": "HMGCL",
+      "status": "ok",
+      "pdb": "2CW6",
+      "resolution": 2.1,
+      "oligomeric_count": 2,
+      "chains_mapped": {
+        "A": 1.0,
+        "B": 1.0
+      },
+      "n_pockets": 6,
+      "n_claimable": 5,
+      "classes_claimable": {
+        "IV": 4,
+        "I": 1
+      },
+      "top_score": 23.38
+    },
+    {
+      "gene": "EIF2B2",
+      "status": "failed",
+      "error": "P2Rank failed for EIF2B2_9ZUZ.pdb: \\config/../test_data\nDIR: tools/p2rank_2.5.1\\config/../test_output\nDIR2: tools/p2rank_2.5.1\\config/../test_output\npredicting pockets for proteins from dataset [EIF2B2_9ZUZ.pdb]\nprocessing [EIF2B2_9ZUZ.pdb] (1/1)\npredicting pockets finished in 0 hours 0 minutes 3.644 seconds\nresults saved to directory [data/processed\\p2rank_runs\\EIF2B2_pdb]\nERROR on processing 1 file(s):\n    [EIF2B2_9ZUZ.pdb]\n\nFinished with ERROR in 0 hours 0 minutes 4.863 seconds.\n ava-structure-7.2.2-rdk.1.jar:7.2.2-rdk.1]\n\tat cz.siret.prank.utils.PdbUtils.loadFromPdbFile(PdbUtils.groovy:78) ~[p2rank.jar:?]\n\t... 23 more\n[INFO] Console - predicting pockets finished in 0 hours 0 minutes 3.644 seconds\n[INFO] Console - results saved to directory [data/processed\\p2rank_runs\\EIF2B2_pdb]\n[INFO] Console - ERROR on processing 1 file(s):\n[INFO] Console -     [EIF2B2_9ZUZ.pdb]\n[INFO] Console - \n[INFO] Console - Finished with ERROR in 0 hours 0 minutes 4.863 seconds.\n"
+    },
+    {
+      "gene": "QDPR",
+      "status": "failed",
+      "error": "P2Rank failed for QDPR_9DTW.pdb: nk_2.5.1\\config/../test_data\nDIR: tools/p2rank_2.5.1\\config/../test_output\nDIR2: tools/p2rank_2.5.1\\config/../test_output\npredicting pockets for proteins from dataset [QDPR_9DTW.pdb]\nprocessing [QDPR_9DTW.pdb] (1/1)\npredicting pockets finished in 0 hours 0 minutes 4.453 seconds\nresults saved to directory [data/processed\\p2rank_runs\\QDPR_pdb]\nERROR on processing 1 file(s):\n    [QDPR_9DTW.pdb]\n\nFinished with ERROR in 0 hours 0 minutes 5.921 seconds.\n biojava-structure-7.2.2-rdk.1.jar:7.2.2-rdk.1]\n\tat cz.siret.prank.utils.PdbUtils.loadFromPdbFile(PdbUtils.groovy:78) ~[p2rank.jar:?]\n\t... 23 more\n[INFO] Console - predicting pockets finished in 0 hours 0 minutes 4.453 seconds\n[INFO] Console - results saved to directory [data/processed\\p2rank_runs\\QDPR_pdb]\n[INFO] Console - ERROR on processing 1 file(s):\n[INFO] Console -     [QDPR_9DTW.pdb]\n[INFO] Console - \n[INFO] Console - Finished with ERROR in 0 hours 0 minutes 5.921 seconds.\n"
+    },
+    {
+      "gene": "CTSC",
+      "status": "ok",
+      "pdb": "3PDF",
+      "resolution": 1.85,
+      "oligomeric_count": 4,
+      "chains_mapped": {
+        "A": 0.997134670487106,
+        "B": 0.997134670487106,
+        "C": 0.997134670487106,
+        "D": 0.997134670487106
+      },
+      "n_pockets": 44,
+      "n_claimable": 44,
+      "classes_claimable": {
+        "IV": 30,
+        "II": 14
+      },
+      "top_score": 17.32
+    },
+    {
+      "gene": "CRYAA",
+      "status": "no_pdb"
+    },
+    {
+      "gene": "BMPR1A",
+      "status": "ok",
+      "pdb": "2H62",
+      "resolution": 1.85,
+      "oligomeric_count": 4,
+      "chains_mapped": {
+        "C": 1.0
+      },
+      "n_pockets": 5,
+      "n_claimable": 1,
+      "classes_claimable": {
+        "II": 1
+      },
+      "top_score": 1.54
+    },
+    {
+      "gene": "GARS1",
+      "status": "ok",
+      "pdb": "2ZT5",
+      "resolution": 2.5,
+      "oligomeric_count": 2,
+      "chains_mapped": {
+        "A": 1.0,
+        "B": 1.0
+      },
+      "n_pockets": 19,
+      "n_claimable": 17,
+      "classes_claimable": {
+        "IV": 15,
+        "I": 2
+      },
+      "top_score": 44.02
+    },
+    {
+      "gene": "HCN4",
+      "status": "ok",
+      "pdb": "3OTF",
+      "resolution": 2.4,
+      "oligomeric_count": 4,
+      "chains_mapped": {
+        "A": 1.0,
+        "B": 1.0,
+        "C": 1.0,
+        "D": 1.0
+      },
+      "n_pockets": 12,
+      "n_claimable": 12,
+      "classes_claimable": {
+        "IV": 12
+      },
+      "top_score": 11.15
+    },
+    {
+      "gene": "KCNQ4",
+      "status": "ok",
+      "pdb": "2OVC",
+      "resolution": 2.07,
+      "oligomeric_count": 4,
+      "chains_mapped": {
+        "A": 1.0,
+        "B": 1.0,
+        "C": 1.0,
+        "D": 1.0
+      },
+      "n_pockets": 0,
+      "n_claimable": 0,
+      "classes_claimable": {},
+      "top_score": null
+    },
+    {
+      "gene": "PEPD",
+      "status": "ok",
+      "pdb": "5M4G",
+      "resolution": 1.48,
+      "oligomeric_count": 2,
+      "chains_mapped": {
+        "A": 1.0,
+        "B": 1.0
+      },
+      "n_pockets": 18,
+      "n_claimable": 16,
+      "classes_claimable": {
+        "IV": 10,
+        "II": 3,
+        "I": 3
+      },
+      "top_score": 40.41
+    },
+    {
+      "gene": "CLCN4",
+      "status": "no_pdb"
+    },
+    {
+      "gene": "TPM2",
+      "status": "no_pdb"
+    },
+    {
+      "gene": "HMGCS2",
+      "status": "ok",
+      "pdb": "2WYA",
+      "resolution": 1.7,
+      "oligomeric_count": 2,
+      "chains_mapped": {
+        "A": 0.9956521739130435,
+        "B": 0.9956521739130435
+      },
+      "n_pockets": 17,
+      "n_claimable": 16,
+      "classes_claimable": {
+        "IV": 10,
+        "I": 4,
+        "II": 2
+      },
+      "top_score": 28.53
+    },
+    {
+      "gene": "TUBB2A",
+      "status": "failed",
+      "error": "no chain mapped to UniProt"
+    },
+    {
+      "gene": "KRT1",
+      "status": "ok",
+      "pdb": "6UUI",
+      "resolution": 2.069,
+      "oligomeric_count": 2,
+      "chains_mapped": {
+        "A": 1.0
+      },
+      "n_pockets": 0,
+      "n_claimable": 0,
+      "classes_claimable": {},
+      "top_score": null
+    },
+    {
+      "gene": "KRT10",
+      "status": "ok",
+      "pdb": "6UUI",
+      "resolution": 2.069,
+      "oligomeric_count": 2,
+      "chains_mapped": {
+        "B": 0.9907407407407407
+      },
+      "n_pockets": 0,
+      "n_claimable": 0,
+      "classes_claimable": {},
+      "top_score": null
+    },
+    {
+      "gene": "POLR1C",
+      "status": "no_pdb"
+    },
+    {
+      "gene": "TRAF7",
+      "status": "ok",
+      "pdb": "8IMS",
+      "resolution": 3.3,
+      "oligomeric_count": 3,
+      "chains_mapped": {
+        "A": 1.0,
+        "B": 1.0,
+        "C": 1.0
+      },
+      "n_pockets": 3,
+      "n_claimable": 0,
+      "classes_claimable": {},
+      "top_score": 6.03
+    },
+    {
+      "gene": "APP",
+      "status": "ok",
+      "pdb": "1AAP",
+      "resolution": 1.5,
+      "oligomeric_count": 2,
+      "chains_mapped": {
+        "A": 1.0,
+        "B": 1.0
+      },
+      "n_pockets": 1,
+      "n_claimable": 1,
+      "classes_claimable": {
+        "II": 1
+      },
+      "top_score": 6.32
+    },
+    {
+      "gene": "PSAP",
+      "status": "ok",
+      "pdb": "2RB3",
+      "resolution": 2.1,
+      "oligomeric_count": 2,
+      "chains_mapped": {
+        "A": 0.9873417721518988,
+        "B": 0.9871794871794872
+      },
+      "n_pockets": 1,
+      "n_claimable": 1,
+      "classes_claimable": {
+        "II": 1
+      },
+      "top_score": 1.81
+    },
+    {
+      "gene": "SMN1",
+      "status": "failed",
+      "error": "no chain mapped to UniProt"
+    },
+    {
+      "gene": "LZTR1",
+      "status": "ok",
+      "pdb": "9MEZ",
+      "resolution": 2.8,
+      "oligomeric_count": 2,
+      "chains_mapped": {
+        "B": 0.9968944099378882
+      },
+      "n_pockets": 6,
+      "n_claimable": 4,
+      "classes_claimable": {
+        "II": 2,
+        "I": 2
+      },
+      "top_score": 9.88
+    },
+    {
+      "gene": "DNM1L",
+      "status": "ok",
+      "pdb": "3W6P",
+      "resolution": 1.7,
+      "oligomeric_count": 2,
+      "chains_mapped": {
+        "A": 0.9244712990936556,
+        "B": 0.9264705882352942
+      },
+      "n_pockets": 13,
+      "n_claimable": 12,
+      "classes_claimable": {
+        "IV": 9,
+        "I": 3
+      },
+      "top_score": 30.35
+    },
+    {
+      "gene": "TRPC6",
+      "status": "no_pdb"
+    },
+    {
+      "gene": "TMC1",
+      "status": "failed",
+      "error": "no chain mapped to UniProt"
+    },
+    {
+      "gene": "DNMT3B",
+      "status": "ok",
+      "pdb": "5NRR",
+      "resolution": 1.7,
+      "oligomeric_count": 2,
+      "chains_mapped": {
+        "A": 1.0,
+        "B": 1.0
+      },
+      "n_pockets": 6,
+      "n_claimable": 6,
+      "classes_claimable": {
+        "I": 4,
+        "II": 2
+      },
+      "top_score": 5.68
+    },
+    {
+      "gene": "SPTLC1",
+      "status": "no_pdb"
+    },
+    {
+      "gene": "DARS2",
+      "status": "no_pdb"
+    },
+    {
+      "gene": "HCN1",
+      "status": "no_pdb"
+    },
+    {
+      "gene": "GALE",
+      "status": "ok",
+      "pdb": "1EK6",
+      "resolution": 1.5,
+      "oligomeric_count": 2,
+      "chains_mapped": {
+        "A": 1.0,
+        "B": 1.0
+      },
+      "n_pockets": 6,
+      "n_claimable": 6,
+      "classes_claimable": {
+        "IV": 6
+      },
+      "top_score": 68.08
+    },
+    {
+      "gene": "KCNH1",
+      "status": "no_multimer"
+    },
+    {
+      "gene": "KCNQ3",
+      "status": "failed",
+      "error": "no chain mapped to UniProt"
+    },
+    {
+      "gene": "MEFV",
+      "status": "failed",
+      "error": "no chain mapped to UniProt"
+    },
+    {
+      "gene": "PRPS1",
+      "status": "ok",
+      "pdb": "3S5J",
+      "resolution": 2.02,
+      "oligomeric_count": 2,
+      "chains_mapped": {
+        "A": 1.0,
+        "B": 1.0
+      },
+      "n_pockets": 11,
+      "n_claimable": 11,
+      "classes_claimable": {
+        "IV": 11
+      },
+      "top_score": 8.38
+    },
+    {
+      "gene": "PRKAG2",
+      "status": "no_pdb"
+    },
+    {
+      "gene": "DSP",
+      "status": "ok",
+      "pdb": "1LM5",
+      "resolution": 1.8,
+      "oligomeric_count": 2,
+      "chains_mapped": {
+        "A": 1.0,
+        "B": 1.0
+      },
+      "n_pockets": 5,
+      "n_claimable": 5,
+      "classes_claimable": {
+        "II": 4,
+        "I": 1
+      },
+      "top_score": 6.72
+    },
+    {
+      "gene": "HTRA1",
+      "status": "ok",
+      "pdb": "3TJO",
+      "resolution": 2.301,
+      "oligomeric_count": 3,
+      "chains_mapped": {
+        "A": 0.98989898989899,
+        "B": 0.98989898989899,
+        "C": 0.9898477157360406
+      },
+      "n_pockets": 6,
+      "n_claimable": 5,
+      "classes_claimable": {
+        "IV": 5
+      },
+      "top_score": 19.01
+    },
+    {
+      "gene": "SETX",
+      "status": "no_pdb"
+    },
+    {
+      "gene": "ENPP1",
+      "status": "no_multimer"
+    },
+    {
+      "gene": "EPM2A",
+      "status": "ok",
+      "pdb": "4RKK",
+      "resolution": 2.4,
+      "oligomeric_count": 2,
+      "chains_mapped": {
+        "A": 0.9968152866242038,
+        "B": 0.9967948717948718
+      },
+      "n_pockets": 12,
+      "n_claimable": 12,
+      "classes_claimable": {
+        "IV": 8,
+        "I": 3,
+        "II": 1
+      },
+      "top_score": 12.86
+    },
+    {
+      "gene": "KRT9",
+      "status": "no_pdb"
+    },
+    {
+      "gene": "KRT6A",
+      "status": "no_pdb"
+    },
+    {
+      "gene": "SHH",
+      "status": "ok",
+      "pdb": "8Z3A",
+      "resolution": 1.75,
+      "oligomeric_count": 3,
+      "chains_mapped": {
+        "A": 1.0
+      },
+      "n_pockets": 4,
+      "n_claimable": 1,
+      "classes_claimable": {
+        "IV": 1
+      },
+      "top_score": 18.78
+    },
+    {
+      "gene": "BCHE",
+      "status": "ok",
+      "pdb": "1XLW",
+      "resolution": 2.1,
+      "oligomeric_count": 2,
+      "chains_mapped": {
+        "A": 0.9923518164435946,
+        "B": 0.9923518164435946
+      },
+      "n_pockets": 11,
+      "n_claimable": 11,
+      "classes_claimable": {
+        "IV": 6,
+        "I": 4,
+        "II": 1
+      },
+      "top_score": 43.94
+    },
+    {
+      "gene": "POLR3A",
+      "status": "no_pdb"
+    },
+    {
+      "gene": "EHMT1",
+      "status": "ok",
+      "pdb": "3HNA",
+      "resolution": 1.5,
+      "oligomeric_count": 2,
+      "chains_mapped": {
+        "A": 0.9928571428571429
+      },
+      "n_pockets": 4,
+      "n_claimable": 4,
+      "classes_claimable": {
+        "IV": 4
+      },
+      "top_score": 13.13
+    },
+    {
+      "gene": "CFH",
+      "status": "ok",
+      "pdb": "12TB",
+      "resolution": 1.5,
+      "oligomeric_count": 2,
+      "chains_mapped": {
+        "B": 0.9714285714285714
+      },
+      "n_pockets": 5,
+      "n_claimable": 1,
+      "classes_claimable": {
+        "II": 1
+      },
+      "top_score": 6.94
+    },
+    {
+      "gene": "MAFB",
+      "status": "no_pdb"
+    },
+    {
+      "gene": "PDGFRB",
+      "status": "failed",
+      "error": "no chain mapped to UniProt"
+    },
+    {
+      "gene": "PNP",
+      "status": "ok",
+      "pdb": "1RSZ",
+      "resolution": 2.2,
+      "oligomeric_count": 3,
+      "chains_mapped": {
+        "A": 0.9964539007092199,
+        "B": 0.9964539007092199,
+        "C": 0.9964539007092199
+      },
+      "n_pockets": 7,
+      "n_claimable": 6,
+      "classes_claimable": {
+        "IV": 6
+      },
+      "top_score": 31.08
+    },
+    {
+      "gene": "NEB",
+      "status": "ok",
+      "pdb": "6Y17",
+      "resolution": 1.56,
+      "oligomeric_count": 4,
+      "chains_mapped": {
+        "C": 1.0,
+        "D": 0.967741935483871
+      },
+      "n_pockets": 0,
+      "n_claimable": 0,
+      "classes_claimable": {},
+      "top_score": null
+    },
+    {
+      "gene": "FLT4",
+      "status": "ok",
+      "pdb": "4BSJ",
+      "resolution": 2.5,
+      "oligomeric_count": 2,
+      "chains_mapped": {
+        "A": 0.9859154929577465,
+        "B": 0.9859154929577465
+      },
+      "n_pockets": 2,
+      "n_claimable": 2,
+      "classes_claimable": {
+        "I": 1,
+        "II": 1
+      },
+      "top_score": 1.3
+    },
+    {
+      "gene": "FUS",
+      "status": "failed",
+      "error": "no chain mapped to UniProt"
+    },
+    {
+      "gene": "SAMHD1",
+      "status": "ok",
+      "pdb": "4MZ7",
+      "resolution": 1.8,
+      "oligomeric_count": 4,
+      "chains_mapped": {
+        "A": 0.997920997920998,
+        "B": 0.9837728194726166,
+        "C": 0.997920997920998,
+        "D": 0.9837728194726166
+      },
+      "n_pockets": 61,
+      "n_claimable": 60,
+      "classes_claimable": {
+        "IV": 60
+      },
+      "top_score": 116.68
+    },
+    {
+      "gene": "OSGEP",
+      "status": "ok",
+      "pdb": "6GWJ",
+      "resolution": 1.95,
+      "oligomeric_count": 3,
+      "chains_mapped": {
+        "C": 1.0
+      },
+      "n_pockets": 4,
+      "n_claimable": 4,
+      "classes_claimable": {
+        "IV": 3,
+        "II": 1
+      },
+      "top_score": 32.69
+    },
+    {
+      "gene": "GLUD1",
+      "status": "ok",
+      "pdb": "1L1F",
+      "resolution": 2.7,
+      "oligomeric_count": 6,
+      "chains_mapped": {
+        "A": 1.0,
+        "B": 1.0,
+        "C": 1.0,
+        "D": 1.0,
+        "E": 1.0,
+        "F": 1.0
+      },
+      "n_pockets": 51,
+      "n_claimable": 49,
+      "classes_claimable": {
+        "IV": 38,
+        "II": 10,
+        "I": 1
+      },
+      "top_score": 113.56
+    },
+    {
+      "gene": "MYL2",
+      "status": "no_pdb"
+    },
+    {
+      "gene": "GUSB",
+      "status": "ok",
+      "pdb": "3HN3",
+      "resolution": 1.7,
+      "oligomeric_count": 4,
+      "chains_mapped": {
+        "A": 1.0,
+        "B": 1.0,
+        "C": 1.0,
+        "D": 1.0
+      },
+      "n_pockets": 65,
+      "n_claimable": 63,
+      "classes_claimable": {
+        "I": 35,
+        "II": 21,
+        "IV": 7
+      },
+      "top_score": 46.77
+    },
+    {
+      "gene": "TPM3",
+      "status": "failed",
+      "error": "no chain mapped to UniProt"
+    },
+    {
+      "gene": "WASHC5",
+      "status": "no_pdb"
+    },
+    {
+      "gene": "IL7R",
+      "status": "ok",
+      "pdb": "7OPB",
+      "resolution": 2.144,
+      "oligomeric_count": 2,
+      "chains_mapped": {
+        "A": 1.0
+      },
+      "n_pockets": 0,
+      "n_claimable": 0,
+      "classes_claimable": {},
+      "top_score": null
+    },
+    {
+      "gene": "UROD",
+      "status": "ok",
+      "pdb": "1R3S",
+      "resolution": 1.65,
+      "oligomeric_count": 2,
+      "chains_mapped": {
+        "A": 0.9971910112359551,
+        "B": 0.9971910112359551
+      },
+      "n_pockets": 4,
+      "n_claimable": 4,
+      "classes_claimable": {
+        "IV": 4
+      },
+      "top_score": 22.81
+    },
+    {
+      "gene": "APRT",
+      "status": "ok",
+      "pdb": "6FCH",
+      "resolution": 1.45,
+      "oligomeric_count": 2,
+      "chains_mapped": {
+        "A": 1.0,
+        "B": 1.0
+      },
+      "n_pockets": 3,
+      "n_claimable": 3,
+      "classes_claimable": {
+        "II": 3
+      },
+      "top_score": 21.3
+    },
+    {
+      "gene": "ITGB4",
+      "status": "ok",
+      "pdb": "1QG3",
+      "resolution": 2.15,
+      "oligomeric_count": 2,
+      "chains_mapped": {
+        "A": 1.0,
+        "B": 1.0
+      },
+      "n_pockets": 5,
+      "n_claimable": 5,
+      "classes_claimable": {
+        "II": 5
+      },
+      "top_score": 8.06
+    },
+    {
+      "gene": "PPP2CA",
+      "status": "ok",
+      "pdb": "2IE4",
+      "resolution": 2.6,
+      "oligomeric_count": 2,
+      "chains_mapped": {
+        "B": 1.0
+      },
+      "n_pockets": 7,
+      "n_claimable": 4,
+      "classes_claimable": {
+        "IV": 3,
+        "I": 1
+      },
+      "top_score": 11.91
+    },
+    {
+      "gene": "IMPDH1",
+      "status": "ok",
+      "pdb": "1JCN",
+      "resolution": 2.5,
+      "oligomeric_count": 4,
+      "chains_mapped": {
+        "A": 0.959493670886076,
+        "B": 0.959493670886076,
+        "C": 0.959493670886076,
+        "D": 0.959493670886076
+      },
+      "n_pockets": 19,
+      "n_claimable": 18,
+      "classes_claimable": {
+        "IV": 16,
+        "I": 2
+      },
+      "top_score": 21.83
+    },
+    {
+      "gene": "PKD2",
+      "status": "ok",
+      "pdb": "3HRN",
+      "resolution": 1.9,
+      "oligomeric_count": 3,
+      "chains_mapped": {
+        "A": 1.0,
+        "B": 1.0,
+        "C": 1.0
+      },
+      "n_pockets": 1,
+      "n_claimable": 0,
+      "classes_claimable": {},
+      "top_score": 1.45
+    },
+    {
+      "gene": "CD40LG",
+      "status": "ok",
+      "pdb": "6W9G",
+      "resolution": 1.82,
+      "oligomeric_count": 9,
+      "chains_mapped": {
+        "A": 1.0,
+        "B": 1.0,
+        "C": 1.0
+      },
+      "n_pockets": 15,
+      "n_claimable": 12,
+      "classes_claimable": {
+        "II": 12
+      },
+      "top_score": 11.8
+    },
+    {
+      "gene": "FLCN",
+      "status": "no_multimer"
+    },
+    {
+      "gene": "PHKG2",
+      "status": "ok",
+      "pdb": "2Y7J",
+      "resolution": 2.5,
+      "oligomeric_count": 4,
+      "chains_mapped": {
+        "A": 1.0,
+        "B": 1.0,
+        "C": 1.0,
+        "D": 1.0
+      },
+      "n_pockets": 12,
+      "n_claimable": 12,
+      "classes_claimable": {
+        "IV": 12
+      },
+      "top_score": 19.37
+    },
+    {
+      "gene": "MAPK1",
+      "status": "ok",
+      "pdb": "2Y9Q",
+      "resolution": 1.55,
+      "oligomeric_count": 2,
+      "chains_mapped": {
+        "A": 1.0
+      },
+      "n_pockets": 6,
+      "n_claimable": 5,
+      "classes_claimable": {
+        "IV": 3,
+        "I": 2
+      },
+      "top_score": 32.44
+    },
+    {
+      "gene": "GABBR2",
+      "status": "ok",
+      "pdb": "4MR7",
+      "resolution": 2.15,
+      "oligomeric_count": 2,
+      "chains_mapped": {
+        "B": 0.9975186104218362
+      },
+      "n_pockets": 7,
+      "n_claimable": 4,
+      "classes_claimable": {
+        "I": 4
+      },
+      "top_score": 6.76
+    },
+    {
+      "gene": "TCIRG1",
+      "status": "no_pdb"
+    },
+    {
+      "gene": "TGFB2",
+      "status": "ok",
+      "pdb": "2TGI",
+      "resolution": 1.8,
+      "oligomeric_count": 2,
+      "chains_mapped": {
+        "A": 1.0,
+        "B": 1.0
+      },
+      "n_pockets": 6,
+      "n_claimable": 6,
+      "classes_claimable": {
+        "II": 6
+      },
+      "top_score": 7.99
+    },
+    {
+      "gene": "PALB2",
+      "status": "ok",
+      "pdb": "3EU7",
+      "resolution": 2.2,
+      "oligomeric_count": 2,
+      "chains_mapped": {
+        "A": 1.0
+      },
+      "n_pockets": 4,
+      "n_claimable": 4,
+      "classes_claimable": {
+        "I": 4
+      },
+      "top_score": 5.79
+    },
+    {
+      "gene": "TTPA",
+      "status": "ok",
+      "pdb": "6ZPD",
+      "resolution": 2.24,
+      "oligomeric_count": 24,
+      "chains_mapped": {
+        "A": 0.9956709956709957,
+        "B": 0.9956709956709957,
+        "C": 0.9956709956709957,
+        "D": 0.9956709956709957,
+        "E": 0.9956709956709957,
+        "F": 0.9956709956709957,
+        "G": 0.9956709956709957,
+        "H": 0.9956709956709957,
+        "I": 0.9956709956709957,
+        "J": 0.9956709956709957,
+        "K": 0.9956709956709957,
+        "L": 0.9956709956709957,
+        "M": 0.9956709956709957,
+        "N": 0.9956709956709957,
+        "O": 0.9956709956709957,
+        "P": 0.9956709956709957,
+        "Q": 0.9956709956709957,
+        "R": 0.9956709956709957,
+        "S": 0.9956709956709957,
+        "T": 0.9956709956709957,
+        "U": 0.9956709956709957,
+        "V": 0.9956709956709957,
+        "W": 0.9956709956709957,
+        "X": 0.9956709956709957
+      },
+      "n_pockets": 100,
+      "n_claimable": 68,
+      "classes_claimable": {
+        "IV": 68
+      },
+      "top_score": 67.52
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "n_scanned": 71,
+  "n_genes": 51,
+  "n_repack_gain_ge10": 68,
+  "n_repack_gain_ge20": 67,
+  "n_trunc_gain_ge10": 70,
+  "n_p2rank_missed_among_gain10": 55,
+  "median_delta_repack": 87.91,
+  "median_delta_trunc": 119.66
+}

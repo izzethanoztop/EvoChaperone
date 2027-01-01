@@ -1,0 +1,32 @@
+{
+  "timestamp_utc": "2026-12-13T18:27:24.949757+00:00",
+  "endpoint_group": "NVIDIA BioNeMo KERMT ADMET",
+  "any_healthy": false,
+  "probes": [
+    {
+      "url": "https://health.api.nvidia.com/v1/biology/nvidia/kermt",
+      "status_code": 404,
+      "healthy": false,
+      "detail": "404 page not found\n"
+    },
+    {
+      "url": "https://health.api.nvidia.com/v1/biology/nvidia/kermt/predict",
+      "status_code": 404,
+      "healthy": false,
+      "detail": "404 page not found\n"
+    },
+    {
+      "url": "https://health.api.nvidia.com/v1/biology/nvidia/kermt/infer",
+      "status_code": 404,
+      "healthy": false,
+      "detail": "404 page not found\n"
+    },
+    {
+      "url": "https://health.api.nvidia.com/v1/biology/nvidia/kermt-admet",
+      "status_code": 404,
+      "healthy": false,
+      "detail": "404 page not found\n"
+    }
+  ],
+  "fallback_action": "Hosted KERMT endpoint unavailable (HTTP 404 on NVIDIA BioNeMo Cloud); retained deterministic RDKit + PAINS + BRENK + reactive-ring medchem-qc profile (26,604 mol/min)."
+}

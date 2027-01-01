@@ -1,0 +1,17 @@
+{
+  "n_scanned": 650,
+  "n_genes": 607,
+  "n_repack_gain_ge10": 369,
+  "n_repack_gain_ge20": 314,
+  "n_repack_gain_ge30": 277,
+  "n_trunc_gain_ge10": 545,
+  "n_p2rank_missed_among_gain10": 289,
+  "pct_p2rank_missed_among_gain10": 78.32,
+  "median_delta_repack_A3": 17.93,
+  "median_delta_trunc_A3": 61.019999999999996,
+  "local22_vs_full_validation": {
+    "n_overlap": 71,
+    "pearson_r": 0.1266092007819568,
+    "spearman_rho": 0.4594547010052835
+  }
+}

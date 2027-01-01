@@ -1,0 +1,30 @@
+{
+  "rows": 20722,
+  "genes": 1710,
+  "cpd_rows": 1557,
+  "genes_with_plddt": 1666,
+  "genes_with_any_pocket": 1474,
+  "genes_with_claimable_pocket": 1442,
+  "class_I_genes": 1236,
+  "class_II_genes_total": 86,
+  "class_II_pockets_total": 422,
+  "class_II_genes_full_domain": 50,
+  "class_II_pockets_full_domain": 304,
+  "class_II_boltz2_genes": 5,
+  "class_II_boltz2_pockets": 42,
+  "class_III_genes": 50,
+  "class_IV_genes": 799,
+  "n_afdb_pocket_tables": 1691,
+  "n_pdb_pocket_tables": 178,
+  "n_boltz_pocket_tables": 5,
+  "tier_gene_counts": {
+    "A": 1546,
+    "B": 125,
+    "C": 39
+  },
+  "priority_tier_gene_counts": {
+    "Tier2_Static_AFDB_Pocket": 1349,
+    "Tier3_Unpocketed_or_Fragment": 267,
+    "Tier1_Multistate_Rescue": 94
+  }
+}

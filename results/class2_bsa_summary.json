@@ -1,0 +1,1514 @@
+{
+  "n_genes": 178,
+  "n_ok": 158,
+  "class_II_total": 399,
+  "class_II_bsa400": 380,
+  "class_II_bsa400_genes": 81,
+  "class_II_bsa400_full_domain": 262,
+  "class_II_bsa400_full_domain_genes": 45,
+  "results": [
+    {
+      "gene": "ACADM",
+      "status": "ok",
+      "n_class_II": 0,
+      "n_bsa400": 0,
+      "pdb": "4P13",
+      "assembly_coverage": 0.9192,
+      "is_fragment": false
+    },
+    {
+      "gene": "ACADS",
+      "status": "ok",
+      "n_class_II": 0,
+      "n_bsa400": 0,
+      "pdb": "2VIG",
+      "assembly_coverage": 0.9199,
+      "is_fragment": false
+    },
+    {
+      "gene": "ACADVL",
+      "status": "ok",
+      "n_class_II": 4,
+      "n_bsa400": 4,
+      "pdb": "7S7G",
+      "assembly_coverage": 0.8718,
+      "is_fragment": false
+    },
+    {
+      "gene": "ACAT1",
+      "status": "ok",
+      "n_class_II": 3,
+      "n_bsa400": 3,
+      "pdb": "2IB8",
+      "assembly_coverage": 0.9204,
+      "is_fragment": false
+    },
+    {
+      "gene": "ADSL",
+      "status": "ok",
+      "n_class_II": 5,
+      "n_bsa400": 5,
+      "pdb": "2J91",
+      "assembly_coverage": 0.9607,
+      "is_fragment": false
+    },
+    {
+      "gene": "AGA",
+      "status": "ok",
+      "n_class_II": 0,
+      "n_bsa400": 0,
+      "pdb": "1APY",
+      "assembly_coverage": 0.8728,
+      "is_fragment": false
+    },
+    {
+      "gene": "AGXT",
+      "status": "ok",
+      "n_class_II": 0,
+      "n_bsa400": 0,
+      "pdb": "2YOB",
+      "assembly_coverage": 0.9821,
+      "is_fragment": false
+    },
+    {
+      "gene": "ALPL",
+      "status": "ok",
+      "n_class_II": 29,
+      "n_bsa400": 24,
+      "pdb": "7YIW",
+      "assembly_coverage": 0.9237,
+      "is_fragment": false
+    },
+    {
+      "gene": "APP",
+      "status": "ok",
+      "n_class_II": 1,
+      "n_bsa400": 0,
+      "pdb": "1AAP",
+      "assembly_coverage": 0.0727,
+      "is_fragment": true
+    },
+    {
+      "gene": "APRT",
+      "status": "ok",
+      "n_class_II": 3,
+      "n_bsa400": 3,
+      "pdb": "6FCH",
+      "assembly_coverage": 0.9889,
+      "is_fragment": false
+    },
+    {
+      "gene": "AQP2",
+      "status": "ok",
+      "n_class_II": 10,
+      "n_bsa400": 10,
+      "pdb": "4NEF",
+      "assembly_coverage": 0.8856,
+      "is_fragment": false
+    },
+    {
+      "gene": "AR",
+      "status": "ok",
+      "n_class_II": 0,
+      "n_bsa400": 0,
+      "pdb": "1T65",
+      "assembly_coverage": 0.2728,
+      "is_fragment": true
+    },
+    {
+      "gene": "ARG1",
+      "status": "ok",
+      "n_class_II": 0,
+      "n_bsa400": 0,
+      "pdb": "2AEB",
+      "assembly_coverage": 0.9752,
+      "is_fragment": false
+    },
+    {
+      "gene": "ASL",
+      "status": "ok",
+      "n_class_II": 2,
+      "n_bsa400": 2,
+      "pdb": "1K62",
+      "assembly_coverage": 0.9892,
+      "is_fragment": false
+    },
+    {
+      "gene": "ASPA",
+      "status": "ok",
+      "n_class_II": 0,
+      "n_bsa400": 0,
+      "pdb": "4MXU",
+      "assembly_coverage": 0.9617,
+      "is_fragment": false
+    },
+    {
+      "gene": "ASS1",
+      "status": "ok",
+      "n_class_II": 4,
+      "n_bsa400": 4,
+      "pdb": "2NZ2",
+      "assembly_coverage": 0.9757,
+      "is_fragment": false
+    },
+    {
+      "gene": "ATL1",
+      "status": "ok",
+      "n_class_II": 5,
+      "n_bsa400": 5,
+      "pdb": "4IDO",
+      "assembly_coverage": 0.7563,
+      "is_fragment": false
+    },
+    {
+      "gene": "BCHE",
+      "status": "ok",
+      "n_class_II": 1,
+      "n_bsa400": 0,
+      "pdb": "1XLW",
+      "assembly_coverage": 0.8688,
+      "is_fragment": false
+    },
+    {
+      "gene": "BCKDHA",
+      "status": "ok",
+      "n_class_II": 7,
+      "n_bsa400": 7,
+      "pdb": "1U5B",
+      "assembly_coverage": 0.8787,
+      "is_fragment": false
+    },
+    {
+      "gene": "BMPR1A",
+      "status": "ok",
+      "n_class_II": 1,
+      "n_bsa400": 1,
+      "pdb": "2H62",
+      "assembly_coverage": 0.1579,
+      "is_fragment": true
+    },
+    {
+      "gene": "BRAF",
+      "status": "ok",
+      "n_class_II": 1,
+      "n_bsa400": 1,
+      "pdb": "35VB",
+      "assembly_coverage": 0.171,
+      "is_fragment": true
+    },
+    {
+      "gene": "CAPN3",
+      "status": "ok",
+      "n_class_II": 0,
+      "n_bsa400": 0,
+      "pdb": "4OKH",
+      "assembly_coverage": 0.2071,
+      "is_fragment": true
+    },
+    {
+      "gene": "CASR",
+      "status": "ok",
+      "n_class_II": 0,
+      "n_bsa400": 0,
+      "pdb": "5FBK",
+      "assembly_coverage": 0.4527,
+      "is_fragment": true
+    },
+    {
+      "gene": "CBL",
+      "status": "ok",
+      "n_class_II": 0,
+      "n_bsa400": 0,
+      "pdb": "2Y1N",
+      "assembly_coverage": 0.4194,
+      "is_fragment": true
+    },
+    {
+      "gene": "CBS",
+      "status": "ok",
+      "n_class_II": 5,
+      "n_bsa400": 5,
+      "pdb": "4UUU",
+      "assembly_coverage": 0.265,
+      "is_fragment": true
+    },
+    {
+      "gene": "CD40LG",
+      "status": "ok",
+      "n_class_II": 12,
+      "n_bsa400": 11,
+      "pdb": "6W9G",
+      "assembly_coverage": 0.5326,
+      "is_fragment": false
+    },
+    {
+      "gene": "CDH1",
+      "status": "ok",
+      "n_class_II": 4,
+      "n_bsa400": 4,
+      "pdb": "2OMZ",
+      "assembly_coverage": 0.1179,
+      "is_fragment": true
+    },
+    {
+      "gene": "CDKN2A",
+      "status": "ok",
+      "n_class_II": 0,
+      "n_bsa400": 0,
+      "pdb": "7OZT",
+      "assembly_coverage": 0.8013,
+      "is_fragment": false
+    },
+    {
+      "gene": "CFH",
+      "status": "ok",
+      "n_class_II": 1,
+      "n_bsa400": 1,
+      "pdb": "12TB",
+      "assembly_coverage": 0.0569,
+      "is_fragment": true
+    },
+    {
+      "gene": "CFTR",
+      "status": "ok",
+      "n_class_II": 7,
+      "n_bsa400": 5,
+      "pdb": "1XMI",
+      "assembly_coverage": 0.1858,
+      "is_fragment": true
+    },
+    {
+      "gene": "COL4A3",
+      "status": "ok",
+      "n_class_II": 3,
+      "n_bsa400": 3,
+      "pdb": "6WKU",
+      "assembly_coverage": 0.1371,
+      "is_fragment": true
+    },
+    {
+      "gene": "CSNK2B",
+      "status": "ok",
+      "n_class_II": 0,
+      "n_bsa400": 0,
+      "pdb": "1QF8",
+      "assembly_coverage": 0.7442,
+      "is_fragment": false
+    },
+    {
+      "gene": "CTLA4",
+      "status": "empty"
+    },
+    {
+      "gene": "CTSC",
+      "status": "ok",
+      "n_class_II": 14,
+      "n_bsa400": 10,
+      "pdb": "3PDF",
+      "assembly_coverage": 0.7538,
+      "is_fragment": false
+    },
+    {
+      "gene": "DBT",
+      "status": "ok",
+      "n_class_II": 0,
+      "n_bsa400": 0,
+      "pdb": "3RNM",
+      "assembly_coverage": 0.1058,
+      "is_fragment": true
+    },
+    {
+      "gene": "DDC",
+      "status": "ok",
+      "n_class_II": 0,
+      "n_bsa400": 0,
+      "pdb": "9HRH",
+      "assembly_coverage": 0.9583,
+      "is_fragment": false
+    },
+    {
+      "gene": "DGUOK",
+      "status": "ok",
+      "n_class_II": 0,
+      "n_bsa400": 0,
+      "pdb": "2OCP",
+      "assembly_coverage": 0.8267,
+      "is_fragment": false
+    },
+    {
+      "gene": "DNM1",
+      "status": "ok",
+      "n_class_II": 0,
+      "n_bsa400": 0,
+      "pdb": "6S9A",
+      "assembly_coverage": 0.3715,
+      "is_fragment": true
+    },
+    {
+      "gene": "DNM1L",
+      "status": "ok",
+      "n_class_II": 0,
+      "n_bsa400": 0,
+      "pdb": "3W6P",
+      "assembly_coverage": 0.462,
+      "is_fragment": true
+    },
+    {
+      "gene": "DNMT3B",
+      "status": "ok",
+      "n_class_II": 2,
+      "n_bsa400": 2,
+      "pdb": "5NRR",
+      "assembly_coverage": 0.163,
+      "is_fragment": true
+    },
+    {
+      "gene": "DSP",
+      "status": "ok",
+      "n_class_II": 4,
+      "n_bsa400": 4,
+      "pdb": "1LM5",
+      "assembly_coverage": 0.0683,
+      "is_fragment": true
+    },
+    {
+      "gene": "DYNC1H1",
+      "status": "ok",
+      "n_class_II": 10,
+      "n_bsa400": 10,
+      "pdb": "5OWO",
+      "assembly_coverage": 0.0342,
+      "is_fragment": true
+    },
+    {
+      "gene": "ECHS1",
+      "status": "ok",
+      "n_class_II": 10,
+      "n_bsa400": 10,
+      "pdb": "2HW5",
+      "assembly_coverage": 0.8966,
+      "is_fragment": false
+    },
+    {
+      "gene": "EDA",
+      "status": "ok",
+      "n_class_II": 5,
+      "n_bsa400": 5,
+      "pdb": "1RJ8",
+      "assembly_coverage": 0.3581,
+      "is_fragment": true
+    },
+    {
+      "gene": "EHMT1",
+      "status": "ok",
+      "n_class_II": 0,
+      "n_bsa400": 0,
+      "pdb": "3HNA",
+      "assembly_coverage": 0.2157,
+      "is_fragment": true
+    },
+    {
+      "gene": "EPM2A",
+      "status": "ok",
+      "n_class_II": 1,
+      "n_bsa400": 1,
+      "pdb": "4RKK",
+      "assembly_coverage": 0.9486,
+      "is_fragment": false
+    },
+    {
+      "gene": "ETHE1",
+      "status": "ok",
+      "n_class_II": 0,
+      "n_bsa400": 0,
+      "pdb": "4CHL",
+      "assembly_coverage": 0.9291,
+      "is_fragment": false
+    },
+    {
+      "gene": "F11",
+      "status": "ok",
+      "n_class_II": 0,
+      "n_bsa400": 0,
+      "pdb": "1XX9",
+      "assembly_coverage": 0.3808,
+      "is_fragment": true
+    },
+    {
+      "gene": "F7",
+      "status": "ok",
+      "n_class_II": 2,
+      "n_bsa400": 2,
+      "pdb": "1KLI",
+      "assembly_coverage": 0.676,
+      "is_fragment": false
+    },
+    {
+      "gene": "F9",
+      "status": "ok",
+      "n_class_II": 0,
+      "n_bsa400": 0,
+      "pdb": "1EDM",
+      "assembly_coverage": 0.0846,
+      "is_fragment": true
+    },
+    {
+      "gene": "FGFR1",
+      "status": "ok",
+      "n_class_II": 1,
+      "n_bsa400": 1,
+      "pdb": "1FGK",
+      "assembly_coverage": 0.3479,
+      "is_fragment": true
+    },
+    {
+      "gene": "FGFR2",
+      "status": "ok",
+      "n_class_II": 8,
+      "n_bsa400": 7,
+      "pdb": "1EV2",
+      "assembly_coverage": 0.246,
+      "is_fragment": true
+    },
+    {
+      "gene": "FGFR3",
+      "status": "ok",
+      "n_class_II": 1,
+      "n_bsa400": 1,
+      "pdb": "6PNX",
+      "assembly_coverage": 0.3672,
+      "is_fragment": true
+    },
+    {
+      "gene": "FH",
+      "status": "ok",
+      "n_class_II": 3,
+      "n_bsa400": 3,
+      "pdb": "5UPP",
+      "assembly_coverage": 0.9059,
+      "is_fragment": false
+    },
+    {
+      "gene": "FKRP",
+      "status": "ok",
+      "n_class_II": 7,
+      "n_bsa400": 7,
+      "pdb": "6KAK",
+      "assembly_coverage": 0.8949,
+      "is_fragment": false
+    },
+    {
+      "gene": "FLNA",
+      "status": "ok",
+      "n_class_II": 4,
+      "n_bsa400": 4,
+      "pdb": "3CNK",
+      "assembly_coverage": 0.0336,
+      "is_fragment": true
+    },
+    {
+      "gene": "FLT4",
+      "status": "ok",
+      "n_class_II": 1,
+      "n_bsa400": 1,
+      "pdb": "4BSJ",
+      "assembly_coverage": 0.1563,
+      "is_fragment": true
+    },
+    {
+      "gene": "FOXP3",
+      "status": "ok",
+      "n_class_II": 0,
+      "n_bsa400": 0,
+      "pdb": "3QRF",
+      "assembly_coverage": 0.1903,
+      "is_fragment": true
+    },
+    {
+      "gene": "G6PD",
+      "status": "ok",
+      "n_class_II": 0,
+      "n_bsa400": 0,
+      "pdb": "6JYU",
+      "assembly_coverage": 0.9417,
+      "is_fragment": false
+    },
+    {
+      "gene": "GABBR2",
+      "status": "ok",
+      "n_class_II": 0,
+      "n_bsa400": 0,
+      "pdb": "4MR7",
+      "assembly_coverage": 0.4283,
+      "is_fragment": true
+    },
+    {
+      "gene": "GALE",
+      "status": "ok",
+      "n_class_II": 0,
+      "n_bsa400": 0,
+      "pdb": "1EK6",
+      "assembly_coverage": 0.9943,
+      "is_fragment": false
+    },
+    {
+      "gene": "GALNS",
+      "status": "ok",
+      "n_class_II": 1,
+      "n_bsa400": 1,
+      "pdb": "4FDI",
+      "assembly_coverage": 0.9444,
+      "is_fragment": false
+    },
+    {
+      "gene": "GALT",
+      "status": "ok",
+      "n_class_II": 0,
+      "n_bsa400": 0,
+      "pdb": "6GQD",
+      "assembly_coverage": 0.9077,
+      "is_fragment": false
+    },
+    {
+      "gene": "GARS1",
+      "status": "ok",
+      "n_class_II": 0,
+      "n_bsa400": 0,
+      "pdb": "2ZT5",
+      "assembly_coverage": 0.7172,
+      "is_fragment": false
+    },
+    {
+      "gene": "GBA1",
+      "status": "no_structure",
+      "pdb": null
+    },
+    {
+      "gene": "GCDH",
+      "status": "ok",
+      "n_class_II": 0,
+      "n_bsa400": 0,
+      "pdb": "1SIQ",
+      "assembly_coverage": 0.8904,
+      "is_fragment": false
+    },
+    {
+      "gene": "GDAP1",
+      "status": "ok",
+      "n_class_II": 0,
+      "n_bsa400": 0,
+      "pdb": "8A4K",
+      "assembly_coverage": 0.7207,
+      "is_fragment": false
+    },
+    {
+      "gene": "GJB2",
+      "status": "ok",
+      "n_class_II": 24,
+      "n_bsa400": 24,
+      "pdb": "5ER7",
+      "assembly_coverage": 0.7035,
+      "is_fragment": false
+    },
+    {
+      "gene": "GLA",
+      "status": "ok",
+      "n_class_II": 1,
+      "n_bsa400": 1,
+      "pdb": "3HG3",
+      "assembly_coverage": 0.9207,
+      "is_fragment": false
+    },
+    {
+      "gene": "GLB1",
+      "status": "ok",
+      "n_class_II": 3,
+      "n_bsa400": 3,
+      "pdb": "3THD",
+      "assembly_coverage": 0.8936,
+      "is_fragment": false
+    },
+    {
+      "gene": "GLDC",
+      "status": "ok",
+      "n_class_II": 10,
+      "n_bsa400": 10,
+      "pdb": "6I35",
+      "assembly_coverage": 0.9382,
+      "is_fragment": false
+    },
+    {
+      "gene": "GLUD1",
+      "status": "ok",
+      "n_class_II": 10,
+      "n_bsa400": 10,
+      "pdb": "1L1F",
+      "assembly_coverage": 0.8889,
+      "is_fragment": false
+    },
+    {
+      "gene": "GNE",
+      "status": "ok",
+      "n_class_II": 0,
+      "n_bsa400": 0,
+      "pdb": "2YHW",
+      "assembly_coverage": 0.4266,
+      "is_fragment": true
+    },
+    {
+      "gene": "GP1BA",
+      "status": "ok",
+      "n_class_II": 2,
+      "n_bsa400": 2,
+      "pdb": "1OOK",
+      "assembly_coverage": 0.4325,
+      "is_fragment": true
+    },
+    {
+      "gene": "GRHPR",
+      "status": "ok",
+      "n_class_II": 0,
+      "n_bsa400": 0,
+      "pdb": "2GCG",
+      "assembly_coverage": 0.9878,
+      "is_fragment": false
+    },
+    {
+      "gene": "GRIN1",
+      "status": "ok",
+      "n_class_II": 0,
+      "n_bsa400": 0,
+      "pdb": "5H8F",
+      "assembly_coverage": 0.3017,
+      "is_fragment": true
+    },
+    {
+      "gene": "GUSB",
+      "status": "ok",
+      "n_class_II": 21,
+      "n_bsa400": 21,
+      "pdb": "3HN3",
+      "assembly_coverage": 0.9355,
+      "is_fragment": false
+    },
+    {
+      "gene": "HBA2",
+      "status": "ok",
+      "n_class_II": 0,
+      "n_bsa400": 0,
+      "pdb": "1A01",
+      "assembly_coverage": 0.993,
+      "is_fragment": false
+    },
+    {
+      "gene": "HCN4",
+      "status": "ok",
+      "n_class_II": 0,
+      "n_bsa400": 0,
+      "pdb": "3OTF",
+      "assembly_coverage": 0.1638,
+      "is_fragment": true
+    },
+    {
+      "gene": "HEXA",
+      "status": "ok",
+      "n_class_II": 2,
+      "n_bsa400": 2,
+      "pdb": "2GJX",
+      "assembly_coverage": 0.9301,
+      "is_fragment": false
+    },
+    {
+      "gene": "HEXB",
+      "status": "ok",
+      "n_class_II": 0,
+      "n_bsa400": 0,
+      "pdb": "1NOW",
+      "assembly_coverage": 0.8633,
+      "is_fragment": false
+    },
+    {
+      "gene": "HGD",
+      "status": "ok",
+      "n_class_II": 33,
+      "n_bsa400": 33,
+      "pdb": "1EYB",
+      "assembly_coverage": 0.9213,
+      "is_fragment": false
+    },
+    {
+      "gene": "HMGCL",
+      "status": "ok",
+      "n_class_II": 0,
+      "n_bsa400": 0,
+      "pdb": "2CW6",
+      "assembly_coverage": 0.9108,
+      "is_fragment": false
+    },
+    {
+      "gene": "HMGCS2",
+      "status": "ok",
+      "n_class_II": 2,
+      "n_bsa400": 2,
+      "pdb": "2WYA",
+      "assembly_coverage": 0.9055,
+      "is_fragment": false
+    },
+    {
+      "gene": "HNF1A",
+      "status": "empty"
+    },
+    {
+      "gene": "HOGA1",
+      "status": "ok",
+      "n_class_II": 0,
+      "n_bsa400": 0,
+      "pdb": "3S5O",
+      "assembly_coverage": 0.9021,
+      "is_fragment": false
+    },
+    {
+      "gene": "HRAS",
+      "status": "ok",
+      "n_class_II": 1,
+      "n_bsa400": 1,
+      "pdb": "121P",
+      "assembly_coverage": 0.8783,
+      "is_fragment": false
+    },
+    {
+      "gene": "HSD17B4",
+      "status": "ok",
+      "n_class_II": 0,
+      "n_bsa400": 0,
+      "pdb": "1ZBQ",
+      "assembly_coverage": 0.4103,
+      "is_fragment": true
+    },
+    {
+      "gene": "HSPB1",
+      "status": "ok",
+      "n_class_II": 6,
+      "n_bsa400": 6,
+      "pdb": "6GJH",
+      "assembly_coverage": 0.4244,
+      "is_fragment": true
+    },
+    {
+      "gene": "HTRA1",
+      "status": "ok",
+      "n_class_II": 0,
+      "n_bsa400": 0,
+      "pdb": "3TJO",
+      "assembly_coverage": 0.4125,
+      "is_fragment": true
+    },
+    {
+      "gene": "IGHMBP2",
+      "status": "ok",
+      "n_class_II": 0,
+      "n_bsa400": 0,
+      "pdb": "4B3G",
+      "assembly_coverage": 0.6183,
+      "is_fragment": false
+    },
+    {
+      "gene": "IL7R",
+      "status": "empty"
+    },
+    {
+      "gene": "IMPDH1",
+      "status": "ok",
+      "n_class_II": 0,
+      "n_bsa400": 0,
+      "pdb": "1JCN",
+      "assembly_coverage": 0.7685,
+      "is_fragment": false
+    },
+    {
+      "gene": "INS",
+      "status": "ok",
+      "n_class_II": 7,
+      "n_bsa400": 7,
+      "pdb": "1G7A",
+      "assembly_coverage": 0.4636,
+      "is_fragment": true
+    },
+    {
+      "gene": "ITGA2B",
+      "status": "ok",
+      "n_class_II": 4,
+      "n_bsa400": 4,
+      "pdb": "2VDO",
+      "assembly_coverage": 0.435,
+      "is_fragment": true
+    },
+    {
+      "gene": "ITGB4",
+      "status": "ok",
+      "n_class_II": 5,
+      "n_bsa400": 5,
+      "pdb": "1QG3",
+      "assembly_coverage": 0.107,
+      "is_fragment": true
+    },
+    {
+      "gene": "KCNB1",
+      "status": "ok",
+      "n_class_II": 2,
+      "n_bsa400": 2,
+      "pdb": "7RE5",
+      "assembly_coverage": 0.1294,
+      "is_fragment": true
+    },
+    {
+      "gene": "KCNQ1",
+      "status": "empty"
+    },
+    {
+      "gene": "KCNQ4",
+      "status": "empty"
+    },
+    {
+      "gene": "KRT1",
+      "status": "empty"
+    },
+    {
+      "gene": "KRT10",
+      "status": "empty"
+    },
+    {
+      "gene": "KRT14",
+      "status": "empty"
+    },
+    {
+      "gene": "KRT5",
+      "status": "empty"
+    },
+    {
+      "gene": "LMNA",
+      "status": "empty"
+    },
+    {
+      "gene": "LPL",
+      "status": "ok",
+      "n_class_II": 0,
+      "n_bsa400": 0,
+      "pdb": "6OAU",
+      "assembly_coverage": 0.8884,
+      "is_fragment": false
+    },
+    {
+      "gene": "LZTR1",
+      "status": "ok",
+      "n_class_II": 2,
+      "n_bsa400": 2,
+      "pdb": "9MEZ",
+      "assembly_coverage": 0.3833,
+      "is_fragment": true
+    },
+    {
+      "gene": "MAP2K1",
+      "status": "ok",
+      "n_class_II": 0,
+      "n_bsa400": 0,
+      "pdb": "3DV3",
+      "assembly_coverage": 0.7328,
+      "is_fragment": false
+    },
+    {
+      "gene": "MAPK1",
+      "status": "ok",
+      "n_class_II": 0,
+      "n_bsa400": 0,
+      "pdb": "2Y9Q",
+      "assembly_coverage": 0.9722,
+      "is_fragment": false
+    },
+    {
+      "gene": "MAT1A",
+      "status": "ok",
+      "n_class_II": 0,
+      "n_bsa400": 0,
+      "pdb": "8SWA",
+      "assembly_coverage": 0.962,
+      "is_fragment": false
+    },
+    {
+      "gene": "MMAB",
+      "status": "ok",
+      "n_class_II": 0,
+      "n_bsa400": 0,
+      "pdb": "7RUT",
+      "assembly_coverage": 0.776,
+      "is_fragment": false
+    },
+    {
+      "gene": "MMACHC",
+      "status": "ok",
+      "n_class_II": 0,
+      "n_bsa400": 0,
+      "pdb": "9MRS",
+      "assembly_coverage": 0.7411,
+      "is_fragment": false
+    },
+    {
+      "gene": "MMUT",
+      "status": "ok",
+      "n_class_II": 0,
+      "n_bsa400": 0,
+      "pdb": "2XIJ",
+      "assembly_coverage": 0.9467,
+      "is_fragment": false
+    },
+    {
+      "gene": "MORC2",
+      "status": "ok",
+      "n_class_II": 0,
+      "n_bsa400": 0,
+      "pdb": "5OF9",
+      "assembly_coverage": 0.53,
+      "is_fragment": false
+    },
+    {
+      "gene": "MSH2",
+      "status": "ok",
+      "n_class_II": 0,
+      "n_bsa400": 0,
+      "pdb": "3THX",
+      "assembly_coverage": 0.9293,
+      "is_fragment": false
+    },
+    {
+      "gene": "MSH6",
+      "status": "ok",
+      "n_class_II": 2,
+      "n_bsa400": 2,
+      "pdb": "2O8B",
+      "assembly_coverage": 0.6838,
+      "is_fragment": false
+    },
+    {
+      "gene": "MTHFR",
+      "status": "ok",
+      "n_class_II": 0,
+      "n_bsa400": 0,
+      "pdb": "6FCX",
+      "assembly_coverage": 0.9162,
+      "is_fragment": false
+    },
+    {
+      "gene": "MTOR",
+      "status": "ok",
+      "n_class_II": 1,
+      "n_bsa400": 0,
+      "pdb": "4DRI",
+      "assembly_coverage": 0.0377,
+      "is_fragment": true
+    },
+    {
+      "gene": "MYH9",
+      "status": "ok",
+      "n_class_II": 0,
+      "n_bsa400": 0,
+      "pdb": "4CFQ",
+      "assembly_coverage": 0.0148,
+      "is_fragment": true
+    },
+    {
+      "gene": "NDP",
+      "status": "empty"
+    },
+    {
+      "gene": "NEB",
+      "status": "empty"
+    },
+    {
+      "gene": "NFIX",
+      "status": "empty"
+    },
+    {
+      "gene": "NIPBL",
+      "status": "ok",
+      "n_class_II": 1,
+      "n_bsa400": 1,
+      "pdb": "9WVK",
+      "assembly_coverage": 0.0367,
+      "is_fragment": true
+    },
+    {
+      "gene": "NMNAT1",
+      "status": "ok",
+      "n_class_II": 0,
+      "n_bsa400": 0,
+      "pdb": "1KQN",
+      "assembly_coverage": 0.8315,
+      "is_fragment": false
+    },
+    {
+      "gene": "NOTCH3",
+      "status": "ok",
+      "n_class_II": 4,
+      "n_bsa400": 2,
+      "pdb": "5CZX",
+      "assembly_coverage": 0.0978,
+      "is_fragment": true
+    },
+    {
+      "gene": "NR2E3",
+      "status": "ok",
+      "n_class_II": 3,
+      "n_bsa400": 3,
+      "pdb": "4LOG",
+      "assembly_coverage": 0.5659,
+      "is_fragment": false
+    },
+    {
+      "gene": "NTRK1",
+      "status": "ok",
+      "n_class_II": 1,
+      "n_bsa400": 1,
+      "pdb": "1HE7",
+      "assembly_coverage": 0.1344,
+      "is_fragment": true
+    },
+    {
+      "gene": "OSGEP",
+      "status": "ok",
+      "n_class_II": 1,
+      "n_bsa400": 1,
+      "pdb": "6GWJ",
+      "assembly_coverage": 0.997,
+      "is_fragment": false
+    },
+    {
+      "gene": "OTC",
+      "status": "ok",
+      "n_class_II": 1,
+      "n_bsa400": 1,
+      "pdb": "1OTH",
+      "assembly_coverage": 0.9068,
+      "is_fragment": false
+    },
+    {
+      "gene": "PAH",
+      "status": "ok",
+      "n_class_II": 4,
+      "n_bsa400": 4,
+      "pdb": "1J8U",
+      "assembly_coverage": 0.6792,
+      "is_fragment": false
+    },
+    {
+      "gene": "PALB2",
+      "status": "ok",
+      "n_class_II": 0,
+      "n_bsa400": 0,
+      "pdb": "3EU7",
+      "assembly_coverage": 0.2631,
+      "is_fragment": true
+    },
+    {
+      "gene": "PAX3",
+      "status": "empty"
+    },
+    {
+      "gene": "PEPD",
+      "status": "ok",
+      "n_class_II": 3,
+      "n_bsa400": 3,
+      "pdb": "5M4G",
+      "assembly_coverage": 0.9797,
+      "is_fragment": false
+    },
+    {
+      "gene": "PHKG2",
+      "status": "ok",
+      "n_class_II": 0,
+      "n_bsa400": 0,
+      "pdb": "2Y7J",
+      "assembly_coverage": 0.6995,
+      "is_fragment": false
+    },
+    {
+      "gene": "PIK3CA",
+      "status": "ok",
+      "n_class_II": 7,
+      "n_bsa400": 7,
+      "pdb": "4JPS",
+      "assembly_coverage": 0.9354,
+      "is_fragment": false
+    },
+    {
+      "gene": "PIK3CD",
+      "status": "ok",
+      "n_class_II": 1,
+      "n_bsa400": 1,
+      "pdb": "6OCO",
+      "assembly_coverage": 0.8908,
+      "is_fragment": false
+    },
+    {
+      "gene": "PKD2",
+      "status": "ok",
+      "n_class_II": 0,
+      "n_bsa400": 0,
+      "pdb": "3HRN",
+      "assembly_coverage": 0.0651,
+      "is_fragment": true
+    },
+    {
+      "gene": "PMM2",
+      "status": "ok",
+      "n_class_II": 0,
+      "n_bsa400": 0,
+      "pdb": "7O58",
+      "assembly_coverage": 0.9837,
+      "is_fragment": false
+    },
+    {
+      "gene": "PMS2",
+      "status": "ok",
+      "n_class_II": 0,
+      "n_bsa400": 0,
+      "pdb": "7RCB",
+      "assembly_coverage": 0.3538,
+      "is_fragment": true
+    },
+    {
+      "gene": "PNP",
+      "status": "ok",
+      "n_class_II": 0,
+      "n_bsa400": 0,
+      "pdb": "1RSZ",
+      "assembly_coverage": 0.9758,
+      "is_fragment": false
+    },
+    {
+      "gene": "PNPO",
+      "status": "ok",
+      "n_class_II": 0,
+      "n_bsa400": 0,
+      "pdb": "6H00",
+      "assembly_coverage": 0.7816,
+      "is_fragment": false
+    },
+    {
+      "gene": "PPP2CA",
+      "status": "ok",
+      "n_class_II": 0,
+      "n_bsa400": 0,
+      "pdb": "2IE4",
+      "assembly_coverage": 0.932,
+      "is_fragment": false
+    },
+    {
+      "gene": "PPP2R1A",
+      "status": "ok",
+      "n_class_II": 2,
+      "n_bsa400": 2,
+      "pdb": "2IE4",
+      "assembly_coverage": 0.9864,
+      "is_fragment": false
+    },
+    {
+      "gene": "PRPS1",
+      "status": "ok",
+      "n_class_II": 0,
+      "n_bsa400": 0,
+      "pdb": "3S5J",
+      "assembly_coverage": 0.9686,
+      "is_fragment": false
+    },
+    {
+      "gene": "PSAP",
+      "status": "ok",
+      "n_class_II": 1,
+      "n_bsa400": 1,
+      "pdb": "2RB3",
+      "assembly_coverage": 0.1508,
+      "is_fragment": true
+    },
+    {
+      "gene": "PTCH1",
+      "status": "ok",
+      "n_class_II": 1,
+      "n_bsa400": 1,
+      "pdb": "6RTW",
+      "assembly_coverage": 0.1914,
+      "is_fragment": true
+    },
+    {
+      "gene": "PTPN11",
+      "status": "empty"
+    },
+    {
+      "gene": "PTS",
+      "status": "ok",
+      "n_class_II": 2,
+      "n_bsa400": 2,
+      "pdb": "3I2B",
+      "assembly_coverage": 0.9517,
+      "is_fragment": false
+    },
+    {
+      "gene": "PURA",
+      "status": "ok",
+      "n_class_II": 2,
+      "n_bsa400": 2,
+      "pdb": "8CHW",
+      "assembly_coverage": 0.2112,
+      "is_fragment": true
+    },
+    {
+      "gene": "PYGM",
+      "status": "ok",
+      "n_class_II": 1,
+      "n_bsa400": 1,
+      "pdb": "1Z8D",
+      "assembly_coverage": 0.9727,
+      "is_fragment": false
+    },
+    {
+      "gene": "RB1",
+      "status": "ok",
+      "n_class_II": 2,
+      "n_bsa400": 2,
+      "pdb": "1GUX",
+      "assembly_coverage": 0.3427,
+      "is_fragment": true
+    },
+    {
+      "gene": "SAMHD1",
+      "status": "ok",
+      "n_class_II": 0,
+      "n_bsa400": 0,
+      "pdb": "4MZ7",
+      "assembly_coverage": 0.7875,
+      "is_fragment": false
+    },
+    {
+      "gene": "SERPINC1",
+      "status": "ok",
+      "n_class_II": 0,
+      "n_bsa400": 0,
+      "pdb": "1ANT",
+      "assembly_coverage": 0.903,
+      "is_fragment": false
+    },
+    {
+      "gene": "SHH",
+      "status": "ok",
+      "n_class_II": 0,
+      "n_bsa400": 0,
+      "pdb": "8Z3A",
+      "assembly_coverage": 0.3247,
+      "is_fragment": true
+    },
+    {
+      "gene": "SLC25A13",
+      "status": "ok",
+      "n_class_II": 4,
+      "n_bsa400": 4,
+      "pdb": "4P5W",
+      "assembly_coverage": 0.4622,
+      "is_fragment": true
+    },
+    {
+      "gene": "SLC4A1",
+      "status": "ok",
+      "n_class_II": 2,
+      "n_bsa400": 2,
+      "pdb": "4KY9",
+      "assembly_coverage": 0.3074,
+      "is_fragment": true
+    },
+    {
+      "gene": "SMAD3",
+      "status": "ok",
+      "n_class_II": 0,
+      "n_bsa400": 0,
+      "pdb": "5OD6",
+      "assembly_coverage": 0.2965,
+      "is_fragment": true
+    },
+    {
+      "gene": "SOD1",
+      "status": "ok",
+      "n_class_II": 0,
+      "n_bsa400": 0,
+      "pdb": "1HL5",
+      "assembly_coverage": 0.9935,
+      "is_fragment": false
+    },
+    {
+      "gene": "SOX9",
+      "status": "empty"
+    },
+    {
+      "gene": "SPAST",
+      "status": "empty"
+    },
+    {
+      "gene": "STAT1",
+      "status": "ok",
+      "n_class_II": 2,
+      "n_bsa400": 2,
+      "pdb": "3WWT",
+      "assembly_coverage": 0.1653,
+      "is_fragment": true
+    },
+    {
+      "gene": "STAT3",
+      "status": "ok",
+      "n_class_II": 1,
+      "n_bsa400": 1,
+      "pdb": "6QHD",
+      "assembly_coverage": 0.6909,
+      "is_fragment": false
+    },
+    {
+      "gene": "STK11",
+      "status": "ok",
+      "n_class_II": 3,
+      "n_bsa400": 3,
+      "pdb": "2WTK",
+      "assembly_coverage": 0.6189,
+      "is_fragment": false
+    },
+    {
+      "gene": "TFAP2A",
+      "status": "ok",
+      "n_class_II": 0,
+      "n_bsa400": 0,
+      "pdb": "8J0L",
+      "assembly_coverage": 0.4416,
+      "is_fragment": true
+    },
+    {
+      "gene": "TGFB2",
+      "status": "ok",
+      "n_class_II": 6,
+      "n_bsa400": 6,
+      "pdb": "2TGI",
+      "assembly_coverage": 0.2705,
+      "is_fragment": true
+    },
+    {
+      "gene": "TGFBR1",
+      "status": "ok",
+      "n_class_II": 1,
+      "n_bsa400": 1,
+      "pdb": "1B6C",
+      "assembly_coverage": 0.6481,
+      "is_fragment": false
+    },
+    {
+      "gene": "TGFBR2",
+      "status": "ok",
+      "n_class_II": 0,
+      "n_bsa400": 0,
+      "pdb": "1KTZ",
+      "assembly_coverage": 0.1869,
+      "is_fragment": true
+    },
+    {
+      "gene": "TH",
+      "status": "ok",
+      "n_class_II": 7,
+      "n_bsa400": 7,
+      "pdb": "2XSN",
+      "assembly_coverage": 0.6364,
+      "is_fragment": false
+    },
+    {
+      "gene": "TNFRSF1A",
+      "status": "ok",
+      "n_class_II": 7,
+      "n_bsa400": 7,
+      "pdb": "1EXT",
+      "assembly_coverage": 0.356,
+      "is_fragment": true
+    },
+    {
+      "gene": "TP53",
+      "status": "empty"
+    },
+    {
+      "gene": "TRAF7",
+      "status": "ok",
+      "n_class_II": 0,
+      "n_bsa400": 0,
+      "pdb": "8IMS",
+      "assembly_coverage": 0.1388,
+      "is_fragment": true
+    },
+    {
+      "gene": "TRIO",
+      "status": "ok",
+      "n_class_II": 4,
+      "n_bsa400": 4,
+      "pdb": "2NZ8",
+      "assembly_coverage": 0.0901,
+      "is_fragment": true
+    },
+    {
+      "gene": "TTPA",
+      "status": "ok",
+      "n_class_II": 0,
+      "n_bsa400": 0,
+      "pdb": "6ZPD",
+      "assembly_coverage": 0.8309,
+      "is_fragment": false
+    },
+    {
+      "gene": "TTR",
+      "status": "ok",
+      "n_class_II": 2,
+      "n_bsa400": 2,
+      "pdb": "1F41",
+      "assembly_coverage": 0.7891,
+      "is_fragment": false
+    },
+    {
+      "gene": "TUBB3",
+      "status": "ok",
+      "n_class_II": 2,
+      "n_bsa400": 2,
+      "pdb": "6S8L",
+      "assembly_coverage": 0.9333,
+      "is_fragment": false
+    },
+    {
+      "gene": "TULP1",
+      "status": "ok",
+      "n_class_II": 1,
+      "n_bsa400": 0,
+      "pdb": "2FIM",
+      "assembly_coverage": 0.4336,
+      "is_fragment": true
+    },
+    {
+      "gene": "TWIST1",
+      "status": "empty"
+    },
+    {
+      "gene": "UROD",
+      "status": "ok",
+      "n_class_II": 0,
+      "n_bsa400": 0,
+      "pdb": "1R3S",
+      "assembly_coverage": 0.97,
+      "is_fragment": false
+    },
+    {
+      "gene": "VHL",
+      "status": "ok",
+      "n_class_II": 0,
+      "n_bsa400": 0,
+      "pdb": "1LM8",
+      "assembly_coverage": 0.7042,
+      "is_fragment": false
+    }
+  ]
+}

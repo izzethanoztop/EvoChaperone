@@ -1,0 +1,28 @@
+{
+  "counts": {
+    "n_targets": 744,
+    "p2rank_apo_t1_cen55": 221,
+    "p2rank_apo_t3_cen55": 309,
+    "p2rank_apo_any_cen55": 333,
+    "union_raw_any_cen55": 436,
+    "union_proj32_any_cen55": 443,
+    "fail_p2rank_t3": 435,
+    "fail_no_candidate_anywhere_raw": 308,
+    "fail_no_candidate_anywhere_proj32": 301,
+    "fail_p2rank_missed_rescued_by_other_source_proj32": 110,
+    "fail_p2rank_found_at_rank_ge4": 24
+  },
+  "pct": {
+    "n_targets": 744,
+    "p2rank_apo_t1_cen55": 29.7,
+    "p2rank_apo_t3_cen55": 41.53,
+    "p2rank_apo_any_cen55": 44.76,
+    "union_raw_any_cen55": 58.6,
+    "union_proj32_any_cen55": 59.54,
+    "fail_p2rank_t3": 58.47,
+    "fail_no_candidate_anywhere_raw": 41.4,
+    "fail_no_candidate_anywhere_proj32": 40.46,
+    "fail_p2rank_missed_rescued_by_other_source_proj32": 14.78,
+    "fail_p2rank_found_at_rank_ge4": 3.23
+  }
+}

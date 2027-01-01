@@ -1,0 +1,23 @@
+{
+  "n_evaluated": 80,
+  "by_gene": {
+    "GLA": {
+      "n": 40,
+      "evo2_llr_auroc": 0.5525,
+      "evo2_llr_mwu_p": 0.5792183523134169,
+      "evo2_llr_mean_pos": -6.0584,
+      "evo2_llr_mean_neg": -5.7903,
+      "am_inv_auroc": 0.7875,
+      "ddg_inv_auroc": 0.5775
+    },
+    "PAH": {
+      "n": 40,
+      "evo2_llr_auroc": 0.65,
+      "evo2_llr_mwu_p": 0.10747837041707084,
+      "evo2_llr_mean_pos": -5.6884,
+      "evo2_llr_mean_neg": -6.6413,
+      "am_inv_auroc": 0.87,
+      "ddg_inv_auroc": 0.715
+    }
+  }
+}

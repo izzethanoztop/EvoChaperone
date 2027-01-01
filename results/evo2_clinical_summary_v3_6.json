@@ -1,0 +1,119 @@
+{
+  "version": "3.6.0",
+  "n_evaluated": 1129,
+  "elapsed_s": 968.2,
+  "by_gene": {
+    "CFTR": {
+      "n": 255,
+      "n_amenable": 156,
+      "n_nonamenable": 99,
+      "evo2_llr_auroc": 0.4734,
+      "evo2_llr_auprc": 0.5838,
+      "evo2_llr_mwu_p": 0.4739675338264252,
+      "am_inv_auroc": 0.5514,
+      "ddg_inv_auroc": 0.5762
+    },
+    "GAA": {
+      "n": 83,
+      "n_amenable": 17,
+      "n_nonamenable": 66,
+      "evo2_llr_auroc": 0.5584,
+      "evo2_llr_auprc": 0.3362,
+      "evo2_llr_mwu_p": 0.46327730828768976,
+      "am_inv_auroc": 0.7781,
+      "ddg_inv_auroc": 0.5481
+    },
+    "GBA1": {
+      "n": 38,
+      "n_amenable": 21,
+      "n_nonamenable": 17,
+      "evo2_llr_auroc": 0.5126,
+      "evo2_llr_auprc": 0.5908,
+      "evo2_llr_mwu_p": 0.9065182102582057,
+      "am_inv_auroc": 0.5994,
+      "ddg_inv_auroc": 0.7143
+    },
+    "GLA": {
+      "n": 520,
+      "n_amenable": 230,
+      "n_nonamenable": 290,
+      "evo2_llr_auroc": 0.5313,
+      "evo2_llr_auprc": 0.4343,
+      "evo2_llr_mwu_p": 0.22004708919138494,
+      "am_inv_auroc": 0.8173,
+      "ddg_inv_auroc": 0.5706
+    },
+    "PAH": {
+      "n": 219,
+      "n_amenable": 125,
+      "n_nonamenable": 94,
+      "evo2_llr_auroc": 0.6172,
+      "evo2_llr_auprc": 0.6376,
+      "evo2_llr_mwu_p": 0.003019097926533161,
+      "am_inv_auroc": 0.7997,
+      "ddg_inv_auroc": 0.6974
+    },
+    "TP53": {
+      "n": 8,
+      "n_amenable": 3,
+      "n_nonamenable": 5,
+      "evo2_llr_auroc": 1.0,
+      "evo2_llr_auprc": 1.0,
+      "evo2_llr_mwu_p": 0.03571428571428571,
+      "am_inv_auroc": 1.0,
+      "ddg_inv_auroc": 0.0
+    }
+  },
+  "pooled": {
+    "n": 1129,
+    "n_amenable": 558,
+    "evo2_llr_auroc": 0.5294,
+    "evo2_llr_auprc": 0.5009,
+    "evo2_llr_mwu_p": 0.08711529079165249,
+    "am_inv_auroc": 0.7187,
+    "ddg_inv_auroc": 0.6009
+  },
+  "high_am_gt_0_85": {
+    "n": 466,
+    "within_gene_macro_auroc": 0.5796,
+    "pooled_auroc": 0.4574,
+    "by_gene": {
+      "CFTR": {
+        "n": 145,
+        "n_amenable": 86,
+        "evo2_llr_auroc": 0.4839,
+        "am_inv_auroc": 0.5606
+      },
+      "GAA": {
+        "n": 40,
+        "n_amenable": 2,
+        "evo2_llr_auroc": 0.2763,
+        "am_inv_auroc": 0.8553
+      },
+      "GBA1": {
+        "n": 11,
+        "n_amenable": 6,
+        "evo2_llr_auroc": 0.7333,
+        "am_inv_auroc": 0.8
+      },
+      "GLA": {
+        "n": 169,
+        "n_amenable": 17,
+        "evo2_llr_auroc": 0.5348,
+        "am_inv_auroc": 0.7225
+      },
+      "PAH": {
+        "n": 93,
+        "n_amenable": 25,
+        "evo2_llr_auroc": 0.4494,
+        "am_inv_auroc": 0.4306
+      },
+      "TP53": {
+        "n": 8,
+        "n_amenable": 3,
+        "evo2_llr_auroc": 1.0,
+        "am_inv_auroc": 1.0
+      }
+    }
+  }
+}

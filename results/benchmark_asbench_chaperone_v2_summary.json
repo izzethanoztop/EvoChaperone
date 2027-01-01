@@ -1,0 +1,193 @@
+{
+  "n_targets": 95,
+  "methods": {
+    "p2rank_afdb": {
+      "top1_dca_le4A": 0.12631578947368421,
+      "top3_dca_le4A": 0.21052631578947367,
+      "top1_dca_le5A": 0.12631578947368421,
+      "top3_dca_le5A": 0.22105263157894736,
+      "top1_dcc_le4A": 0.10526315789473684,
+      "top3_dcc_le4A": 0.12631578947368421,
+      "median_top1_dca": 24.759888136511005,
+      "median_top3_dca": 19.347167214801612,
+      "residue_n": 40679,
+      "residue_pos": 1486,
+      "residue_auroc": 0.7507350259864228,
+      "residue_auprc": 0.13452942300684365,
+      "residue_best_f1": 0.2160337552742616,
+      "residue_mcc_at_best_f1": 0.18393673406819225
+    },
+    "p2rank_apo": {
+      "top1_dca_le4A": 0.2,
+      "top3_dca_le4A": 0.37894736842105264,
+      "top1_dca_le5A": 0.23157894736842105,
+      "top3_dca_le5A": 0.4,
+      "top1_dcc_le4A": 0.14736842105263157,
+      "top3_dcc_le4A": 0.21052631578947367,
+      "median_top1_dca": 19.333064109884766,
+      "median_top3_dca": 11.751419904304697,
+      "residue_n": 40679,
+      "residue_pos": 1486,
+      "residue_auroc": 0.7629317252830224,
+      "residue_auprc": 0.15431143544451445,
+      "residue_best_f1": 0.23165588979477086,
+      "residue_mcc_at_best_f1": 0.20050024488756327
+    },
+    "pykvfinder_apo": {
+      "top1_dca_le4A": 0.06315789473684211,
+      "top3_dca_le4A": 0.25263157894736843,
+      "top1_dca_le5A": 0.08421052631578947,
+      "top3_dca_le5A": 0.2736842105263158,
+      "top1_dcc_le4A": 0.021052631578947368,
+      "top3_dcc_le4A": 0.11578947368421053,
+      "median_top1_dca": 22.629635300126,
+      "median_top3_dca": 15.3156325014323,
+      "residue_n": 40679,
+      "residue_pos": 1486,
+      "residue_auroc": 0.7093390530122888,
+      "residue_auprc": 0.07674305232290683,
+      "residue_best_f1": 0.15597075548334688,
+      "residue_mcc_at_best_f1": 0.1418154191921859
+    },
+    "alphasphere_apo": {
+      "top1_dca_le4A": 0.09473684210526316,
+      "top3_dca_le4A": 0.24210526315789474,
+      "top1_dca_le5A": 0.11578947368421053,
+      "top3_dca_le5A": 0.28421052631578947,
+      "top1_dcc_le4A": 0.042105263157894736,
+      "top3_dcc_le4A": 0.06315789473684211,
+      "median_top1_dca": 22.038579029403824,
+      "median_top3_dca": 13.470566947124615,
+      "residue_n": 40679,
+      "residue_pos": 1486,
+      "residue_auroc": 0.6844019719647385,
+      "residue_auprc": 0.06498091864694913,
+      "residue_best_f1": 0.12365894974590627,
+      "residue_mcc_at_best_f1": 0.08881809764475573
+    },
+    "evochaperone_multistate": {
+      "top1_dca_le4A": 0.15789473684210525,
+      "top3_dca_le4A": 0.35789473684210527,
+      "top1_dca_le5A": 0.15789473684210525,
+      "top3_dca_le5A": 0.3894736842105263,
+      "top1_dcc_le4A": 0.09473684210526316,
+      "top3_dcc_le4A": 0.22105263157894736,
+      "median_top1_dca": 22.195757256579782,
+      "median_top3_dca": 11.751419904304697,
+      "residue_n": 40679,
+      "residue_pos": 1486,
+      "residue_auroc": 0.7827234355545746,
+      "residue_auprc": 0.16034079287327577,
+      "residue_best_f1": 0.2379746835443038,
+      "residue_mcc_at_best_f1": 0.20719573578052236
+    },
+    "holo_oracle": {
+      "top1_dca_le4A": 0.29473684210526313,
+      "top3_dca_le4A": 0.5578947368421052,
+      "top1_dca_le5A": 0.30526315789473685,
+      "top3_dca_le5A": 0.5789473684210527,
+      "top1_dcc_le4A": 0.22105263157894736,
+      "top3_dcc_le4A": 0.4105263157894737,
+      "median_top1_dca": 16.034055051238752,
+      "median_top3_dca": 2.2306097017838913,
+      "residue_n": 40679,
+      "residue_pos": 1486,
+      "residue_auroc": 0.8562486214560453,
+      "residue_auprc": 0.209502161502003,
+      "residue_best_f1": 0.3055711873944851,
+      "residue_mcc_at_best_f1": 0.2788474657469714
+    }
+  },
+  "head_to_head_vs_evochaperone": {
+    "p2rank_afdb": {
+      "top3_dca4_evo_only": 15,
+      "top3_dca4_comp_only": 1,
+      "mcnemar_dca4_p": 0.000518798828125,
+      "top3_dca5_evo_only": 17,
+      "top3_dca5_comp_only": 1,
+      "mcnemar_dca5_p": 0.00014495849609375,
+      "delong_residue_auroc_p": 1.904525265916337e-12
+    },
+    "p2rank_apo": {
+      "top3_dca4_evo_only": 3,
+      "top3_dca4_comp_only": 5,
+      "mcnemar_dca4_p": 0.7265625,
+      "top3_dca5_evo_only": 3,
+      "top3_dca5_comp_only": 4,
+      "mcnemar_dca5_p": 1.0,
+      "delong_residue_auroc_p": 3.3978704879632017e-07
+    },
+    "pykvfinder_apo": {
+      "top3_dca4_evo_only": 21,
+      "top3_dca4_comp_only": 11,
+      "mcnemar_dca4_p": 0.11018416518345475,
+      "top3_dca5_evo_only": 22,
+      "top3_dca5_comp_only": 11,
+      "mcnemar_dca5_p": 0.08014331245794892,
+      "delong_residue_auroc_p": 2.707523852860847e-31
+    },
+    "alphasphere_apo": {
+      "top3_dca4_evo_only": 21,
+      "top3_dca4_comp_only": 10,
+      "mcnemar_dca4_p": 0.07075554598122835,
+      "top3_dca5_evo_only": 21,
+      "top3_dca5_comp_only": 11,
+      "mcnemar_dca5_p": 0.11018416518345475,
+      "delong_residue_auroc_p": 1.4011500215997674e-43
+    }
+  },
+  "subsets": {
+    "curated_chaperones": {
+      "n": 38,
+      "evo_top3_dca_le4A": 0.47368421052631576,
+      "p2rank_afdb_top3_dca_le4A": 0.23684210526315788,
+      "p2rank_apo_top3_dca_le4A": 0.5,
+      "holo_oracle_top3_dca_le4A": 0.7368421052631579
+    },
+    "boltz2_apo_panel": {
+      "n": 0,
+      "boltz2_apo_top1_dca_le4A": null,
+      "boltz2_apo_top3_dca_le4A": null,
+      "details": []
+    },
+    "failure_cftr_transmembrane": [
+      {
+        "name": "CFTR+Lumacaftor",
+        "p2rank_afdb_top3_dca": 0.9006555304658121,
+        "p2rank_apo_top3_dca": 1.4621234748396827,
+        "evochaperone_multistate_top3_dca": 0.9006555304658121,
+        "holo_oracle_top3_dca": 1.038779840771193
+      },
+      {
+        "name": "CFTR+Tezacaftor",
+        "p2rank_afdb_top3_dca": 1.038127589819111,
+        "p2rank_apo_top3_dca": 1.8268596678613342,
+        "evochaperone_multistate_top3_dca": 1.038127589819111,
+        "holo_oracle_top3_dca": 0.804830453756589
+      },
+      {
+        "name": "CFTR+Elexacaftor",
+        "p2rank_afdb_top3_dca": 17.553160223905156,
+        "p2rank_apo_top3_dca": 14.740157401899438,
+        "evochaperone_multistate_top3_dca": 14.740157401899438,
+        "holo_oracle_top3_dca": 30.907117354946042
+      },
+      {
+        "name": "CFTR+Ivacaftor",
+        "p2rank_afdb_top3_dca": 19.347167214801612,
+        "p2rank_apo_top3_dca": 23.82186917893404,
+        "evochaperone_multistate_top3_dca": 19.347167214801612,
+        "holo_oracle_top3_dca": 28.785834513665815
+      }
+    ],
+    "failure_g6pd_cofactor": [
+      {
+        "name": "G6PD+StructuralNADP",
+        "p2rank_afdb_top3_dca": 23.253580260944098,
+        "p2rank_apo_top3_dca": 2.260138123616421,
+        "evochaperone_multistate_top3_dca": 2.260138123616421,
+        "holo_oracle_top3_dca": 1.732921314351425
+      }
+    ]
+  }
+}

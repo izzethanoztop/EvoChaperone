@@ -1,0 +1,745 @@
+{
+  "n_total_pairs": 2052,
+  "n_actives_total": 57,
+  "n_decoys_total": 1995,
+  "n_targets": 5,
+  "n_diffdock_scored": 341,
+  "full_35x_set": {
+    "by_target": {
+      "GBA1": {
+        "Vina_v1.2.5": {
+          "n": 425,
+          "n_act": 12,
+          "n_dec": 413,
+          "auroc": 0.4697,
+          "auroc_ci95": [
+            0.2799,
+            0.6627
+          ],
+          "auprc": 0.0307,
+          "ef1": 0.0,
+          "ef5": 0.0,
+          "ef10": 0.0,
+          "bedroc20": 0.0136
+        },
+        "Ligand_Efficiency": {
+          "n": 425,
+          "n_act": 12,
+          "n_dec": 413,
+          "auroc": 0.5416,
+          "auroc_ci95": [
+            0.3797,
+            0.7068
+          ],
+          "auprc": 0.0385,
+          "ef1": 0.0,
+          "ef5": 1.61,
+          "ef10": 1.65,
+          "bedroc20": 0.0837
+        },
+        "Consensus_Vina_LE": {
+          "n": 425,
+          "n_act": 12,
+          "n_dec": 413,
+          "auroc": 0.5244,
+          "auroc_ci95": [
+            0.3296,
+            0.7132
+          ],
+          "auprc": 0.0354,
+          "ef1": 0.0,
+          "ef5": 0.0,
+          "ef10": 0.82,
+          "bedroc20": 0.0401
+        }
+      },
+      "GLA": {
+        "Vina_v1.2.5": {
+          "n": 282,
+          "n_act": 8,
+          "n_dec": 274,
+          "auroc": 0.5178,
+          "auroc_ci95": [
+            0.2446,
+            0.7934
+          ],
+          "auprc": 0.1719,
+          "ef1": 11.75,
+          "ef5": 4.7,
+          "ef10": 2.43,
+          "bedroc20": 0.2365
+        },
+        "Ligand_Efficiency": {
+          "n": 282,
+          "n_act": 8,
+          "n_dec": 274,
+          "auroc": 0.5908,
+          "auroc_ci95": [
+            0.4041,
+            0.786
+          ],
+          "auprc": 0.0519,
+          "ef1": 0.0,
+          "ef5": 2.35,
+          "ef10": 2.43,
+          "bedroc20": 0.1198
+        },
+        "Consensus_Vina_LE": {
+          "n": 282,
+          "n_act": 8,
+          "n_dec": 274,
+          "auroc": 0.5584,
+          "auroc_ci95": [
+            0.2637,
+            0.8688
+          ],
+          "auprc": 0.0851,
+          "ef1": 0.0,
+          "ef5": 4.7,
+          "ef10": 3.65,
+          "bedroc20": 0.2348
+        }
+      },
+      "PKLR": {
+        "Vina_v1.2.5": {
+          "n": 359,
+          "n_act": 10,
+          "n_dec": 349,
+          "auroc": 0.9152,
+          "auroc_ci95": [
+            0.8304,
+            0.9832
+          ],
+          "auprc": 0.3749,
+          "ef1": 17.95,
+          "ef5": 11.97,
+          "ef10": 7.98,
+          "bedroc20": 0.5695
+        },
+        "Ligand_Efficiency": {
+          "n": 359,
+          "n_act": 10,
+          "n_dec": 349,
+          "auroc": 0.737,
+          "auroc_ci95": [
+            0.6508,
+            0.8275
+          ],
+          "auprc": 0.0544,
+          "ef1": 0.0,
+          "ef5": 0.0,
+          "ef10": 1.0,
+          "bedroc20": 0.056
+        },
+        "Consensus_Vina_LE": {
+          "n": 359,
+          "n_act": 10,
+          "n_dec": 349,
+          "auroc": 0.8797,
+          "auroc_ci95": [
+            0.7829,
+            0.961
+          ],
+          "auprc": 0.2599,
+          "ef1": 8.97,
+          "ef5": 5.98,
+          "ef10": 6.98,
+          "bedroc20": 0.4083
+        }
+      },
+      "TP53_Y220C": {
+        "Vina_v1.2.5": {
+          "n": 467,
+          "n_act": 13,
+          "n_dec": 454,
+          "auroc": 0.632,
+          "auroc_ci95": [
+            0.4615,
+            0.7824
+          ],
+          "auprc": 0.0702,
+          "ef1": 7.18,
+          "ef5": 2.99,
+          "ef10": 1.53,
+          "bedroc20": 0.1497
+        },
+        "Ligand_Efficiency": {
+          "n": 467,
+          "n_act": 13,
+          "n_dec": 454,
+          "auroc": 0.5823,
+          "auroc_ci95": [
+            0.4232,
+            0.7309
+          ],
+          "auprc": 0.0376,
+          "ef1": 0.0,
+          "ef5": 1.5,
+          "ef10": 1.53,
+          "bedroc20": 0.0584
+        },
+        "Consensus_Vina_LE": {
+          "n": 467,
+          "n_act": 13,
+          "n_dec": 454,
+          "auroc": 0.6591,
+          "auroc_ci95": [
+            0.4789,
+            0.8198
+          ],
+          "auprc": 0.065,
+          "ef1": 0.0,
+          "ef5": 2.99,
+          "ef10": 2.29,
+          "bedroc20": 0.1559
+        }
+      },
+      "TTR": {
+        "Vina_v1.2.5": {
+          "n": 502,
+          "n_act": 14,
+          "n_dec": 488,
+          "auroc": 0.6153,
+          "auroc_ci95": [
+            0.5005,
+            0.7181
+          ],
+          "auprc": 0.0365,
+          "ef1": 0.0,
+          "ef5": 0.0,
+          "ef10": 0.7,
+          "bedroc20": 0.0185
+        },
+        "Ligand_Efficiency": {
+          "n": 502,
+          "n_act": 14,
+          "n_dec": 488,
+          "auroc": 0.849,
+          "auroc_ci95": [
+            0.7968,
+            0.8983
+          ],
+          "auprc": 0.0939,
+          "ef1": 0.0,
+          "ef5": 2.76,
+          "ef10": 3.52,
+          "bedroc20": 0.1762
+        },
+        "Consensus_Vina_LE": {
+          "n": 502,
+          "n_act": 14,
+          "n_dec": 488,
+          "auroc": 0.7897,
+          "auroc_ci95": [
+            0.7175,
+            0.8603
+          ],
+          "auprc": 0.0777,
+          "ef1": 0.0,
+          "ef5": 2.76,
+          "ef10": 2.11,
+          "bedroc20": 0.1543
+        }
+      }
+    },
+    "pooled": {
+      "Vina_v1.2.5_Z": {
+        "n": 2035,
+        "n_act": 57,
+        "n_dec": 1978,
+        "auroc": 0.6241,
+        "auroc_ci95": [
+          0.5464,
+          0.7019
+        ],
+        "auprc": 0.0573,
+        "ef1": 3.4,
+        "ef5": 2.45,
+        "ef10": 1.93,
+        "bedroc20": 0.1474
+      },
+      "Ligand_Efficiency_Z": {
+        "n": 2035,
+        "n_act": 57,
+        "n_dec": 1978,
+        "auroc": 0.6606,
+        "auroc_ci95": [
+          0.5944,
+          0.724
+        ],
+        "auprc": 0.0451,
+        "ef1": 0.0,
+        "ef5": 1.75,
+        "ef10": 1.58,
+        "bedroc20": 0.102
+      },
+      "Consensus_Vina_LE_Z": {
+        "n": 2035,
+        "n_act": 57,
+        "n_dec": 1978,
+        "auroc": 0.6934,
+        "auroc_ci95": [
+          0.6168,
+          0.7651
+        ],
+        "auprc": 0.0751,
+        "ef1": 3.4,
+        "ef5": 3.5,
+        "ef10": 2.98,
+        "bedroc20": 0.2156
+      }
+    }
+  },
+  "matched_multiengine_subset": {
+    "by_target": {
+      "GBA1": {
+        "Vina_v1.2.5": {
+          "n": 71,
+          "n_act": 12,
+          "n_dec": 59,
+          "auroc": 0.4619,
+          "auroc_ci95": [
+            0.2581,
+            0.6576
+          ],
+          "auprc": 0.1716,
+          "ef1": 0.0,
+          "ef5": 0.0,
+          "ef10": 0.0,
+          "bedroc20": 0.0247
+        },
+        "Ligand_Efficiency": {
+          "n": 71,
+          "n_act": 12,
+          "n_dec": 59,
+          "auroc": 0.524,
+          "auroc_ci95": [
+            0.3387,
+            0.7102
+          ],
+          "auprc": 0.2094,
+          "ef1": 0.0,
+          "ef5": 1.48,
+          "ef10": 1.48,
+          "bedroc20": 0.2088
+        },
+        "DiffDock_TopConf": {
+          "n": 72,
+          "n_act": 12,
+          "n_dec": 60,
+          "auroc": 0.5611,
+          "auroc_ci95": [
+            0.3739,
+            0.7624
+          ],
+          "auprc": 0.3506,
+          "ef1": 6.0,
+          "ef5": 3.0,
+          "ef10": 2.25,
+          "bedroc20": 0.5054
+        },
+        "DiffDock_Localized": {
+          "n": 72,
+          "n_act": 12,
+          "n_dec": 60,
+          "auroc": 0.5833,
+          "auroc_ci95": [
+            0.4056,
+            0.7771
+          ],
+          "auprc": 0.3565,
+          "ef1": 6.0,
+          "ef5": 3.0,
+          "ef10": 2.25,
+          "bedroc20": 0.506
+        },
+        "Consensus_Vina_DiffDock": {
+          "n": 71,
+          "n_act": 12,
+          "n_dec": 59,
+          "auroc": 0.5311,
+          "auroc_ci95": [
+            0.3616,
+            0.7175
+          ],
+          "auprc": 0.198,
+          "ef1": 0.0,
+          "ef5": 1.48,
+          "ef10": 1.48,
+          "bedroc20": 0.1479
+        }
+      },
+      "GLA": {
+        "Vina_v1.2.5": {
+          "n": 47,
+          "n_act": 8,
+          "n_dec": 39,
+          "auroc": 0.484,
+          "auroc_ci95": [
+            0.202,
+            0.7791
+          ],
+          "auprc": 0.3415,
+          "ef1": 5.88,
+          "ef5": 3.92,
+          "ef10": 2.35,
+          "bedroc20": 0.5124
+        },
+        "Ligand_Efficiency": {
+          "n": 47,
+          "n_act": 8,
+          "n_dec": 39,
+          "auroc": 0.5769,
+          "auroc_ci95": [
+            0.3577,
+            0.7846
+          ],
+          "auprc": 0.2639,
+          "ef1": 0.0,
+          "ef5": 1.96,
+          "ef10": 2.35,
+          "bedroc20": 0.3001
+        },
+        "DiffDock_TopConf": {
+          "n": 48,
+          "n_act": 8,
+          "n_dec": 40,
+          "auroc": 0.875,
+          "auroc_ci95": [
+            0.7596,
+            0.9656
+          ],
+          "auprc": 0.5629,
+          "ef1": 6.0,
+          "ef5": 2.0,
+          "ef10": 3.6,
+          "bedroc20": 0.5722
+        },
+        "DiffDock_Localized": {
+          "n": 48,
+          "n_act": 8,
+          "n_dec": 40,
+          "auroc": 0.9719,
+          "auroc_ci95": [
+            0.9167,
+            1.0
+          ],
+          "auprc": 0.8137,
+          "ef1": 6.0,
+          "ef5": 4.0,
+          "ef10": 4.8,
+          "bedroc20": 0.7725
+        },
+        "Consensus_Vina_DiffDock": {
+          "n": 47,
+          "n_act": 8,
+          "n_dec": 39,
+          "auroc": 0.7981,
+          "auroc_ci95": [
+            0.5988,
+            0.9593
+          ],
+          "auprc": 0.605,
+          "ef1": 5.88,
+          "ef5": 5.88,
+          "ef10": 3.52,
+          "bedroc20": 0.7676
+        }
+      },
+      "PKLR": {
+        "Vina_v1.2.5": {
+          "n": 59,
+          "n_act": 10,
+          "n_dec": 49,
+          "auroc": 0.9551,
+          "auroc_ci95": [
+            0.8816,
+            1.0
+          ],
+          "auprc": 0.874,
+          "ef1": 5.9,
+          "ef5": 5.9,
+          "ef10": 5.9,
+          "bedroc20": 0.9483
+        },
+        "Ligand_Efficiency": {
+          "n": 59,
+          "n_act": 10,
+          "n_dec": 49,
+          "auroc": 0.7429,
+          "auroc_ci95": [
+            0.6,
+            0.8656
+          ],
+          "auprc": 0.3051,
+          "ef1": 0.0,
+          "ef5": 1.97,
+          "ef10": 0.98,
+          "bedroc20": 0.21
+        },
+        "DiffDock_TopConf": {
+          "n": 59,
+          "n_act": 10,
+          "n_dec": 49,
+          "auroc": 0.4673,
+          "auroc_ci95": [
+            0.3019,
+            0.6324
+          ],
+          "auprc": 0.1627,
+          "ef1": 0.0,
+          "ef5": 0.0,
+          "ef10": 0.0,
+          "bedroc20": 0.015
+        },
+        "DiffDock_Localized": {
+          "n": 59,
+          "n_act": 10,
+          "n_dec": 49,
+          "auroc": 0.2837,
+          "auroc_ci95": [
+            0.1054,
+            0.4906
+          ],
+          "auprc": 0.1328,
+          "ef1": 0.0,
+          "ef5": 0.0,
+          "ef10": 0.0,
+          "bedroc20": 0.0415
+        },
+        "Consensus_Vina_DiffDock": {
+          "n": 59,
+          "n_act": 10,
+          "n_dec": 49,
+          "auroc": 0.6469,
+          "auroc_ci95": [
+            0.4561,
+            0.8187
+          ],
+          "auprc": 0.3288,
+          "ef1": 5.9,
+          "ef5": 1.97,
+          "ef10": 1.97,
+          "bedroc20": 0.3651
+        }
+      },
+      "TP53_Y220C": {
+        "Vina_v1.2.5": {
+          "n": 78,
+          "n_act": 13,
+          "n_dec": 65,
+          "auroc": 0.6077,
+          "auroc_ci95": [
+            0.4368,
+            0.7664
+          ],
+          "auprc": 0.2787,
+          "ef1": 6.0,
+          "ef5": 1.5,
+          "ef10": 1.5,
+          "bedroc20": 0.2825
+        },
+        "Ligand_Efficiency": {
+          "n": 78,
+          "n_act": 13,
+          "n_dec": 65,
+          "auroc": 0.5538,
+          "auroc_ci95": [
+            0.373,
+            0.7214
+          ],
+          "auprc": 0.2052,
+          "ef1": 0.0,
+          "ef5": 1.5,
+          "ef10": 1.5,
+          "bedroc20": 0.1644
+        },
+        "DiffDock_TopConf": {
+          "n": 78,
+          "n_act": 13,
+          "n_dec": 65,
+          "auroc": 0.7669,
+          "auroc_ci95": [
+            0.6296,
+            0.8806
+          ],
+          "auprc": 0.4702,
+          "ef1": 6.0,
+          "ef5": 4.5,
+          "ef10": 3.0,
+          "bedroc20": 0.5882
+        },
+        "DiffDock_Localized": {
+          "n": 78,
+          "n_act": 13,
+          "n_dec": 65,
+          "auroc": 0.7692,
+          "auroc_ci95": [
+            0.6351,
+            0.8814
+          ],
+          "auprc": 0.4711,
+          "ef1": 6.0,
+          "ef5": 4.5,
+          "ef10": 3.0,
+          "bedroc20": 0.5882
+        },
+        "Consensus_Vina_DiffDock": {
+          "n": 78,
+          "n_act": 13,
+          "n_dec": 65,
+          "auroc": 0.684,
+          "auroc_ci95": [
+            0.5279,
+            0.825
+          ],
+          "auprc": 0.3212,
+          "ef1": 6.0,
+          "ef5": 1.5,
+          "ef10": 0.75,
+          "bedroc20": 0.3021
+        }
+      },
+      "TTR": {
+        "Vina_v1.2.5": {
+          "n": 84,
+          "n_act": 14,
+          "n_dec": 70,
+          "auroc": 0.5939,
+          "auroc_ci95": [
+            0.4504,
+            0.7298
+          ],
+          "auprc": 0.199,
+          "ef1": 0.0,
+          "ef5": 0.0,
+          "ef10": 0.0,
+          "bedroc20": 0.0429
+        },
+        "Ligand_Efficiency": {
+          "n": 84,
+          "n_act": 14,
+          "n_dec": 70,
+          "auroc": 0.8867,
+          "auroc_ci95": [
+            0.8092,
+            0.9491
+          ],
+          "auprc": 0.4779,
+          "ef1": 0.0,
+          "ef5": 2.4,
+          "ef10": 2.67,
+          "bedroc20": 0.3885
+        },
+        "DiffDock_TopConf": {
+          "n": 84,
+          "n_act": 14,
+          "n_dec": 70,
+          "auroc": 0.8541,
+          "auroc_ci95": [
+            0.7393,
+            0.946
+          ],
+          "auprc": 0.644,
+          "ef1": 6.0,
+          "ef5": 4.8,
+          "ef10": 4.0,
+          "bedroc20": 0.7814
+        },
+        "DiffDock_Localized": {
+          "n": 84,
+          "n_act": 14,
+          "n_dec": 70,
+          "auroc": 0.8551,
+          "auroc_ci95": [
+            0.7401,
+            0.946
+          ],
+          "auprc": 0.6443,
+          "ef1": 6.0,
+          "ef5": 4.8,
+          "ef10": 4.0,
+          "bedroc20": 0.7814
+        },
+        "Consensus_Vina_DiffDock": {
+          "n": 84,
+          "n_act": 14,
+          "n_dec": 70,
+          "auroc": 0.7418,
+          "auroc_ci95": [
+            0.611,
+            0.8581
+          ],
+          "auprc": 0.3146,
+          "ef1": 0.0,
+          "ef5": 1.2,
+          "ef10": 2.0,
+          "bedroc20": 0.2485
+        }
+      }
+    },
+    "pooled": {
+      "Vina_v1.2.5_Z": {
+        "n": 339,
+        "n_act": 57,
+        "n_dec": 282,
+        "auroc": 0.623,
+        "auroc_ci95": [
+          0.5358,
+          0.7029
+        ],
+        "auprc": 0.2682,
+        "ef1": 2.97,
+        "ef5": 1.75,
+        "ef10": 1.75,
+        "bedroc20": 0.297
+      },
+      "Ligand_Efficiency_Z": {
+        "n": 339,
+        "n_act": 57,
+        "n_dec": 282,
+        "auroc": 0.6663,
+        "auroc_ci95": [
+          0.5856,
+          0.7419
+        ],
+        "auprc": 0.254,
+        "ef1": 1.49,
+        "ef5": 1.4,
+        "ef10": 1.57,
+        "bedroc20": 0.2514
+      },
+      "DiffDock_Localized_Z": {
+        "n": 341,
+        "n_act": 57,
+        "n_dec": 284,
+        "auroc": 0.6676,
+        "auroc_ci95": [
+          0.5827,
+          0.7482
+        ],
+        "auprc": 0.3116,
+        "ef1": 1.5,
+        "ef5": 2.99,
+        "ef10": 2.22,
+        "bedroc20": 0.3976
+      },
+      "Consensus_Vina_DiffDock_Z": {
+        "n": 339,
+        "n_act": 57,
+        "n_dec": 282,
+        "auroc": 0.6785,
+        "auroc_ci95": [
+          0.5989,
+          0.7481
+        ],
+        "auprc": 0.3115,
+        "ef1": 4.46,
+        "ef5": 2.1,
+        "ef10": 1.75,
+        "bedroc20": 0.3522
+      }
+    }
+  },
+  "elapsed_s": 2333.9
+}

@@ -1,0 +1,968 @@
+{
+  "version": "3.6.1",
+  "n_train_entries": 751,
+  "n_train_fam30_clusters": 627,
+  "n_fam30_clusters_spanning_multiple_folds": 29,
+  "n_train_entries_in_multi_fold_fam30": 115,
+  "note": "ESM-2 cryptic-site MLP OOF predictions in prepare_cb_train_features_v3_5.py are inherited from the 4 official CryptoBench folds (train-0..3). Because 29/627 FAM30 clusters span >1 official fold, ranker family-grouped dev CV excludes FAM30 clusters across ranker folds but inherits ESM-2 OOF probabilities trained on official CryptoBench folds.",
+  "multi_fold_clusters": [
+    {
+      "family_cluster_30pct": "FAM30_0001",
+      "folds": [
+        "CryptoBench_foldtrain-0",
+        "CryptoBench_foldtrain-1",
+        "CryptoBench_foldtrain-2",
+        "CryptoBench_foldtrain-3"
+      ],
+      "members": [
+        {
+          "entry_id": "TR::5ar2_B::O43353",
+          "uniprot": "O43353",
+          "fold": "CryptoBench_foldtrain-0",
+          "pdb_chain": "5ar2_B"
+        },
+        {
+          "entry_id": "TR::4m66_A::Q9QZL0",
+          "uniprot": "Q9QZL0",
+          "fold": "CryptoBench_foldtrain-0",
+          "pdb_chain": "4m66_A"
+        },
+        {
+          "entry_id": "TR::4f0i_A::P04629",
+          "uniprot": "P04629",
+          "fold": "CryptoBench_foldtrain-0",
+          "pdb_chain": "4f0i_A"
+        },
+        {
+          "entry_id": "TR::3nax_A::O15530",
+          "uniprot": "O15530",
+          "fold": "CryptoBench_foldtrain-0",
+          "pdb_chain": "3nax_A"
+        },
+        {
+          "entry_id": "TR::6kyq_A::O15075",
+          "uniprot": "O15075",
+          "fold": "CryptoBench_foldtrain-0",
+          "pdb_chain": "6kyq_A"
+        },
+        {
+          "entry_id": "TR::2yjr_A::Q9UM73",
+          "uniprot": "Q9UM73",
+          "fold": "CryptoBench_foldtrain-0",
+          "pdb_chain": "2yjr_A"
+        },
+        {
+          "entry_id": "TR::6i1s_A::Q04771",
+          "uniprot": "Q04771",
+          "fold": "CryptoBench_foldtrain-0",
+          "pdb_chain": "6i1s_A"
+        },
+        {
+          "entry_id": "TR::2qg5_D::Q5CYL9",
+          "uniprot": "Q5CYL9",
+          "fold": "CryptoBench_foldtrain-0",
+          "pdb_chain": "2qg5_D"
+        },
+        {
+          "entry_id": "TR::3lck_A::P06239",
+          "uniprot": "P06239",
+          "fold": "CryptoBench_foldtrain-0",
+          "pdb_chain": "3lck_A"
+        },
+        {
+          "entry_id": "TR::4xg2_A::P43405",
+          "uniprot": "P43405",
+          "fold": "CryptoBench_foldtrain-0",
+          "pdb_chain": "4xg2_A"
+        },
+        {
+          "entry_id": "TR::3dfa_A::A3FQ16",
+          "uniprot": "A3FQ16",
+          "fold": "CryptoBench_foldtrain-0",
+          "pdb_chain": "3dfa_A"
+        },
+        {
+          "entry_id": "TR::1xqz_A::P11309",
+          "uniprot": "P11309",
+          "fold": "CryptoBench_foldtrain-1",
+          "pdb_chain": "1xqz_A"
+        },
+        {
+          "entry_id": "TR::3iec_B::Q7KZI7",
+          "uniprot": "Q7KZI7",
+          "fold": "CryptoBench_foldtrain-1",
+          "pdb_chain": "3iec_B"
+        },
+        {
+          "entry_id": "TR::1vr2_A::P35968",
+          "uniprot": "P35968",
+          "fold": "CryptoBench_foldtrain-1",
+          "pdb_chain": "1vr2_A"
+        },
+        {
+          "entry_id": "TR::4hzr_A::Q07912",
+          "uniprot": "Q07912",
+          "fold": "CryptoBench_foldtrain-1",
+          "pdb_chain": "4hzr_A"
+        },
+        {
+          "entry_id": "TR::4lg4_D::Q13188",
+          "uniprot": "Q13188",
+          "fold": "CryptoBench_foldtrain-1",
+          "pdb_chain": "4lg4_D"
+        },
+        {
+          "entry_id": "TR::7ujr_A::Q9UQM7",
+          "uniprot": "Q9UQM7",
+          "fold": "CryptoBench_foldtrain-1",
+          "pdb_chain": "7ujr_A"
+        },
+        {
+          "entry_id": "TR::3q6u_A::P08581",
+          "uniprot": "P08581",
+          "fold": "CryptoBench_foldtrain-1",
+          "pdb_chain": "3q6u_A"
+        },
+        {
+          "entry_id": "TR::8h6p_A::P24864-P24941",
+          "uniprot": "P24864-P24941",
+          "fold": "CryptoBench_foldtrain-1",
+          "pdb_chain": "8h6p_A"
+        },
+        {
+          "entry_id": "TR::2hyy_A::P00519",
+          "uniprot": "P00519",
+          "fold": "CryptoBench_foldtrain-1",
+          "pdb_chain": "2hyy_A"
+        },
+        {
+          "entry_id": "TR::4xv1_B::P15056",
+          "uniprot": "P15056",
+          "fold": "CryptoBench_foldtrain-1",
+          "pdb_chain": "4xv1_B"
+        },
+        {
+          "entry_id": "TR::3a7g_A::Q9Y6E0",
+          "uniprot": "Q9Y6E0",
+          "fold": "CryptoBench_foldtrain-1",
+          "pdb_chain": "3a7g_A"
+        },
+        {
+          "entry_id": "TR::1yhv_A::Q13153",
+          "uniprot": "Q13153",
+          "fold": "CryptoBench_foldtrain-2",
+          "pdb_chain": "1yhv_A"
+        },
+        {
+          "entry_id": "TR::2bva_A::O96013",
+          "uniprot": "O96013",
+          "fold": "CryptoBench_foldtrain-2",
+          "pdb_chain": "2bva_A"
+        },
+        {
+          "entry_id": "TR::7aqb_B::Q16659",
+          "uniprot": "Q16659",
+          "fold": "CryptoBench_foldtrain-2",
+          "pdb_chain": "7aqb_B"
+        },
+        {
+          "entry_id": "TR::4pwn_A::Q9H4A3",
+          "uniprot": "Q9H4A3",
+          "fold": "CryptoBench_foldtrain-2",
+          "pdb_chain": "4pwn_A"
+        },
+        {
+          "entry_id": "TR::2o8y_A::Q9NWZ3",
+          "uniprot": "Q9NWZ3",
+          "fold": "CryptoBench_foldtrain-2",
+          "pdb_chain": "2o8y_A"
+        },
+        {
+          "entry_id": "TR::4ian_B::Q13523",
+          "uniprot": "Q13523",
+          "fold": "CryptoBench_foldtrain-2",
+          "pdb_chain": "4ian_B"
+        },
+        {
+          "entry_id": "TR::8gw3_A::O43318",
+          "uniprot": "O43318",
+          "fold": "CryptoBench_foldtrain-2",
+          "pdb_chain": "8gw3_A"
+        },
+        {
+          "entry_id": "TR::6qfl_A::O14733",
+          "uniprot": "O14733",
+          "fold": "CryptoBench_foldtrain-3",
+          "pdb_chain": "6qfl_A"
+        },
+        {
+          "entry_id": "TR::6w3c_C::O75460",
+          "uniprot": "O75460",
+          "fold": "CryptoBench_foldtrain-3",
+          "pdb_chain": "6w3c_C"
+        },
+        {
+          "entry_id": "TR::2w5h_A::P51955",
+          "uniprot": "P51955",
+          "fold": "CryptoBench_foldtrain-3",
+          "pdb_chain": "2w5h_A"
+        },
+        {
+          "entry_id": "TR::2h6d_A::P54646",
+          "uniprot": "P54646",
+          "fold": "CryptoBench_foldtrain-3",
+          "pdb_chain": "2h6d_A"
+        },
+        {
+          "entry_id": "TR::1fvr_A::Q02763",
+          "uniprot": "Q02763",
+          "fold": "CryptoBench_foldtrain-3",
+          "pdb_chain": "1fvr_A"
+        }
+      ]
+    },
+    {
+      "family_cluster_30pct": "FAM30_0002",
+      "folds": [
+        "CryptoBench_foldtrain-1",
+        "CryptoBench_foldtrain-2",
+        "CryptoBench_foldtrain-3"
+      ],
+      "members": [
+        {
+          "entry_id": "TR::8hs6_H::Q8YIN7",
+          "uniprot": "Q8YIN7",
+          "fold": "CryptoBench_foldtrain-1",
+          "pdb_chain": "8hs6_H"
+        },
+        {
+          "entry_id": "TR::1bhs_A::P14061",
+          "uniprot": "P14061",
+          "fold": "CryptoBench_foldtrain-2",
+          "pdb_chain": "1bhs_A"
+        },
+        {
+          "entry_id": "TR::5t2v_A::A0R723",
+          "uniprot": "A0R723",
+          "fold": "CryptoBench_foldtrain-3",
+          "pdb_chain": "5t2v_A"
+        },
+        {
+          "entry_id": "TR::8sc0_A::A0A0H3FXS4",
+          "uniprot": "A0A0H3FXS4",
+          "fold": "CryptoBench_foldtrain-3",
+          "pdb_chain": "8sc0_A"
+        },
+        {
+          "entry_id": "TR::3vc7_B::Q92N93",
+          "uniprot": "Q92N93",
+          "fold": "CryptoBench_foldtrain-3",
+          "pdb_chain": "3vc7_B"
+        },
+        {
+          "entry_id": "TR::4rf5_A::Q6WVP7",
+          "uniprot": "Q6WVP7",
+          "fold": "CryptoBench_foldtrain-3",
+          "pdb_chain": "4rf5_A"
+        },
+        {
+          "entry_id": "TR::2yz7_C::D0VWQ0",
+          "uniprot": "D0VWQ0",
+          "fold": "CryptoBench_foldtrain-3",
+          "pdb_chain": "2yz7_C"
+        },
+        {
+          "entry_id": "TR::4mow_A::B4E6Z1",
+          "uniprot": "B4E6Z1",
+          "fold": "CryptoBench_foldtrain-3",
+          "pdb_chain": "4mow_A"
+        },
+        {
+          "entry_id": "TR::3oic_D::P71079",
+          "uniprot": "P71079",
+          "fold": "CryptoBench_foldtrain-3",
+          "pdb_chain": "3oic_D"
+        },
+        {
+          "entry_id": "TR::5ics_C::Q9BPX1",
+          "uniprot": "Q9BPX1",
+          "fold": "CryptoBench_foldtrain-3",
+          "pdb_chain": "5ics_C"
+        }
+      ]
+    },
+    {
+      "family_cluster_30pct": "FAM30_0003",
+      "folds": [
+        "CryptoBench_foldtrain-0",
+        "CryptoBench_foldtrain-2",
+        "CryptoBench_foldtrain-3"
+      ],
+      "members": [
+        {
+          "entry_id": "TR::3dfj_A::Q16651",
+          "uniprot": "Q16651",
+          "fold": "CryptoBench_foldtrain-0",
+          "pdb_chain": "3dfj_A"
+        },
+        {
+          "entry_id": "TR::1nn6_A::P23946",
+          "uniprot": "P23946",
+          "fold": "CryptoBench_foldtrain-0",
+          "pdb_chain": "1nn6_A"
+        },
+        {
+          "entry_id": "TR::1fdp_A::P00746",
+          "uniprot": "P00746",
+          "fold": "CryptoBench_foldtrain-0",
+          "pdb_chain": "1fdp_A"
+        },
+        {
+          "entry_id": "TR::8g25_H::P08246",
+          "uniprot": "P08246",
+          "fold": "CryptoBench_foldtrain-0",
+          "pdb_chain": "8g25_H"
+        },
+        {
+          "entry_id": "TR::2oqu_A::P00772",
+          "uniprot": "P00772",
+          "fold": "CryptoBench_foldtrain-0",
+          "pdb_chain": "2oqu_A"
+        },
+        {
+          "entry_id": "TR::3bv9_B::P00734",
+          "uniprot": "P00734",
+          "fold": "CryptoBench_foldtrain-0",
+          "pdb_chain": "3bv9_B"
+        },
+        {
+          "entry_id": "TR::3oy6_U::P00749",
+          "uniprot": "P00749",
+          "fold": "CryptoBench_foldtrain-2",
+          "pdb_chain": "3oy6_U"
+        },
+        {
+          "entry_id": "TR::3bn9_A::Q9Y5Y6",
+          "uniprot": "Q9Y5Y6",
+          "fold": "CryptoBench_foldtrain-3",
+          "pdb_chain": "3bn9_A"
+        }
+      ]
+    },
+    {
+      "family_cluster_30pct": "FAM30_0005",
+      "folds": [
+        "CryptoBench_foldtrain-1",
+        "CryptoBench_foldtrain-2"
+      ],
+      "members": [
+        {
+          "entry_id": "TR::4eiz_A::P0ABQ4",
+          "uniprot": "P0ABQ4",
+          "fold": "CryptoBench_foldtrain-1",
+          "pdb_chain": "4eiz_A"
+        },
+        {
+          "entry_id": "TR::4klx_A::P9WNX1",
+          "uniprot": "P9WNX1",
+          "fold": "CryptoBench_foldtrain-1",
+          "pdb_chain": "4klx_A"
+        },
+        {
+          "entry_id": "TR::2w9t_A::P13955",
+          "uniprot": "P13955",
+          "fold": "CryptoBench_foldtrain-1",
+          "pdb_chain": "2w9t_A"
+        },
+        {
+          "entry_id": "TR::7zzx_B::A0A0L0P1H8",
+          "uniprot": "A0A0L0P1H8",
+          "fold": "CryptoBench_foldtrain-2",
+          "pdb_chain": "7zzx_B"
+        }
+      ]
+    },
+    {
+      "family_cluster_30pct": "FAM30_0007",
+      "folds": [
+        "CryptoBench_foldtrain-0",
+        "CryptoBench_foldtrain-1",
+        "CryptoBench_foldtrain-2"
+      ],
+      "members": [
+        {
+          "entry_id": "TR::6ace_A::Q9NXA8",
+          "uniprot": "Q9NXA8",
+          "fold": "CryptoBench_foldtrain-0",
+          "pdb_chain": "6ace_A"
+        },
+        {
+          "entry_id": "TR::1j8f_C::Q8IXJ6",
+          "uniprot": "Q8IXJ6",
+          "fold": "CryptoBench_foldtrain-1",
+          "pdb_chain": "1j8f_C"
+        },
+        {
+          "entry_id": "TR::4twi_A::O28597",
+          "uniprot": "O28597",
+          "fold": "CryptoBench_foldtrain-2",
+          "pdb_chain": "4twi_A"
+        }
+      ]
+    },
+    {
+      "family_cluster_30pct": "FAM30_0009",
+      "folds": [
+        "CryptoBench_foldtrain-0",
+        "CryptoBench_foldtrain-1",
+        "CryptoBench_foldtrain-2"
+      ],
+      "members": [
+        {
+          "entry_id": "TR::7qlu_A::P11838",
+          "uniprot": "P11838",
+          "fold": "CryptoBench_foldtrain-0",
+          "pdb_chain": "7qlu_A"
+        },
+        {
+          "entry_id": "TR::1pfz_C::P46925",
+          "uniprot": "P46925",
+          "fold": "CryptoBench_foldtrain-1",
+          "pdb_chain": "1pfz_C"
+        },
+        {
+          "entry_id": "TR::1dpj_A::P07267",
+          "uniprot": "P07267",
+          "fold": "CryptoBench_foldtrain-1",
+          "pdb_chain": "1dpj_A"
+        },
+        {
+          "entry_id": "TR::3psg_A::P00791",
+          "uniprot": "P00791",
+          "fold": "CryptoBench_foldtrain-2",
+          "pdb_chain": "3psg_A"
+        }
+      ]
+    },
+    {
+      "family_cluster_30pct": "FAM30_0010",
+      "folds": [
+        "CryptoBench_foldtrain-0",
+        "CryptoBench_foldtrain-1"
+      ],
+      "members": [
+        {
+          "entry_id": "TR::2e3k_B::P25440",
+          "uniprot": "P25440",
+          "fold": "CryptoBench_foldtrain-0",
+          "pdb_chain": "2e3k_B"
+        },
+        {
+          "entry_id": "TR::7av9_AAA::Q8WWQ0",
+          "uniprot": "Q8WWQ0",
+          "fold": "CryptoBench_foldtrain-1",
+          "pdb_chain": "7av9_AAA"
+        },
+        {
+          "entry_id": "TR::7r00_AAA::Q6PL18",
+          "uniprot": "Q6PL18",
+          "fold": "CryptoBench_foldtrain-1",
+          "pdb_chain": "7r00_AAA"
+        },
+        {
+          "entry_id": "TR::4yyn_A::P21675",
+          "uniprot": "P21675",
+          "fold": "CryptoBench_foldtrain-1",
+          "pdb_chain": "4yyn_A"
+        }
+      ]
+    },
+    {
+      "family_cluster_30pct": "FAM30_0011",
+      "folds": [
+        "CryptoBench_foldtrain-2",
+        "CryptoBench_foldtrain-3"
+      ],
+      "members": [
+        {
+          "entry_id": "TR::6llg_A::A0A0A1HA03",
+          "uniprot": "A0A0A1HA03",
+          "fold": "CryptoBench_foldtrain-2",
+          "pdb_chain": "6llg_A"
+        },
+        {
+          "entry_id": "TR::5v2k_B::O22822",
+          "uniprot": "O22822",
+          "fold": "CryptoBench_foldtrain-2",
+          "pdb_chain": "5v2k_B"
+        },
+        {
+          "entry_id": "TR::6inf_A::Q6VAB4",
+          "uniprot": "Q6VAB4",
+          "fold": "CryptoBench_foldtrain-3",
+          "pdb_chain": "6inf_A"
+        }
+      ]
+    },
+    {
+      "family_cluster_30pct": "FAM30_0014",
+      "folds": [
+        "CryptoBench_foldtrain-2",
+        "CryptoBench_foldtrain-3"
+      ],
+      "members": [
+        {
+          "entry_id": "TR::5fsu_B::C9ZP98",
+          "uniprot": "C9ZP98",
+          "fold": "CryptoBench_foldtrain-2",
+          "pdb_chain": "5fsu_B"
+        },
+        {
+          "entry_id": "TR::5lcc_A::Q8EP31",
+          "uniprot": "Q8EP31",
+          "fold": "CryptoBench_foldtrain-3",
+          "pdb_chain": "5lcc_A"
+        }
+      ]
+    },
+    {
+      "family_cluster_30pct": "FAM30_0015",
+      "folds": [
+        "CryptoBench_foldtrain-0",
+        "CryptoBench_foldtrain-1",
+        "CryptoBench_foldtrain-2"
+      ],
+      "members": [
+        {
+          "entry_id": "TR::3naq_A::Q9S7E4",
+          "uniprot": "Q9S7E4",
+          "fold": "CryptoBench_foldtrain-0",
+          "pdb_chain": "3naq_A"
+        },
+        {
+          "entry_id": "TR::6plf_B::O43175",
+          "uniprot": "O43175",
+          "fold": "CryptoBench_foldtrain-1",
+          "pdb_chain": "6plf_B"
+        },
+        {
+          "entry_id": "TR::6ih8_C::G4XDR8",
+          "uniprot": "G4XDR8",
+          "fold": "CryptoBench_foldtrain-2",
+          "pdb_chain": "6ih8_C"
+        }
+      ]
+    },
+    {
+      "family_cluster_30pct": "FAM30_0016",
+      "folds": [
+        "CryptoBench_foldtrain-2",
+        "CryptoBench_foldtrain-3"
+      ],
+      "members": [
+        {
+          "entry_id": "TR::6oah_F::P14324",
+          "uniprot": "P14324",
+          "fold": "CryptoBench_foldtrain-2",
+          "pdb_chain": "6oah_F"
+        },
+        {
+          "entry_id": "TR::8a74_A::M1JS91",
+          "uniprot": "M1JS91",
+          "fold": "CryptoBench_foldtrain-2",
+          "pdb_chain": "8a74_A"
+        },
+        {
+          "entry_id": "TR::2dh4_B::Q12051",
+          "uniprot": "Q12051",
+          "fold": "CryptoBench_foldtrain-3",
+          "pdb_chain": "2dh4_B"
+        }
+      ]
+    },
+    {
+      "family_cluster_30pct": "FAM30_0017",
+      "folds": [
+        "CryptoBench_foldtrain-1",
+        "CryptoBench_foldtrain-3"
+      ],
+      "members": [
+        {
+          "entry_id": "TR::7ymf_A::O00571",
+          "uniprot": "O00571",
+          "fold": "CryptoBench_foldtrain-1",
+          "pdb_chain": "7ymf_A"
+        },
+        {
+          "entry_id": "TR::6aib_A::Q6GEZ3",
+          "uniprot": "Q6GEZ3",
+          "fold": "CryptoBench_foldtrain-3",
+          "pdb_chain": "6aib_A"
+        },
+        {
+          "entry_id": "TR::3mwk_A::Q72GF3",
+          "uniprot": "Q72GF3",
+          "fold": "CryptoBench_foldtrain-3",
+          "pdb_chain": "3mwk_A"
+        }
+      ]
+    },
+    {
+      "family_cluster_30pct": "FAM30_0029",
+      "folds": [
+        "CryptoBench_foldtrain-0",
+        "CryptoBench_foldtrain-2"
+      ],
+      "members": [
+        {
+          "entry_id": "TR::5eo7_A::Q2UNX8",
+          "uniprot": "Q2UNX8",
+          "fold": "CryptoBench_foldtrain-0",
+          "pdb_chain": "5eo7_A"
+        },
+        {
+          "entry_id": "TR::7alf_A::A0A0S4TLR1",
+          "uniprot": "A0A0S4TLR1",
+          "fold": "CryptoBench_foldtrain-2",
+          "pdb_chain": "7alf_A"
+        }
+      ]
+    },
+    {
+      "family_cluster_30pct": "FAM30_0049",
+      "folds": [
+        "CryptoBench_foldtrain-2",
+        "CryptoBench_foldtrain-3"
+      ],
+      "members": [
+        {
+          "entry_id": "TR::4nqv_F::P61769",
+          "uniprot": "P61769",
+          "fold": "CryptoBench_foldtrain-2",
+          "pdb_chain": "4nqv_F"
+        },
+        {
+          "entry_id": "TR::4nqt_A::P01857",
+          "uniprot": "P01857",
+          "fold": "CryptoBench_foldtrain-3",
+          "pdb_chain": "4nqt_A"
+        }
+      ]
+    },
+    {
+      "family_cluster_30pct": "FAM30_0051",
+      "folds": [
+        "CryptoBench_foldtrain-1",
+        "CryptoBench_foldtrain-2"
+      ],
+      "members": [
+        {
+          "entry_id": "TR::4n5g_B::P19793",
+          "uniprot": "P19793",
+          "fold": "CryptoBench_foldtrain-1",
+          "pdb_chain": "4n5g_B"
+        },
+        {
+          "entry_id": "TR::2b23_B::P03372",
+          "uniprot": "P03372",
+          "fold": "CryptoBench_foldtrain-2",
+          "pdb_chain": "2b23_B"
+        }
+      ]
+    },
+    {
+      "family_cluster_30pct": "FAM30_0056",
+      "folds": [
+        "CryptoBench_foldtrain-2",
+        "CryptoBench_foldtrain-3"
+      ],
+      "members": [
+        {
+          "entry_id": "TR::7lpu_A::P06873",
+          "uniprot": "P06873",
+          "fold": "CryptoBench_foldtrain-2",
+          "pdb_chain": "7lpu_A"
+        },
+        {
+          "entry_id": "TR::4gi3_A::Q9FDF2",
+          "uniprot": "Q9FDF2",
+          "fold": "CryptoBench_foldtrain-3",
+          "pdb_chain": "4gi3_A"
+        }
+      ]
+    },
+    {
+      "family_cluster_30pct": "FAM30_0060",
+      "folds": [
+        "CryptoBench_foldtrain-1",
+        "CryptoBench_foldtrain-3"
+      ],
+      "members": [
+        {
+          "entry_id": "TR::3f9f_A::P0C6U8",
+          "uniprot": "P0C6U8",
+          "fold": "CryptoBench_foldtrain-1",
+          "pdb_chain": "3f9f_A"
+        },
+        {
+          "entry_id": "TR::8dfn_B::P0DTD1",
+          "uniprot": "P0DTD1",
+          "fold": "CryptoBench_foldtrain-3",
+          "pdb_chain": "8dfn_B"
+        }
+      ]
+    },
+    {
+      "family_cluster_30pct": "FAM30_0061",
+      "folds": [
+        "CryptoBench_foldtrain-0",
+        "CryptoBench_foldtrain-1"
+      ],
+      "members": [
+        {
+          "entry_id": "TR::5bca_A::P36924",
+          "uniprot": "P36924",
+          "fold": "CryptoBench_foldtrain-0",
+          "pdb_chain": "5bca_A"
+        },
+        {
+          "entry_id": "TR::1bfn_A::P10538",
+          "uniprot": "P10538",
+          "fold": "CryptoBench_foldtrain-1",
+          "pdb_chain": "1bfn_A"
+        }
+      ]
+    },
+    {
+      "family_cluster_30pct": "FAM30_0062",
+      "folds": [
+        "CryptoBench_foldtrain-2",
+        "CryptoBench_foldtrain-3"
+      ],
+      "members": [
+        {
+          "entry_id": "TR::5nr9_B::P14769",
+          "uniprot": "P14769",
+          "fold": "CryptoBench_foldtrain-2",
+          "pdb_chain": "5nr9_B"
+        },
+        {
+          "entry_id": "TR::2y7a_B::P16442",
+          "uniprot": "P16442",
+          "fold": "CryptoBench_foldtrain-3",
+          "pdb_chain": "2y7a_B"
+        }
+      ]
+    },
+    {
+      "family_cluster_30pct": "FAM30_0071",
+      "folds": [
+        "CryptoBench_foldtrain-2",
+        "CryptoBench_foldtrain-3"
+      ],
+      "members": [
+        {
+          "entry_id": "TR::6esn_A::P51449",
+          "uniprot": "P51449",
+          "fold": "CryptoBench_foldtrain-2",
+          "pdb_chain": "6esn_A"
+        },
+        {
+          "entry_id": "TR::6hl0_A::Q96RI1",
+          "uniprot": "Q96RI1",
+          "fold": "CryptoBench_foldtrain-3",
+          "pdb_chain": "6hl0_A"
+        }
+      ]
+    },
+    {
+      "family_cluster_30pct": "FAM30_0075",
+      "folds": [
+        "CryptoBench_foldtrain-2",
+        "CryptoBench_foldtrain-3"
+      ],
+      "members": [
+        {
+          "entry_id": "TR::4nai_A::P69834",
+          "uniprot": "P69834",
+          "fold": "CryptoBench_foldtrain-2",
+          "pdb_chain": "4nai_A"
+        },
+        {
+          "entry_id": "TR::5ddt_B::Q06755",
+          "uniprot": "Q06755",
+          "fold": "CryptoBench_foldtrain-3",
+          "pdb_chain": "5ddt_B"
+        }
+      ]
+    },
+    {
+      "family_cluster_30pct": "FAM30_0078",
+      "folds": [
+        "CryptoBench_foldtrain-0",
+        "CryptoBench_foldtrain-3"
+      ],
+      "members": [
+        {
+          "entry_id": "TR::6lio_B::Q15119",
+          "uniprot": "Q15119",
+          "fold": "CryptoBench_foldtrain-0",
+          "pdb_chain": "6lio_B"
+        },
+        {
+          "entry_id": "TR::4e00_A::Q00972",
+          "uniprot": "Q00972",
+          "fold": "CryptoBench_foldtrain-3",
+          "pdb_chain": "4e00_A"
+        }
+      ]
+    },
+    {
+      "family_cluster_30pct": "FAM30_0079",
+      "folds": [
+        "CryptoBench_foldtrain-1",
+        "CryptoBench_foldtrain-3"
+      ],
+      "members": [
+        {
+          "entry_id": "TR::3chf_B::Q873X9",
+          "uniprot": "Q873X9",
+          "fold": "CryptoBench_foldtrain-1",
+          "pdb_chain": "3chf_B"
+        },
+        {
+          "entry_id": "TR::4wjx_A::Q13231",
+          "uniprot": "Q13231",
+          "fold": "CryptoBench_foldtrain-3",
+          "pdb_chain": "4wjx_A"
+        }
+      ]
+    },
+    {
+      "family_cluster_30pct": "FAM30_0080",
+      "folds": [
+        "CryptoBench_foldtrain-0",
+        "CryptoBench_foldtrain-1"
+      ],
+      "members": [
+        {
+          "entry_id": "TR::3s6w_A::Q9H7E2",
+          "uniprot": "Q9H7E2",
+          "fold": "CryptoBench_foldtrain-0",
+          "pdb_chain": "3s6w_A"
+        },
+        {
+          "entry_id": "TR::1mhn_A::Q16637",
+          "uniprot": "Q16637",
+          "fold": "CryptoBench_foldtrain-1",
+          "pdb_chain": "1mhn_A"
+        }
+      ]
+    },
+    {
+      "family_cluster_30pct": "FAM30_0081",
+      "folds": [
+        "CryptoBench_foldtrain-2",
+        "CryptoBench_foldtrain-3"
+      ],
+      "members": [
+        {
+          "entry_id": "TR::3qwd_J::Q2G036",
+          "uniprot": "Q2G036",
+          "fold": "CryptoBench_foldtrain-2",
+          "pdb_chain": "3qwd_J"
+        },
+        {
+          "entry_id": "TR::8i7x_C::Q16740",
+          "uniprot": "Q16740",
+          "fold": "CryptoBench_foldtrain-3",
+          "pdb_chain": "8i7x_C"
+        }
+      ]
+    },
+    {
+      "family_cluster_30pct": "FAM30_0082",
+      "folds": [
+        "CryptoBench_foldtrain-1",
+        "CryptoBench_foldtrain-3"
+      ],
+      "members": [
+        {
+          "entry_id": "TR::4pnt_D::Q9H2K2",
+          "uniprot": "Q9H2K2",
+          "fold": "CryptoBench_foldtrain-1",
+          "pdb_chain": "4pnt_D"
+        },
+        {
+          "entry_id": "TR::3blj_B::Q460N3",
+          "uniprot": "Q460N3",
+          "fold": "CryptoBench_foldtrain-3",
+          "pdb_chain": "3blj_B"
+        }
+      ]
+    },
+    {
+      "family_cluster_30pct": "FAM30_0084",
+      "folds": [
+        "CryptoBench_foldtrain-0",
+        "CryptoBench_foldtrain-2"
+      ],
+      "members": [
+        {
+          "entry_id": "TR::4yt8_B::Q58734",
+          "uniprot": "Q58734",
+          "fold": "CryptoBench_foldtrain-0",
+          "pdb_chain": "4yt8_B"
+        },
+        {
+          "entry_id": "TR::2b0j_A::Q58194",
+          "uniprot": "Q58194",
+          "fold": "CryptoBench_foldtrain-2",
+          "pdb_chain": "2b0j_A"
+        }
+      ]
+    },
+    {
+      "family_cluster_30pct": "FAM30_0085",
+      "folds": [
+        "CryptoBench_foldtrain-1",
+        "CryptoBench_foldtrain-2"
+      ],
+      "members": [
+        {
+          "entry_id": "TR::6aqe_B::Q9RY20",
+          "uniprot": "Q9RY20",
+          "fold": "CryptoBench_foldtrain-1",
+          "pdb_chain": "6aqe_B"
+        },
+        {
+          "entry_id": "TR::4yeg_A::Q5NEQ5",
+          "uniprot": "Q5NEQ5",
+          "fold": "CryptoBench_foldtrain-2",
+          "pdb_chain": "4yeg_A"
+        }
+      ]
+    },
+    {
+      "family_cluster_30pct": "FAM30_0093",
+      "folds": [
+        "CryptoBench_foldtrain-0",
+        "CryptoBench_foldtrain-1"
+      ],
+      "members": [
+        {
+          "entry_id": "TR::2biv_B::Q9UQR0",
+          "uniprot": "Q9UQR0",
+          "fold": "CryptoBench_foldtrain-0",
+          "pdb_chain": "2biv_B"
+        },
+        {
+          "entry_id": "TR::2r57_A::Q9VHA0",
+          "uniprot": "Q9VHA0",
+          "fold": "CryptoBench_foldtrain-1",
+          "pdb_chain": "2r57_A"
+        }
+      ]
+    }
+  ]
+}

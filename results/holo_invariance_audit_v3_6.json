@@ -1,0 +1,12 @@
+{
+  "version": "3.6.2",
+  "n_targets_unique": 255,
+  "n_input_upos_exact_match": 255,
+  "n_configurations_per_target": 4,
+  "n_total_target_config_checks": 1020,
+  "max_center_diff_A": 0.0,
+  "max_score_diff": 0.0,
+  "max_residue_prob_diff": 0.0,
+  "passed": true,
+  "note": "Verified from raw input-structure residue preparation (input_upos == apo_pdb C-alpha residue set on 255/255 targets; 0 holo-only residues in inference). Replaced holo_id, holo_pdb_name, holo_chains, _eval_holo_upos, gt_upos, _eval_R_apo_to_holo (random SO(3)), _eval_t_apo_to_holo, and ligand coordinates for all 255 targets across Offline/NIM x Gate ON/OFF including ESM-2 feature extraction."
+}

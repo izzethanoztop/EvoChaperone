@@ -1,0 +1,158 @@
+{
+  "n_scanned": 750,
+  "n_genes": 610,
+  "n_repack_gain_ge10": 424,
+  "n_repack_gain_ge20": 363,
+  "n_repack_gain_ge30": 320,
+  "n_trunc_gain_ge10": 625,
+  "n_p2rank_missed_among_gain10": 342,
+  "pct_p2rank_missed_among_gain10": 80.66,
+  "median_delta_repack_A3": 17.93,
+  "median_delta_trunc_A3": 63.5,
+  "tp53_recovered_entries": [
+    {
+      "gene": "TP53",
+      "pos": 175,
+      "wt_aa": "R",
+      "mut_aa": "G",
+      "delta_cavity_volume": 117.07,
+      "delta_trunc_volume": 87.48,
+      "p2rank_touches_pos": false
+    },
+    {
+      "gene": "TP53",
+      "pos": 282,
+      "wt_aa": "R",
+      "mut_aa": "G",
+      "delta_cavity_volume": 5.62,
+      "delta_trunc_volume": -14.25,
+      "p2rank_touches_pos": false
+    },
+    {
+      "gene": "TP53",
+      "pos": 267,
+      "wt_aa": "R",
+      "mut_aa": "G",
+      "delta_cavity_volume": 37.8,
+      "delta_trunc_volume": 16.42,
+      "p2rank_touches_pos": false
+    },
+    {
+      "gene": "TP53",
+      "pos": 158,
+      "wt_aa": "R",
+      "mut_aa": "G",
+      "delta_cavity_volume": 12.1,
+      "delta_trunc_volume": 8.86,
+      "p2rank_touches_pos": false
+    },
+    {
+      "gene": "TP53",
+      "pos": 220,
+      "wt_aa": "Y",
+      "mut_aa": "S",
+      "delta_cavity_volume": 96.77,
+      "delta_trunc_volume": 139.97,
+      "p2rank_touches_pos": false
+    },
+    {
+      "gene": "TP53",
+      "pos": 113,
+      "wt_aa": "F",
+      "mut_aa": "S",
+      "delta_cavity_volume": 7.13,
+      "delta_trunc_volume": 66.75,
+      "p2rank_touches_pos": false
+    },
+    {
+      "gene": "TP53",
+      "pos": 236,
+      "wt_aa": "Y",
+      "mut_aa": "C",
+      "delta_cavity_volume": 51.19,
+      "delta_trunc_volume": 102.17,
+      "p2rank_touches_pos": false
+    },
+    {
+      "gene": "TP53",
+      "pos": 163,
+      "wt_aa": "Y",
+      "mut_aa": "C",
+      "delta_cavity_volume": 27.65,
+      "delta_trunc_volume": 79.49,
+      "p2rank_touches_pos": false
+    },
+    {
+      "gene": "TP53",
+      "pos": 234,
+      "wt_aa": "Y",
+      "mut_aa": "C",
+      "delta_cavity_volume": 71.07,
+      "delta_trunc_volume": 137.59,
+      "p2rank_touches_pos": false
+    },
+    {
+      "gene": "TP53",
+      "pos": 220,
+      "wt_aa": "Y",
+      "mut_aa": "C",
+      "delta_cavity_volume": 112.32,
+      "delta_trunc_volume": 139.97,
+      "p2rank_touches_pos": false
+    },
+    {
+      "gene": "TP53",
+      "pos": 205,
+      "wt_aa": "Y",
+      "mut_aa": "C",
+      "delta_cavity_volume": 9.28,
+      "delta_trunc_volume": 69.98,
+      "p2rank_touches_pos": false
+    },
+    {
+      "gene": "TP53",
+      "pos": 249,
+      "wt_aa": "R",
+      "mut_aa": "S",
+      "delta_cavity_volume": 0.43,
+      "delta_trunc_volume": 0.0,
+      "p2rank_touches_pos": false
+    },
+    {
+      "gene": "TP53",
+      "pos": 234,
+      "wt_aa": "Y",
+      "mut_aa": "D",
+      "delta_cavity_volume": 71.28,
+      "delta_trunc_volume": 137.59,
+      "p2rank_touches_pos": false
+    },
+    {
+      "gene": "TP53",
+      "pos": 126,
+      "wt_aa": "Y",
+      "mut_aa": "D",
+      "delta_cavity_volume": 2.38,
+      "delta_trunc_volume": 38.67,
+      "p2rank_touches_pos": false
+    },
+    {
+      "gene": "TP53",
+      "pos": 205,
+      "wt_aa": "Y",
+      "mut_aa": "D",
+      "delta_cavity_volume": 86.4,
+      "delta_trunc_volume": 69.98,
+      "p2rank_touches_pos": false
+    },
+    {
+      "gene": "TP53",
+      "pos": 134,
+      "wt_aa": "F",
+      "mut_aa": "C",
+      "delta_cavity_volume": 0.0,
+      "delta_trunc_volume": 54.22,
+      "p2rank_touches_pos": false
+    }
+  ]
+}

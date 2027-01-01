@@ -1,0 +1,49 @@
+{
+  "n_total_verified": 2651,
+  "n_sequence_mismatches_dropped": 0,
+  "by_gene": {
+    "CFTR": {
+      "n": 563,
+      "n_amenable": 464,
+      "n_nonamenable": 99,
+      "ddg_cov_pct": 100.0,
+      "am_cov_pct": 100.0
+    },
+    "GBA1": {
+      "n": 6,
+      "n_amenable": 3,
+      "n_nonamenable": 3,
+      "ddg_cov_pct": 100.0,
+      "am_cov_pct": 100.0
+    },
+    "GLA": {
+      "n": 1817,
+      "n_amenable": 1373,
+      "n_nonamenable": 444,
+      "ddg_cov_pct": 100.0,
+      "am_cov_pct": 100.0
+    },
+    "PAH": {
+      "n": 251,
+      "n_amenable": 139,
+      "n_nonamenable": 112,
+      "ddg_cov_pct": 100.0,
+      "am_cov_pct": 100.0
+    },
+    "TP53": {
+      "n": 8,
+      "n_amenable": 3,
+      "n_nonamenable": 5,
+      "ddg_cov_pct": 100.0,
+      "am_cov_pct": 100.0
+    },
+    "TTR": {
+      "n": 6,
+      "n_amenable": 6,
+      "n_nonamenable": 0,
+      "ddg_cov_pct": 100.0,
+      "am_cov_pct": 100.0
+    }
+  },
+  "out_csv": "results/clinical_amenable_benchmark_v3.csv"
+}

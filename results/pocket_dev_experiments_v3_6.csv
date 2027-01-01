@@ -1,0 +1,10 @@
+experiment,n_dev,dev_top1_cen55_pct,dev_top3_cen55_pct,dev_top3_cen55_hits,dev_top5_cen55_pct,dev_top3_cen65_pct,mean_w_apo_rrf,mean_w_esm_t5
+0_Baseline_P2Rank_Apo,744,29.7,41.53,309,43.55,49.06,,
+1_Old_v36_WallLabels_RawESM,744,34.01,49.87,371,55.24,59.41,0.198,0.309
+2_Exp1_CavityLabels_RawESM,744,31.72,48.92,364,55.24,57.26,0.437,0.224
+3_Exp2_CavityLabels_ProjNormal3.2A,744,32.26,49.46,368,56.32,57.53,0.424,0.237
+4_Exp3_CavityLabels_Proj3.2A_Top3W,744,32.93,50.13,373,56.32,58.2,0.336,0.256
+5_Exp4_CavityLabels_Proj3.2A_Top3W_NMS7.0,744,32.93,48.79,363,54.3,57.53,0.336,0.256
+6_Exp5_CavityLabels_Proj3.2A_Merge6.5_NMS7.0,744,32.53,48.52,361,54.3,57.26,0.355,0.25
+7_Exp6_CavityLabels_GeomCavOnly_NoESMPatch,744,32.66,48.52,361,52.02,56.59,0.342,0.26
+8_Exp7_CavityLabels_GeomCavOnly_NMS7.0,744,32.66,47.31,352,50.67,55.78,0.342,0.26

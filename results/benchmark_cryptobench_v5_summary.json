@@ -1,0 +1,34 @@
+{
+  "n_evaluated": 58,
+  "n_test_fold": 9,
+  "n_multichain_apo": 6,
+  "afdb_static": {
+    "top1_le5A": 0.3275862068965517,
+    "top3_le5A": 0.5689655172413793,
+    "any_le5A": 0.6551724137931034,
+    "median_top1_dist": 8.95612622272032,
+    "median_top3_dist": 2.548596084844441,
+    "median_best_dist": 2.179905984274018
+  },
+  "apo_assembly": {
+    "top1_le5A": 0.5172413793103449,
+    "top3_le5A": 0.7586206896551724,
+    "any_le5A": 0.7931034482758621,
+    "median_top1_dist": 4.717645399786874,
+    "median_top3_dist": 1.9155205380652593,
+    "median_best_dist": 1.759546451462076
+  },
+  "holo_state": {
+    "top1_le5A": 0.5344827586206896,
+    "top3_le5A": 0.6379310344827587,
+    "any_le5A": 0.7068965517241379,
+    "median_top1_dist": 3.564498165358393,
+    "median_top3_dist": 3.0098453575941875,
+    "median_best_dist": 2.967245676573329
+  },
+  "mcnemar_top3_afdb_vs_holo": {
+    "afdb_miss_holo_hit": 9,
+    "afdb_hit_holo_miss": 5,
+    "p": 0.4239501953125
+  }
+}

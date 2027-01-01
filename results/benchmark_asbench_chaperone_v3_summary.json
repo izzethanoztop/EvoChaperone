@@ -1,0 +1,422 @@
+{
+  "n_targets": 95,
+  "methods": {
+    "p2rank_afdb": {
+      "top1_dca_le4A": 0.12631578947368421,
+      "top3_dca_le4A": 0.21052631578947367,
+      "top1_dca_le5A": 0.12631578947368421,
+      "top3_dca_le5A": 0.22105263157894736,
+      "top1_dcc_le4A": 0.10526315789473684,
+      "top3_dcc_le4A": 0.12631578947368421,
+      "median_top1_dca": 24.759888136511005,
+      "median_top3_dca": 19.347167214801612,
+      "residue_n": 40679,
+      "residue_pos": 1486,
+      "residue_auroc": 0.7507350259864228,
+      "residue_auprc": 0.13452942300684365,
+      "residue_best_f1": 0.2160337552742616,
+      "residue_mcc_at_best_f1": 0.18393673406819225
+    },
+    "p2rank_apo": {
+      "top1_dca_le4A": 0.2,
+      "top3_dca_le4A": 0.37894736842105264,
+      "top1_dca_le5A": 0.23157894736842105,
+      "top3_dca_le5A": 0.4,
+      "top1_dcc_le4A": 0.14736842105263157,
+      "top3_dcc_le4A": 0.21052631578947367,
+      "median_top1_dca": 19.333064109884766,
+      "median_top3_dca": 11.751419904304697,
+      "residue_n": 40679,
+      "residue_pos": 1486,
+      "residue_auroc": 0.7629317252830224,
+      "residue_auprc": 0.15431143544451445,
+      "residue_best_f1": 0.23165588979477086,
+      "residue_mcc_at_best_f1": 0.20050024488756327
+    },
+    "pykvfinder_apo": {
+      "top1_dca_le4A": 0.06315789473684211,
+      "top3_dca_le4A": 0.25263157894736843,
+      "top1_dca_le5A": 0.08421052631578947,
+      "top3_dca_le5A": 0.2736842105263158,
+      "top1_dcc_le4A": 0.021052631578947368,
+      "top3_dcc_le4A": 0.11578947368421053,
+      "median_top1_dca": 22.629635300126,
+      "median_top3_dca": 15.3156325014323,
+      "residue_n": 40679,
+      "residue_pos": 1486,
+      "residue_auroc": 0.7093390530122888,
+      "residue_auprc": 0.07674305232290683,
+      "residue_best_f1": 0.15597075548334688,
+      "residue_mcc_at_best_f1": 0.1418154191921859
+    },
+    "alphasphere_apo": {
+      "top1_dca_le4A": 0.09473684210526316,
+      "top3_dca_le4A": 0.24210526315789474,
+      "top1_dca_le5A": 0.11578947368421053,
+      "top3_dca_le5A": 0.28421052631578947,
+      "top1_dcc_le4A": 0.042105263157894736,
+      "top3_dcc_le4A": 0.06315789473684211,
+      "median_top1_dca": 22.038579029403824,
+      "median_top3_dca": 13.470566947124615,
+      "residue_n": 40679,
+      "residue_pos": 1486,
+      "residue_auroc": 0.6844019719647385,
+      "residue_auprc": 0.06498091864694913,
+      "residue_best_f1": 0.12365894974590627,
+      "residue_mcc_at_best_f1": 0.08881809764475573
+    },
+    "evochaperone_multistate": {
+      "top1_dca_le4A": 0.2,
+      "top3_dca_le4A": 0.4105263157894737,
+      "top1_dca_le5A": 0.22105263157894736,
+      "top3_dca_le5A": 0.43157894736842106,
+      "top1_dcc_le4A": 0.14736842105263157,
+      "top3_dcc_le4A": 0.25263157894736843,
+      "median_top1_dca": 20.73702984875563,
+      "median_top3_dca": 10.172252989690966,
+      "residue_n": 40679,
+      "residue_pos": 1486,
+      "residue_auroc": 0.7981776795022624,
+      "residue_auprc": 0.1564444996900324,
+      "residue_best_f1": 0.2422907488986784,
+      "residue_mcc_at_best_f1": 0.21723294018708358
+    },
+    "holo_oracle": {
+      "top1_dca_le4A": 0.29473684210526313,
+      "top3_dca_le4A": 0.5578947368421052,
+      "top1_dca_le5A": 0.30526315789473685,
+      "top3_dca_le5A": 0.5789473684210527,
+      "top1_dcc_le4A": 0.22105263157894736,
+      "top3_dcc_le4A": 0.4105263157894737,
+      "median_top1_dca": 16.034055051238752,
+      "median_top3_dca": 2.2306097017838913,
+      "residue_n": 40679,
+      "residue_pos": 1486,
+      "residue_auroc": 0.8562486214560453,
+      "residue_auprc": 0.209502161502003,
+      "residue_best_f1": 0.3055711873944851,
+      "residue_mcc_at_best_f1": 0.2788474657469714
+    }
+  },
+  "head_to_head_vs_evochaperone": {
+    "p2rank_afdb": {
+      "top3_dca4_evo_only": 22,
+      "top3_dca4_comp_only": 3,
+      "mcnemar_dca4_p": 0.00015652179718017578,
+      "top3_dca5_evo_only": 24,
+      "top3_dca5_comp_only": 4,
+      "mcnemar_dca5_p": 0.00017999112606048584,
+      "delong_residue_auroc_p": 4.779773897915177e-19
+    },
+    "p2rank_apo": {
+      "top3_dca4_evo_only": 7,
+      "top3_dca4_comp_only": 4,
+      "mcnemar_dca4_p": 0.548828125,
+      "top3_dca5_evo_only": 7,
+      "top3_dca5_comp_only": 4,
+      "mcnemar_dca5_p": 0.548828125,
+      "delong_residue_auroc_p": 2.6382024270723448e-21
+    },
+    "pykvfinder_apo": {
+      "top3_dca4_evo_only": 19,
+      "top3_dca4_comp_only": 4,
+      "mcnemar_dca4_p": 0.002599477767944336,
+      "top3_dca5_evo_only": 19,
+      "top3_dca5_comp_only": 4,
+      "mcnemar_dca5_p": 0.002599477767944336,
+      "delong_residue_auroc_p": 6.547289726454139e-65
+    },
+    "alphasphere_apo": {
+      "top3_dca4_evo_only": 20,
+      "top3_dca4_comp_only": 4,
+      "mcnemar_dca4_p": 0.001543879508972168,
+      "top3_dca5_evo_only": 19,
+      "top3_dca5_comp_only": 5,
+      "mcnemar_dca5_p": 0.006610751152038574,
+      "delong_residue_auroc_p": 2.641487325194265e-84
+    }
+  },
+  "subsets": {
+    "curated_chaperones": {
+      "n": 38,
+      "evo_top3_dca_le4A": 0.631578947368421,
+      "p2rank_afdb_top3_dca_le4A": 0.23684210526315788,
+      "p2rank_apo_top3_dca_le4A": 0.5,
+      "holo_oracle_top3_dca_le4A": 0.7368421052631579
+    },
+    "pred_apo_panel": {
+      "n": 32,
+      "n_cached_boltz2": 5,
+      "n_esmfold": 27,
+      "pred_apo_top1_dca_le4A": 0.0938,
+      "pred_apo_top3_dca_le4A": 0.1875,
+      "p2rank_afdb_same_panel_top3_dca_le4A": 0.125,
+      "note": "Live BioNeMo Boltz-2/DiffDock NIM returned HTTP 504/500 during release check (nim_v3_health.json); panel fuses cached Boltz-2 APO + blind ESMFold APO.",
+      "details": [
+        {
+          "name": "AR_2YHD_AV6",
+          "pred_src": "esmfold_apo",
+          "pred_apo_top1_dca": 14.929944176063946,
+          "pred_apo_top3_dca": 1.0225050687804074,
+          "p2rank_afdb_top3_dca": 15.082526084771184
+        },
+        {
+          "name": "AR_2YLO_YLO",
+          "pred_src": "esmfold_apo",
+          "pred_apo_top1_dca": 28.189665655471707,
+          "pred_apo_top3_dca": 18.828573149818137,
+          "p2rank_afdb_top3_dca": 16.129074753385364
+        },
+        {
+          "name": "CDC34_4MDK_U94",
+          "pred_src": "esmfold_apo",
+          "pred_apo_top1_dca": 16.423642576024342,
+          "pred_apo_top3_dca": 1.7407717968673002,
+          "p2rank_afdb_top3_dca": 15.439024106695783
+        },
+        {
+          "name": "CASP6_4NBN_2J7",
+          "pred_src": "esmfold_apo",
+          "pred_apo_top1_dca": 15.731724709388214,
+          "pred_apo_top3_dca": 8.518134648309509,
+          "p2rank_afdb_top3_dca": 19.765382790040736
+        },
+        {
+          "name": "CASP7_1SHJ_NXN",
+          "pred_src": "esmfold_apo",
+          "pred_apo_top1_dca": 24.95473610190038,
+          "pred_apo_top3_dca": 8.003467728080373,
+          "p2rank_afdb_top3_dca": 8.171320741382402
+        },
+        {
+          "name": "ITGAL_3M6F_BJZ",
+          "pred_src": "esmfold_apo",
+          "pred_apo_top1_dca": 1.4563090724388008,
+          "pred_apo_top3_dca": 0.874609389925601,
+          "p2rank_afdb_top3_dca": 1.0086847950586562
+        },
+        {
+          "name": "KIF11_3ZCW_4A2",
+          "pred_src": "esmfold_apo",
+          "pred_apo_top1_dca": 17.082966369991695,
+          "pred_apo_top3_dca": 14.844271238797043,
+          "p2rank_afdb_top3_dca": 14.36103699786472
+        },
+        {
+          "name": "KIF11_4BBG_V02",
+          "pred_src": "esmfold_apo",
+          "pred_apo_top1_dca": 57.90095812483842,
+          "pred_apo_top3_dca": 34.484100127900625,
+          "p2rank_afdb_top3_dca": 35.17346324951375
+        },
+        {
+          "name": "FBP2_3IFA_AMP",
+          "pred_src": "esmfold_apo",
+          "pred_apo_top1_dca": 47.43443742043394,
+          "pred_apo_top3_dca": 47.43443742043394,
+          "p2rank_afdb_top3_dca": 46.99377224590051
+        },
+        {
+          "name": "CDK2_3PXF_2AN",
+          "pred_src": "esmfold_apo",
+          "pred_apo_top1_dca": 12.635750412040151,
+          "pred_apo_top3_dca": 12.635750412040151,
+          "p2rank_afdb_top3_dca": 12.792240658014926
+        },
+        {
+          "name": "PTPN1_1T49_892",
+          "pred_src": "esmfold_apo",
+          "pred_apo_top1_dca": 22.965644988725224,
+          "pred_apo_top3_dca": 22.965644988725224,
+          "p2rank_afdb_top3_dca": 20.907938713483556
+        },
+        {
+          "name": "FKBP1A_1NSG_RAD",
+          "pred_src": "esmfold_apo",
+          "pred_apo_top1_dca": 0.6009589091581579,
+          "pred_apo_top3_dca": 0.6009589091581579,
+          "p2rank_afdb_top3_dca": 0.7504520071245744
+        },
+        {
+          "name": "HRAS_4DLR_DTU",
+          "pred_src": "esmfold_apo",
+          "pred_apo_top1_dca": 16.87329493055392,
+          "pred_apo_top3_dca": 16.87329493055392,
+          "p2rank_afdb_top3_dca": 16.588940193062314
+        },
+        {
+          "name": "FDPS_3N1V_3N1",
+          "pred_src": "esmfold_apo",
+          "pred_apo_top1_dca": 38.756880300045985,
+          "pred_apo_top3_dca": 34.90578778026044,
+          "p2rank_afdb_top3_dca": 25.45914596023579
+        },
+        {
+          "name": "HBA1_2D5Z_L35",
+          "pred_src": "esmfold_apo",
+          "pred_apo_top1_dca": 13.965809138259726,
+          "pred_apo_top3_dca": 7.715850991855926,
+          "p2rank_afdb_top3_dca": 13.575500844526083
+        },
+        {
+          "name": "MAPK14_4E6C_0O8",
+          "pred_src": "esmfold_apo",
+          "pred_apo_top1_dca": 30.856575777578456,
+          "pred_apo_top3_dca": 30.856575777578456,
+          "p2rank_afdb_top3_dca": 1.4627043894976814
+        },
+        {
+          "name": "CSNK2A1_3H30_RFZ",
+          "pred_src": "esmfold_apo",
+          "pred_apo_top1_dca": 3.3435429335815785,
+          "pred_apo_top3_dca": 3.3435429335815785,
+          "p2rank_afdb_top3_dca": 0.45279196359413154
+        },
+        {
+          "name": "HBB_1B86_DG2",
+          "pred_src": "esmfold_apo",
+          "pred_apo_top1_dca": 19.537468371855084,
+          "pred_apo_top3_dca": 6.196083874992463,
+          "p2rank_afdb_top3_dca": 19.333064109884766
+        },
+        {
+          "name": "HBB_2D60_L35",
+          "pred_src": "esmfold_apo",
+          "pred_apo_top1_dca": 20.83144510435063,
+          "pred_apo_top3_dca": 20.133249879524072,
+          "p2rank_afdb_top3_dca": 20.73702984875563
+        },
+        {
+          "name": "IGF1R_3LW0_CCX",
+          "pred_src": "esmfold_apo",
+          "pred_apo_top1_dca": 7.8602029510799545,
+          "pred_apo_top3_dca": 7.8602029510799545,
+          "p2rank_afdb_top3_dca": 8.59681115831862
+        },
+        {
+          "name": "TTR+Tafamidis",
+          "pred_src": "esmfold_apo",
+          "pred_apo_top1_dca": 19.2052677906084,
+          "pred_apo_top3_dca": 19.2052677906084,
+          "p2rank_afdb_top3_dca": Infinity
+        },
+        {
+          "name": "TTR+Acoramidis",
+          "pred_src": "esmfold_apo",
+          "pred_apo_top1_dca": 19.976932432573268,
+          "pred_apo_top3_dca": 19.976932432573268,
+          "p2rank_afdb_top3_dca": Infinity
+        },
+        {
+          "name": "TTR+Diflunisal",
+          "pred_src": "esmfold_apo",
+          "pred_apo_top1_dca": 23.51581690452551,
+          "pred_apo_top3_dca": 23.51581690452551,
+          "p2rank_afdb_top3_dca": Infinity
+        },
+        {
+          "name": "TTR+Tolcapone",
+          "pred_src": "esmfold_apo",
+          "pred_apo_top1_dca": 21.485618771581454,
+          "pred_apo_top3_dca": 21.485618771581454,
+          "p2rank_afdb_top3_dca": Infinity
+        },
+        {
+          "name": "TP53_Y220C+Rezatapopt",
+          "pred_src": "cached_boltz2_apo",
+          "pred_apo_top1_dca": 31.914328736794086,
+          "pred_apo_top3_dca": 8.781531497899394,
+          "p2rank_afdb_top3_dca": Infinity
+        },
+        {
+          "name": "TP53_Y220C+R50",
+          "pred_src": "cached_boltz2_apo",
+          "pred_apo_top1_dca": 32.934730876410256,
+          "pred_apo_top3_dca": 8.917741138221757,
+          "p2rank_afdb_top3_dca": Infinity
+        },
+        {
+          "name": "TP53_Y220C+PK7088",
+          "pred_src": "cached_boltz2_apo",
+          "pred_apo_top1_dca": 32.13082481032006,
+          "pred_apo_top3_dca": 8.037441250100475,
+          "p2rank_afdb_top3_dca": Infinity
+        },
+        {
+          "name": "TP53_Y220C+MB710",
+          "pred_src": "cached_boltz2_apo",
+          "pred_apo_top1_dca": 31.319010439971052,
+          "pred_apo_top3_dca": 7.228967329684214,
+          "p2rank_afdb_top3_dca": Infinity
+        },
+        {
+          "name": "ARSA+CSN",
+          "pred_src": "cached_boltz2_apo",
+          "pred_apo_top1_dca": 22.774399167514243,
+          "pred_apo_top3_dca": 1.159296095204838,
+          "p2rank_afdb_top3_dca": 28.48327117395592
+        },
+        {
+          "name": "SOD1_WT+Ebselen",
+          "pred_src": "esmfold_apo",
+          "pred_apo_top1_dca": 24.006617958678998,
+          "pred_apo_top3_dca": 20.417694215866607,
+          "p2rank_afdb_top3_dca": 23.975450539553066
+        },
+        {
+          "name": "SOD1_A4V+Ebselen",
+          "pred_src": "esmfold_apo",
+          "pred_apo_top1_dca": 24.18228087643135,
+          "pred_apo_top3_dca": 20.552895360182067,
+          "p2rank_afdb_top3_dca": 24.12326995739305
+        },
+        {
+          "name": "SOD1_A4V+LR2",
+          "pred_src": "esmfold_apo",
+          "pred_apo_top1_dca": 24.875032892466926,
+          "pred_apo_top3_dca": 21.1451217632171,
+          "p2rank_afdb_top3_dca": 24.836899029172987
+        }
+      ]
+    },
+    "failure_cftr_transmembrane": [
+      {
+        "name": "CFTR+Lumacaftor",
+        "p2rank_afdb_top3_dca": 0.9006555304658121,
+        "p2rank_apo_top3_dca": 1.4621234748396827,
+        "evochaperone_multistate_top3_dca": 1.4621234748396827,
+        "holo_oracle_top3_dca": 1.038779840771193
+      },
+      {
+        "name": "CFTR+Tezacaftor",
+        "p2rank_afdb_top3_dca": 1.038127589819111,
+        "p2rank_apo_top3_dca": 1.8268596678613342,
+        "evochaperone_multistate_top3_dca": 1.8268596678613342,
+        "holo_oracle_top3_dca": 0.804830453756589
+      },
+      {
+        "name": "CFTR+Elexacaftor",
+        "p2rank_afdb_top3_dca": 17.553160223905156,
+        "p2rank_apo_top3_dca": 14.740157401899438,
+        "evochaperone_multistate_top3_dca": 14.740157401899438,
+        "holo_oracle_top3_dca": 30.907117354946042
+      },
+      {
+        "name": "CFTR+Ivacaftor",
+        "p2rank_afdb_top3_dca": 19.347167214801612,
+        "p2rank_apo_top3_dca": 23.82186917893404,
+        "evochaperone_multistate_top3_dca": 23.82186917893404,
+        "holo_oracle_top3_dca": 28.785834513665815
+      }
+    ],
+    "failure_g6pd_cofactor": [
+      {
+        "name": "G6PD+StructuralNADP",
+        "p2rank_afdb_top3_dca": 23.253580260944098,
+        "p2rank_apo_top3_dca": 2.260138123616421,
+        "evochaperone_multistate_top3_dca": 2.260138123616421,
+        "holo_oracle_top3_dca": 1.732921314351425
+      }
+    ]
+  }
+}

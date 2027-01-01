@@ -1,0 +1,12 @@
+{
+  "version": "3.6.0",
+  "model": "tiwarylab/GrASP train_full GATv2 multi-aggr (Smith et al., JCIM 2024)",
+  "clustering_protocol": "Official site_metrics.py: surface atoms p>0.3, average linkage eps=15 A, sum(p^2) ranking, 3D ConvexHull COM",
+  "n_total": 255,
+  "n_ok_total": 255,
+  "n_ok_cryptobench": 160,
+  "n_ok_asbench_chaperones": 95,
+  "n_targets_gt_950_residues_full": 50,
+  "n_truncated": 0,
+  "elapsed_s": 2211.1
+}
